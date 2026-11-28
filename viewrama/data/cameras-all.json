@@ -85,7 +85,7 @@
   },
   {
     "id": "034e5724-2a44-5cd0-a5b9-fbfe44598f17",
-    "title": "Roll-Up Door and Entrance",
+    "title": "Shop Entrance and Display Shelves",
     "stream_url": "http://41.230.9.170:30000/cgi-bin/viewer/video.jpg?r=0",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013438.jpg",
@@ -106,9 +106,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "shops"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "79e36d5d-643f-5559-b679-d3ae8c0fd47c",
@@ -227,7 +229,7 @@
   },
   {
     "id": "971d8e24-28a9-5107-9f79-4abd13ab0b97",
-    "title": "Parked Cars",
+    "title": "Indoor Access Ramp",
     "stream_url": "http://114.142.212.224:1025/image?speed=0",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013317.jpg",
@@ -250,7 +252,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "55c830a5-cd4e-5434-9bfa-97a01d76bbd4",
@@ -366,7 +368,7 @@
   },
   {
     "id": "771b64a6-5e18-583c-b64d-b70da7884425",
-    "title": "Camera View — Toyohashi",
+    "title": "Outdoor Metal Stairwell",
     "stream_url": "http://153.193.129.229:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013311.jpg",
@@ -389,11 +391,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c49c89f3-239a-5a4c-b4ee-590e2467d30c",
-    "title": "Camera View — Minamata",
+    "title": "Utility Building beside Solar Panels",
     "stream_url": "http://219.100.189.116:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013310.jpg",
@@ -416,7 +418,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "82ffa5e0-941a-568d-9dcb-8bd5c41688b5",
@@ -447,7 +449,7 @@
   },
   {
     "id": "867f20fa-ecbd-56a3-a5c6-14aafb411fde",
-    "title": "Camera View — Tokyo",
+    "title": "Utility Cabinets at a Solar Farm",
     "stream_url": "http://153.207.236.46:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013308.jpg",
@@ -470,7 +472,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "b9857b30-fdf2-5263-b8ba-66132849a655",
@@ -530,7 +532,7 @@
   },
   {
     "id": "53437e13-37ed-553f-879c-401bbcce14c9",
-    "title": "Indoor Stairwell Looking Up",
+    "title": "Industrial Ducts and Hoses",
     "stream_url": "http://180.24.176.226:8103/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013304.jpg",
@@ -553,7 +555,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "02dcc7f0-98a2-5165-8590-ba2e48d67b71",
@@ -584,7 +586,7 @@
   },
   {
     "id": "2d7d8fa1-603e-5ffc-8d2c-82249669fc5c",
-    "title": "Outdoor Camera View",
+    "title": "Road with Painted Lane Markings",
     "stream_url": "http://61.213.247.157:10001/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013302.jpg",
@@ -605,9 +607,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "roads"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "b764eae9-d859-5b62-996a-44c7a60122b1",
@@ -667,7 +671,7 @@
   },
   {
     "id": "0aa86e9d-0d7e-5817-ad80-f626cd1be54f",
-    "title": "Outdoor Camera View",
+    "title": "Solar Panels and Rooftops through a Wet Lens",
     "stream_url": "http://60.34.169.157:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013296.jpg",
@@ -690,11 +694,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "5856c529-65ac-5d51-bffa-e59b381bb4b9",
-    "title": "Open Ground",
+    "title": "Solar Panel Field",
     "stream_url": "http://153.221.102.93:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013295.jpg",
@@ -717,11 +721,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "02f35814-c667-5da4-b626-54a3d611e0ab",
-    "title": "Camera View — Amagasaki",
+    "title": "Office Table and Shelving",
     "stream_url": "http://122.20.250.233:8154/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013294.jpg",
@@ -744,11 +748,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fbcd5c95-5a74-59a3-8638-cd55367cb1f0",
-    "title": "Outdoor Ground",
+    "title": "Wooded Mountain Valley and Rooftops",
     "stream_url": "http://110.44.89.254:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013293.jpg",
@@ -769,13 +773,16 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "mountains",
+      "landscape"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d64d73b1-010a-57f9-a9e0-b1f75a4d81f0",
-    "title": "Camera View — Tokyo",
+    "title": "Hazy View of a Solar Array",
     "stream_url": "http://118.9.188.57:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013291.jpg",
@@ -798,7 +805,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "a2d0bb9c-4ed7-5951-a870-ffa7a46adfaf",
@@ -829,7 +836,7 @@
   },
   {
     "id": "01b4cdc1-5c48-5c03-9abc-681d4393a71f",
-    "title": "Camera View — Saitama",
+    "title": "Wooded Slope and a Metal Footbridge",
     "stream_url": "http://180.235.16.208:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013289.jpg",
@@ -850,9 +857,12 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "forests",
+      "bridges"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "b4234f21-6eb7-5426-8810-6cccd63df085",
@@ -997,7 +1007,7 @@
   },
   {
     "id": "55f51740-4573-5289-bc8d-ad424f66dfef",
-    "title": "Camera View — Numata",
+    "title": "Leaf Litter and a Utility Box",
     "stream_url": "http://61.120.208.46:4080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013280.jpg",
@@ -1020,7 +1030,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c83a1c12-195d-5352-a8d0-b4165c0ea870",
@@ -1078,7 +1088,7 @@
   },
   {
     "id": "5db3c30a-ee89-5a33-8d0c-45dec5af527e",
-    "title": "Camera View — Yoichi",
+    "title": "Solar Array below a Wooded Hillside",
     "stream_url": "http://153.208.26.236:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013274.jpg",
@@ -1101,11 +1111,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f9dcfa91-fa54-5382-85bc-beb92b5161fb",
-    "title": "Indistinct Camera View",
+    "title": "Waves Breaking on a Rocky Shore",
     "stream_url": "http://58.93.120.98:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013273.jpg",
@@ -1126,9 +1136,12 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "sea views",
+      "waterfront"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "5a9013a6-0e33-5eb5-ad86-40d46f300958",
@@ -1159,7 +1172,7 @@
   },
   {
     "id": "eabd2a45-8a7d-529c-8ae2-96c69749823a",
-    "title": "Camera View — Tokyo",
+    "title": "Elevated Rows of Solar Panels",
     "stream_url": "http://153.164.99.89:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013270.jpg",
@@ -1182,11 +1195,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "501a0fb2-ada8-592d-9858-42a4e2f49ace",
-    "title": "Camera View — Tokyo",
+    "title": "Solar Farm Rows across Open Fields",
     "stream_url": "http://118.9.188.57:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013269.jpg",
@@ -1209,7 +1222,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "7d9f97fa-f390-5fc9-a170-acb2f95060fd",
@@ -1270,7 +1283,7 @@
   },
   {
     "id": "9825ab47-71c0-57ac-bc37-272350306e85",
-    "title": "Camera View — Tokyo",
+    "title": "Close-Up of Leafy Branches",
     "stream_url": "http://183.76.92.22:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013265.jpg",
@@ -1291,13 +1304,15 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "nature"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "dbbc7f49-3831-5984-a80e-6a25011786ce",
-    "title": "Camera View — Yokohama",
+    "title": "Track between Solar Panel Rows",
     "stream_url": "http://153.220.194.135:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013264.jpg",
@@ -1320,11 +1335,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "a6079be8-b0de-5fab-95a3-e7adff14e0d5",
-    "title": "Camera View — Yamaguchi",
+    "title": "Solar Panel Racks and Utility Cabinets",
     "stream_url": "http://122.250.193.200:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013262.jpg",
@@ -1347,11 +1362,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "0f524c0a-23c9-5104-b247-dc5f940e52d5",
-    "title": "Camera View — Osaka",
+    "title": "Solar Array below a Tree Line",
     "stream_url": "http://128.22.6.90:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013261.jpg",
@@ -1374,7 +1389,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8cf8f490-4609-5c8d-aa98-9a4cb75207b2",
@@ -1463,7 +1478,7 @@
   },
   {
     "id": "9951abed-1049-5520-82df-0a69c2e951e3",
-    "title": "Camera View — Osaka",
+    "title": "Shoreline and Industrial Pipes",
     "stream_url": "http://121.87.155.31/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013257.jpg",
@@ -1484,13 +1499,15 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "waterfront"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "b60e7b25-5e2b-5755-8e87-6fb7ed446a27",
-    "title": "Parking Lot",
+    "title": "Marked Parking Bays beside a Building",
     "stream_url": "http://122.21.60.248:8002/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013256.jpg",
@@ -1515,11 +1532,11 @@
       "parking"
     ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "03616f0b-960d-5b4c-9507-d0f78b67d667",
-    "title": "Camera View — Asahi",
+    "title": "Solar Panels and Utility Sheds",
     "stream_url": "http://202.213.149.97/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013255.jpg",
@@ -1542,7 +1559,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "494ecd4c-c997-5a26-82e3-e153faae3677",
@@ -1604,7 +1621,7 @@
   },
   {
     "id": "a9148563-8da3-505d-9cce-d3940fa539cb",
-    "title": "Camera View — Osaka",
+    "title": "Storage Shed with Worktables",
     "stream_url": "http://113.197.172.121:8002/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013250.jpg",
@@ -1627,11 +1644,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "09cc8324-2d64-50bb-805f-b5267e75d6fd",
-    "title": "Camera View — Yokohama",
+    "title": "Solar Panel Field at the Foot of a Hill",
     "stream_url": "http://180.22.118.77:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013249.jpg",
@@ -1654,11 +1671,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d74e8280-7a3e-5990-a907-ad07b9fd87ef",
-    "title": "Outdoor Parking Area",
+    "title": "Parking Yard and Service Vans",
     "stream_url": "http://113.197.172.121:8001/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013247.jpg",
@@ -1683,7 +1700,7 @@
       "parking"
     ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "40d84bcc-2cbe-5ee6-b93b-2d79c2c97c96",
@@ -1714,7 +1731,7 @@
   },
   {
     "id": "80e2b184-3f29-5e6c-a4f3-630da824e6b3",
-    "title": "Camera View — Fukuoka",
+    "title": "Solar Panels beside a Grassy Track",
     "stream_url": "http://114.170.107.160:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013245.jpg",
@@ -1737,11 +1754,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "99deddbd-7e90-59ba-ad81-590976ad42b6",
-    "title": "Camera View — Oita",
+    "title": "Solar Array and Mountain Backdrop",
     "stream_url": "http://202.124.60.154:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013243.jpg",
@@ -1764,7 +1781,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "db07598f-912c-5c20-ab2a-9c4dd0db0a11",
@@ -1795,7 +1812,7 @@
   },
   {
     "id": "505506a1-356e-5117-a100-1e0bab4bbebc",
-    "title": "Camera View — Tokyo",
+    "title": "Close-Up of Solar Panel Rows",
     "stream_url": "http://118.9.180.62:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013241.jpg",
@@ -1818,7 +1835,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "03432f9c-5143-503c-935e-b5e8899e8d01",
@@ -1849,7 +1866,7 @@
   },
   {
     "id": "1c754f06-2dbe-5ff4-a3f6-2a2fd13118e6",
-    "title": "Camera View — Tokyo",
+    "title": "Elevated Solar Panels and Support Posts",
     "stream_url": "http://122.103.109.254:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013239.jpg",
@@ -1872,7 +1889,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "b8166e78-e6d5-5d23-8149-a0d771c5c19a",
@@ -1930,7 +1947,7 @@
   },
   {
     "id": "714298c5-3f6c-5ba5-bbc3-a36f1f974551",
-    "title": "Camera View — Mito",
+    "title": "Wooded Garden Entrance and Drive",
     "stream_url": "http://119.245.126.16:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013236.jpg",
@@ -1951,9 +1968,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "nature"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "1228e178-e0fb-501f-a3d1-0a53ef2f2229",
@@ -2038,7 +2057,7 @@
   },
   {
     "id": "eff61e8b-93d9-54b8-a9c1-4cb900ceb1e5",
-    "title": "Indoor Storage Racks",
+    "title": "Shop Aisles and Display Counters",
     "stream_url": "http://61.214.197.204:1025/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013231.jpg",
@@ -2059,9 +2078,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "shops"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "bd730cd2-c3d3-5ef5-9442-b0eabfcfe042",
@@ -2092,7 +2113,7 @@
   },
   {
     "id": "5df6592c-eb4e-56ea-b057-17e7ddb76181",
-    "title": "Camera View — Tokyo",
+    "title": "Solar Array with Distant Hills",
     "stream_url": "http://118.9.180.62:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013228.jpg",
@@ -2115,7 +2136,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "81ce91e1-5c4d-5b5f-817b-7832b420f739",
@@ -2146,7 +2167,7 @@
   },
   {
     "id": "ff5b0bf7-8e92-5ba7-9444-12ff344e133b",
-    "title": "Camera View — Yokohama",
+    "title": "Solar Panels in Front of a Wooded Slope",
     "stream_url": "http://180.22.125.92:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013226.jpg",
@@ -2169,11 +2190,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "dd31ae62-e0fe-5198-8252-b8cad060fb61",
-    "title": "Camera View — Nagoya",
+    "title": "Solar Panels on a Grassy Slope",
     "stream_url": "http://180.51.232.32:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013224.jpg",
@@ -2196,11 +2217,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "265c08d9-0cac-5083-944b-6140f9d70607",
-    "title": "Camera View — Oita",
+    "title": "Gravel Yard beside Solar Panels",
     "stream_url": "http://202.124.60.154:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013223.jpg",
@@ -2223,11 +2244,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "9bc4c26c-bec2-5a96-a553-a89033f0dd19",
-    "title": "Camera View — Saitama",
+    "title": "Paved Service Lane between Solar Racks",
     "stream_url": "http://180.56.68.238:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013222.jpg",
@@ -2250,7 +2271,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f5d6ad90-acd1-50f5-b4c7-c9f81627cf39",
@@ -2281,7 +2302,7 @@
   },
   {
     "id": "4f835e23-8a65-5105-a72e-521f6d73e66a",
-    "title": "Camera View — Tokyo",
+    "title": "Solar Panels beside Trees",
     "stream_url": "http://153.207.236.46:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013217.jpg",
@@ -2304,7 +2325,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "671ee250-be6e-5eec-aa3b-bdd4fd35cfc1",
@@ -4558,7 +4579,7 @@
   },
   {
     "id": "993436e1-0179-5086-8d11-c82bf5ade938",
-    "title": "Dim Indoor Equipment View",
+    "title": "Equipment Panel with Yellow Buttons",
     "stream_url": "http://27.252.121.222:9090/shot.jpg?rnd=654321",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1013087.jpg",
@@ -4581,7 +4602,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "7e1a7e3e-c3eb-5bf6-a6b5-2d9907fce819",
@@ -4612,7 +4633,7 @@
   },
   {
     "id": "bf1f66a7-04ec-5a83-a19f-b2a4f465b858",
-    "title": "Camera View — Seoul",
+    "title": "Interior Hallway and Window",
     "stream_url": "http://14.56.176.57:2002/shot.jpg?rnd=654321",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1013085.jpg",
@@ -4635,7 +4656,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "5f7e7bbe-72de-5576-8c22-22931451ab13",
@@ -4835,7 +4856,7 @@
   },
   {
     "id": "507dedc7-79a9-57f1-b188-baa2a4bf5149",
-    "title": "Hazy Indoor Camera View",
+    "title": "Empty Hall with Sliding Panels",
     "stream_url": "http://1.229.118.130:8000/webcapture.jpg?command=snap&channel=1?0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1013070.jpg",
@@ -4858,7 +4879,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "7552cc3a-7e30-579e-b493-6933e6ba06fe",
@@ -5022,9 +5043,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "parking"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "37fdbe96-7e21-5995-9417-7962d2abe5e5",
@@ -5219,7 +5242,7 @@
   },
   {
     "id": "26f05db7-0f05-5964-ba89-fe677c397fbb",
-    "title": "Camera View — Tokyo",
+    "title": "Open Fields beyond a Tree Line",
     "stream_url": "http://222.226.229.251:8080/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013052.jpg",
@@ -5240,9 +5263,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "landscape"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "cee1fbc4-7e40-53dd-ae0b-efbb96ba4959",
@@ -5660,7 +5685,7 @@
   },
   {
     "id": "9ee4844d-0328-5b63-8879-ecd3212032ce",
-    "title": "Camera View — Greenwood Village",
+    "title": "Fallen Logs in an Outdoor Enclosure",
     "stream_url": "http://97.118.38.116:8086/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013030.jpg",
@@ -5683,7 +5708,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "73035d7a-08a7-5409-ae3d-9d48fd386125",
@@ -5717,7 +5742,7 @@
   },
   {
     "id": "2363fb41-42f3-5868-b16a-6f824dd0587b",
-    "title": "Indoor Utility Views in Infrared",
+    "title": "Greenhouse Rows and Control Equipment",
     "stream_url": "http://220.82.255.226:8004/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013025.jpg",
@@ -5740,7 +5765,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2dd8a7e3-b1c6-5bb0-90b1-dd7c8cb754fb",
@@ -5798,7 +5823,7 @@
   },
   {
     "id": "132aabed-fe8b-517a-8bdf-c29aef65e032",
-    "title": "Wooden Shed Interior",
+    "title": "Chickens inside a Wooden Coop",
     "stream_url": "http://109.151.44.31/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013022.jpg",
@@ -5819,9 +5844,12 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "animals",
+      "birds"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c0328b2e-dcac-57cc-8066-fa7bedd132cb",
@@ -5935,7 +5963,7 @@
   },
   {
     "id": "e684b4c6-51db-5484-86fd-306d9ff38169",
-    "title": "Dim Indoor Ceiling View",
+    "title": "Garage Door with Arched Windows",
     "stream_url": "http://68.228.75.37:8080/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013014.jpg",
@@ -5958,7 +5986,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "9193d71a-3ee1-5bb6-b153-4c1ef73e9fcd",
@@ -5989,7 +6017,7 @@
   },
   {
     "id": "40dd1668-70f5-5639-8c24-c3b878d46539",
-    "title": "Dim Indoor Equipment View",
+    "title": "3D Printer Build Plate and Rails",
     "stream_url": "http://212.235.186.174:8080/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013012.jpg",
@@ -6012,11 +6040,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "08c7cc78-07ee-5443-8bde-c4a7cd6135cb",
-    "title": "Truck and Parking Area",
+    "title": "Paved Yard and Chain-Link Gate",
     "stream_url": "http://63.46.166.135:8091/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013011.jpg",
@@ -6039,7 +6067,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "46902a57-a499-5185-95bb-545cebc1ecfa",
@@ -6178,7 +6206,7 @@
   },
   {
     "id": "c20d35d0-9ca5-57aa-b3cc-a55542052f70",
-    "title": "Greenhouse Aisles in Infrared",
+    "title": "Service Paths between Greenhouses",
     "stream_url": "http://59.26.254.88:8004/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1013002.jpg",
@@ -6201,7 +6229,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "20418bc3-8104-5049-b28e-f168d70ce4fa",
@@ -6394,7 +6422,7 @@
   },
   {
     "id": "a2297464-8930-5a9b-9fde-aaa361321868",
-    "title": "Indoor Equipment in Four Infrared Views",
+    "title": "Greenhouse Seedbeds and Work Area",
     "stream_url": "http://115.31.98.57:8004/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012988.jpg",
@@ -6417,7 +6445,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "575aa683-e8c7-533d-951c-11793cfc06e5",
@@ -6470,10 +6498,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "streets"
+      "streets",
+      "roads"
     ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c67b7a8e-b1b5-53a5-847d-9a55c74546d7",
@@ -6747,7 +6776,7 @@
   },
   {
     "id": "bdbdb2e8-8897-5a83-8e9f-199f81e4d4ad",
-    "title": "Parked Car in a Paved Yard",
+    "title": "Paved Yard beside Collection Kiosks",
     "stream_url": "http://114.69.31.170:18080/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012971.jpg",
@@ -6770,7 +6799,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "211701e4-2553-54f1-9053-e617ff8a0479",
@@ -7038,9 +7067,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "shops"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fcf02e60-ea44-534b-99e3-0e608c97dee9",
@@ -7152,7 +7183,7 @@
   },
   {
     "id": "9ef91e99-314f-5672-95cc-689cc152bbec",
-    "title": "Paved Service Yard",
+    "title": "Refuse Truck in a Service Yard",
     "stream_url": "http://122.21.169.50:8080/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012954.jpg",
@@ -7175,7 +7206,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "b2599c52-4a1b-531e-8c41-00acd134b322",
@@ -7314,7 +7345,7 @@
   },
   {
     "id": "bfa907cc-8273-5eb2-ab40-da31e4ed643f",
-    "title": "Storage Rooms in Four Infrared Views",
+    "title": "Greenhouse Work Areas in Four Views",
     "stream_url": "http://121.187.247.79:8004/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012948.jpg",
@@ -7337,7 +7368,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "36846ab3-2dc7-5743-92f8-9e49ec409f2f",
@@ -7589,7 +7620,7 @@
   },
   {
     "id": "9f232ef8-9446-5e18-a991-b4c6dce3d4c9",
-    "title": "Dim Outdoor Roof View",
+    "title": "Satellite Dish above a Garden",
     "stream_url": "http://106.176.46.20:9090/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012936.jpg",
@@ -7612,7 +7643,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "63a965ab-4207-5080-b23a-3322ea825afc",
@@ -7834,7 +7865,7 @@
   },
   {
     "id": "76688302-a62d-5263-9590-ee592cff8f99",
-    "title": "Indoor Storage Racks in Infrared",
+    "title": "Cattle Barn and Feeding Aisle",
     "stream_url": "http://218.149.108.119:8004/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012927.jpg",
@@ -7855,9 +7886,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "animals"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "03d02848-f620-5480-b878-1f5e953c9a47",
@@ -7944,7 +7977,7 @@
   },
   {
     "id": "55d199b5-3832-5726-9ff7-d4706159bb8b",
-    "title": "Camera View — Vancouver",
+    "title": "3D Printer Bed and Print Head",
     "stream_url": "http://154.5.232.69:8080/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012920.jpg",
@@ -7967,7 +8000,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "560920a0-6ebf-5612-a948-c002b40990a6",
@@ -8025,7 +8058,7 @@
   },
   {
     "id": "b81a4107-11d2-5d51-b157-9dedd75d2aa3",
-    "title": "Outdoor Camera View",
+    "title": "Gravel Pull-Off beside a Curving Road",
     "stream_url": "http://222.229.45.109:8080/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012916.jpg",
@@ -8046,9 +8079,11 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "roads"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "598e63c5-c38e-5338-acdf-c90e852e848b",
@@ -8220,7 +8255,7 @@
   },
   {
     "id": "d1193e06-3711-57ff-96cb-ac035602d964",
-    "title": "Greenhouse Aisle under Red Lights",
+    "title": "Cattle Stalls and Feeding Aisle",
     "stream_url": "http://211.230.238.206:8004/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012908.jpg",
@@ -8241,9 +8276,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "animals"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "9734fb73-1aa5-5478-84b5-7fc4a0bf5630",
@@ -8467,7 +8504,7 @@
   },
   {
     "id": "dd9d8fb9-97b2-5f17-817e-d05c486a972a",
-    "title": "Railings",
+    "title": "Collection Kiosks beside a Fence",
     "stream_url": "http://115.179.18.13:18080/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1012894.jpg",
@@ -8490,7 +8527,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f0ca34cb-0691-5f86-97f4-3fe9e4813313",
@@ -8706,9 +8743,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "churches"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "08795f02-f4be-52f5-81b6-21e0024b3686",
@@ -8739,7 +8778,7 @@
   },
   {
     "id": "47a60d61-d063-59d5-81ed-8ce6815fa5a7",
-    "title": "Building Exterior in Four Views",
+    "title": "Four Views of a Garage and Parked Vehicle",
     "stream_url": "http://202.84.95.175:82/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012883.jpg",
@@ -8762,7 +8801,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "7a4f7b8a-0e0a-53a2-8aec-10c4488cb844",
@@ -8793,7 +8832,7 @@
   },
   {
     "id": "ed3a19bd-5a09-561f-b666-b3412098f6a8",
-    "title": "Tree Line in Infrared",
+    "title": "Solar Panels at the Edge of Woodland",
     "stream_url": "http://114.146.234.91:8085/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012881.jpg",
@@ -8816,11 +8855,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "1609d709-ddad-5f52-bc67-72e2c2d62952",
-    "title": "Camera View — Fukushima",
+    "title": "Workshop Shelving and Workbench",
     "stream_url": "http://153.167.76.107:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012880.jpg",
@@ -8843,7 +8882,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "0566dea4-42c1-5d8c-9f33-5d570c7a0d5c",
@@ -8874,7 +8913,7 @@
   },
   {
     "id": "f382ce90-010e-5a80-91f4-fb3c526fe0d1",
-    "title": "Wet Street Intersection",
+    "title": "Paved Yard beside a Street",
     "stream_url": "http://115.65.242.195:50102/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012877.jpg",
@@ -8896,15 +8935,14 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "streets",
-      "weather"
+      "streets"
     ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f6a9807f-ffec-58f0-9f1a-8774c0125f0c",
-    "title": "Camera View — Tokyo",
+    "title": "Driveway and Tiled Roofs",
     "stream_url": "http://210.146.242.157:9000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012875.jpg",
@@ -8927,7 +8965,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "6620ddc0-fdb9-5019-a8df-9293fa88ffd2",
@@ -9041,7 +9079,7 @@
   },
   {
     "id": "dec68b74-1be2-5b72-aef1-8e8eda22085b",
-    "title": "Camera View — Oita",
+    "title": "Race Circuit and Pedestrian Overpass",
     "stream_url": "http://202.124.60.245/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012870.jpg",
@@ -9062,13 +9100,16 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "sport",
+      "bridges"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "75c801f3-0674-5ac3-b2cc-44e82e59ae60",
-    "title": "Room and Window",
+    "title": "Paved Yard and Garden Shrubs",
     "stream_url": "http://58.88.19.98:10081/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012869.jpg",
@@ -9091,7 +9132,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "5189d0fc-11f3-54e7-9226-975af2168055",
@@ -9125,7 +9166,7 @@
   },
   {
     "id": "c501f9ef-0fb7-5776-9edc-57bcc0539a80",
-    "title": "Camera View — Tokyo",
+    "title": "Wall Clock Close-Up",
     "stream_url": "http://36.53.210.134:10001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012867.jpg",
@@ -9148,11 +9189,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "b2fd33dc-7f51-50a9-9a56-839e99729238",
-    "title": "Camera View — Miyako",
+    "title": "Workshop Floor and Storage Bins",
     "stream_url": "http://101.128.151.31:82/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012866.jpg",
@@ -9175,7 +9216,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "79ce4b4c-ede9-595b-969b-2fdb259b7c82",
@@ -9235,7 +9276,7 @@
   },
   {
     "id": "0c61a9c0-ea53-5951-9a89-7c0daeee436e",
-    "title": "Camera View — Mino",
+    "title": "Factory Floor and Machinery",
     "stream_url": "http://202.73.221.28:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012860.jpg",
@@ -9258,7 +9299,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "5783b22b-7475-58d9-8367-e618ce310762",
@@ -9289,7 +9330,7 @@
   },
   {
     "id": "551957aa-3b0c-562d-94fb-3f0990efc973",
-    "title": "Camera View — Tokyo",
+    "title": "Workshop Office and Equipment",
     "stream_url": "http://121.117.222.25:81/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012857.jpg",
@@ -9312,11 +9353,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "9f68b0a6-90b9-5d2d-bbd0-93fde901f542",
-    "title": "Outdoor Ground under Blue Light",
+    "title": "Meadow and Wooded Hills",
     "stream_url": "http://111.89.181.59:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012856.jpg",
@@ -9337,9 +9378,11 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "landscape"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "ab19126b-2330-546c-9e78-d5a30a736601",
@@ -9370,7 +9413,7 @@
   },
   {
     "id": "dae43399-5288-5073-80da-0d550fccf476",
-    "title": "Camera View — Yokkaichi",
+    "title": "Workshop with Boxes and Shelving",
     "stream_url": "http://202.232.35.94:8081/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012850.jpg",
@@ -9393,7 +9436,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "1492bd9e-9a4b-596c-a7b1-869e22b9547b",
@@ -9424,7 +9467,7 @@
   },
   {
     "id": "d47f759c-d096-55ff-a9bf-9b8f8faf0a8a",
-    "title": "Dim Roof and Building Exterior",
+    "title": "Snow-Covered Mountain Summit",
     "stream_url": "http://153.221.224.165:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012848.jpg",
@@ -9445,9 +9488,12 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "mountains",
+      "landscape"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "e8c5de19-7663-5602-9722-4a0c079dd405",
@@ -9480,7 +9526,7 @@
   },
   {
     "id": "d7034385-b467-5038-b8fd-0d08a852e1b3",
-    "title": "Outdoor Passage under Blue Light",
+    "title": "Covered Loading Bay",
     "stream_url": "http://59.146.172.174:5006/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012845.jpg",
@@ -9503,7 +9549,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "4467f779-2e0e-5080-9e7a-28f81267ac34",
@@ -9621,7 +9667,7 @@
   },
   {
     "id": "be6fbeda-b812-545e-8bce-73b063168eba",
-    "title": "Sheltered Outdoor Passage",
+    "title": "Hay Mound in a Covered Barn",
     "stream_url": "http://218.47.215.235:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012837.jpg",
@@ -9644,11 +9690,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "cb3d7056-5cc8-58c7-bce0-08b3d4d7fb70",
-    "title": "Corrupted Image with Vertical Stripes",
+    "title": "Office Worktables and Computer Monitors",
     "stream_url": "http://211.19.101.221:5001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012836.jpg",
@@ -9671,7 +9717,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "813558af-7d1e-56ee-aa7b-c3876eb760fd",
@@ -9734,7 +9780,7 @@
   },
   {
     "id": "7a7e2e6b-ff4c-5eb9-93bb-dd1d1a10286b",
-    "title": "Indoor Ceiling Light",
+    "title": "Arched Indoor Passage",
     "stream_url": "http://114.176.65.107:8081/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012829.jpg",
@@ -9757,11 +9803,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "ad849a14-8d1e-5d40-8b16-46c1977e4374",
-    "title": "Close-Up of Circular Equipment",
+    "title": "River Rapids and a Wooded Bank",
     "stream_url": "http://121.92.219.229:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012828.jpg",
@@ -9782,13 +9828,16 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "rivers",
+      "nature"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "7b4e2e66-6f9b-50c8-a8f5-7e5ec0334727",
-    "title": "Camera View — Morioka",
+    "title": "Raised Solar Panels beside a Service Path",
     "stream_url": "http://153.142.223.83:10081/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012827.jpg",
@@ -9811,7 +9860,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fafdc81c-e651-5749-86d0-a21c6d09a7f5",
@@ -9898,7 +9947,7 @@
   },
   {
     "id": "9d674a43-17f5-5972-b17d-3f04052adb7a",
-    "title": "Camera View — Tokyo",
+    "title": "Workshop Aisle and Equipment",
     "stream_url": "http://121.117.222.25:82/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012822.jpg",
@@ -9921,11 +9970,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "01908bbf-713c-50d4-80e8-831bcf3820f4",
-    "title": "Outdoor Camera View",
+    "title": "Industrial Yard and Access Track",
     "stream_url": "http://153.217.79.211:8000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012820.jpg",
@@ -9948,11 +9997,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "5803ceb9-7414-5a86-b805-7ae6534f3bab",
-    "title": "Paved Yard in Infrared",
+    "title": "Parking Area beside a Curb",
     "stream_url": "http://153.163.69.156:82/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012818.jpg",
@@ -9973,9 +10022,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "parking"
+    ],
     "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f79f658e-5c69-5cdb-8b87-98c1696f842f",
@@ -10901,7 +10952,7 @@
   },
   {
     "id": "b4b31df5-9b91-4681-9605-011cecba1d8c",
-    "title": "Slupsk Traffic Camera",
+    "title": "City Junction beside a Church",
     "stream_url": "http://193.242.215.2:8001/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/242295.jpg",
@@ -10923,10 +10974,12 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "traffic"
+      "streets",
+      "traffic",
+      "churches"
     ],
     "created_at": "2026-10-13T05:28:43.937Z",
-    "modified_at": "2026-10-31T00:14:26.163Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2af5eea8-7524-45aa-aa56-d4194fc08555",
@@ -11415,7 +11468,7 @@
   },
   {
     "id": "97ea580c-2146-4068-9a54-bc7a7b54f45b",
-    "title": "Linz Harbour View",
+    "title": "Danube Bridge and Riverside Docks in Linz",
     "stream_url": "http://80.66.36.54:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://80.66.36.54/record/current.jpg",
@@ -11437,12 +11490,13 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "harbours",
-      "traffic",
-      "rivers"
+      "rivers",
+      "bridges",
+      "boats",
+      "waterfront"
     ],
     "created_at": "2026-10-12T16:28:43.937Z",
-    "modified_at": "2026-10-31T00:14:26.163Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2e9196a8-e5ea-480b-b6a5-f895488ea658",
@@ -11558,7 +11612,7 @@
   },
   {
     "id": "b528bfc9-2654-4a97-9e3e-89427e0cbac9",
-    "title": "Road View",
+    "title": "Two-Lane Road beside a Drainage Channel",
     "stream_url": "http://101.128.184.168:3151/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012755.jpg",
@@ -11584,7 +11638,7 @@
       "traffic"
     ],
     "created_at": "2026-10-12T12:58:43.937Z",
-    "modified_at": "2026-10-12T12:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2535652c-7136-486b-9dec-4bee4af3509f",
@@ -11615,7 +11669,7 @@
   },
   {
     "id": "4cdcc51e-7d93-4bcc-9989-a6e6eb06001e",
-    "title": "Saitama Traffic Camera",
+    "title": "Multi-Lane Avenue and Office Buildings",
     "stream_url": "http://124.155.113.18:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://124.155.113.18/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1",
@@ -11637,10 +11691,12 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "traffic"
+      "streets",
+      "traffic",
+      "city views"
     ],
     "created_at": "2026-10-12T11:28:43.937Z",
-    "modified_at": "2026-10-16T04:42:09.210Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8c145a81-4fbe-497e-90a2-e23605ff8e24",
@@ -11727,7 +11783,7 @@
   },
   {
     "id": "a2e1678f-e970-4e3d-a404-d55cbf00a8c5",
-    "title": "Boca Raton Camera",
+    "title": "Warehouse Interior with Service Vans",
     "stream_url": "http://68.66.157.38:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://68.66.157.38/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1",
@@ -11750,7 +11806,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-10-12T08:28:43.937Z",
-    "modified_at": "2026-10-16T02:42:09.210Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "a50ab9c9-dd11-4306-8b2c-db9da9079bb5",
@@ -11840,7 +11896,7 @@
   },
   {
     "id": "56f07987-dc52-435d-ac0b-a402df00e95d",
-    "title": "Riverview City View",
+    "title": "Waterfront Buildings and Tree-Lined Shore",
     "stream_url": "http://107.144.23.202:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://107.144.23.202/axis-cgi/jpg/image.cgi",
@@ -11862,10 +11918,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "city views"
+      "city views",
+      "waterfront"
     ],
     "created_at": "2026-10-12T05:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "edbc89a5-4bc7-4716-9b07-f2d98e69273b",
@@ -12557,7 +12614,7 @@
   },
   {
     "id": "58c4cd60-9eef-4d6d-95f9-e4cc4cf22d41",
-    "title": "Derio Beach View",
+    "title": "Beach and Waterfront Promenade",
     "stream_url": "http://82.130.141.93:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://82.130.141.93/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1",
@@ -12583,7 +12640,7 @@
       "bays"
     ],
     "created_at": "2026-10-11T11:28:43.937Z",
-    "modified_at": "2026-10-11T11:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c298e1e4-403c-45d5-ae0b-4a2496f622a0",
@@ -13080,7 +13137,7 @@
   },
   {
     "id": "c98c1f38-74bd-4ec6-8164-ee089a8b763b",
-    "title": "Sofia Traffic Camera",
+    "title": "Street and Building Entrances in Split View",
     "stream_url": "http://31.13.201.184:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://31.13.201.184/record/current.jpg",
@@ -13102,10 +13159,11 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
+      "streets",
       "traffic"
     ],
     "created_at": "2026-10-10T22:28:43.937Z",
-    "modified_at": "2026-10-10T22:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "114b4e29-ab70-4059-a10c-d83d52b198d2",
@@ -13395,7 +13453,7 @@
   },
   {
     "id": "4aa6584c-3d59-427e-bbf0-a43c63f882f2",
-    "title": "Salandra Traffic Camera",
+    "title": "Paved Town Square and Surrounding Buildings",
     "stream_url": "http://79.8.16.194:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://79.8.16.194/record/current.jpg",
@@ -13417,10 +13475,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "traffic"
+      "squares",
+      "architecture"
     ],
     "created_at": "2026-10-10T14:28:43.937Z",
-    "modified_at": "2026-10-26T03:09:35.950Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "370bc44e-a9cb-4c8a-9a1b-482e06e3e8aa",
@@ -13480,7 +13539,7 @@
   },
   {
     "id": "37c9bfee-65b9-41a4-b2ad-8040addcb7ab",
-    "title": "Nuremberg Nature Camera",
+    "title": "Town Lights across a Mountain Valley",
     "stream_url": "http://217.91.0.13:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://217.91.0.13/record/current.jpg",
@@ -13502,15 +13561,16 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "nature",
-      "mountains"
+      "city views",
+      "mountains",
+      "landscape"
     ],
     "created_at": "2026-10-10T12:28:43.937Z",
-    "modified_at": "2026-10-10T12:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "95802439-a917-4300-a6e1-0ac07856ecaa",
-    "title": "Rooftops and Distant Hills",
+    "title": "Solar Panels and Distant Hills",
     "stream_url": "http://124.255.240.247:81/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012684.jpg",
@@ -13535,7 +13595,7 @@
       "landscape"
     ],
     "created_at": "2026-10-10T11:58:43.937Z",
-    "modified_at": "2026-10-10T11:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c214f785-5007-4a0e-a21a-3c91660bb903",
@@ -13568,7 +13628,7 @@
   },
   {
     "id": "ba58fd5e-4880-4a48-a755-fc63853ab8e5",
-    "title": "Animal Enclosure",
+    "title": "Indoor Kennels and Metal Gates",
     "stream_url": "http://75.99.178.3:3561/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012678.jpg",
@@ -13593,11 +13653,11 @@
       "animals"
     ],
     "created_at": "2026-10-10T09:58:43.937Z",
-    "modified_at": "2026-10-10T09:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f76bbaeb-f1e4-40a2-85e4-6c477e31747f",
-    "title": "Orlando Boat Camera",
+    "title": "Waterfront Piers and Houses",
     "stream_url": "http://97.76.161.227:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://97.76.161.227/axis-cgi/jpg/image.cgi",
@@ -13619,11 +13679,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "boats",
-      "harbours"
+      "waterfront",
+      "boats"
     ],
     "created_at": "2026-10-10T09:28:43.937Z",
-    "modified_at": "2026-10-10T09:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d0d806ea-915f-44f3-9161-74486fc59bbd",
@@ -13793,7 +13853,7 @@
   },
   {
     "id": "0d2d6f43-92b4-4d00-bac2-1a054bf4b832",
-    "title": "Teplice City View",
+    "title": "Town Square and Illuminated Buildings",
     "stream_url": "http://62.77.122.122:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://62.77.122.122/axis-cgi/jpg/image.cgi",
@@ -13815,10 +13875,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "city views"
+      "city views",
+      "squares"
     ],
     "created_at": "2026-10-10T04:28:43.937Z",
-    "modified_at": "2026-10-10T04:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "4ad39c63-41bc-4579-b05d-b9fc2fa2694e",
@@ -13876,7 +13937,7 @@
   },
   {
     "id": "3fdff2a8-9a95-4828-9040-c18ede395bea",
-    "title": "Orlando Beach View",
+    "title": "Sandy Beach and Access Walkway",
     "stream_url": "http://97.76.27.170:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://97.76.27.170/axis-cgi/jpg/image.cgi",
@@ -13902,7 +13963,7 @@
       "sea views"
     ],
     "created_at": "2026-10-10T02:28:43.937Z",
-    "modified_at": "2026-10-25T21:39:35.950Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "ef543f56-7be2-4740-98cc-48463205d0f1",
@@ -13991,7 +14052,7 @@
   },
   {
     "id": "7fb7f8c9-0e99-46da-b366-b1e4af7d5f6e",
-    "title": "Higashimatsuyama Traffic Camera",
+    "title": "Parking Lot Entrance and Ticket Barriers",
     "stream_url": "http://110.4.179.61:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://110.4.179.61/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1",
@@ -14013,10 +14074,10 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "traffic"
+      "parking"
     ],
     "created_at": "2026-10-09T23:28:43.937Z",
-    "modified_at": "2026-10-15T03:33:34.149Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3b9e957b-bb7e-47ad-8416-2ada6a3fda20",
@@ -14188,7 +14249,7 @@
   },
   {
     "id": "0a82a495-821e-429f-b814-d5e452a1ff4b",
-    "title": "Bucharest Traffic Camera",
+    "title": "Urban Road and Pedestrian Crossing",
     "stream_url": "http://86.121.159.16:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/932097.jpg",
@@ -14210,10 +14271,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
+      "streets",
       "traffic"
     ],
     "created_at": "2026-10-09T18:28:43.937Z",
-    "modified_at": "2026-10-09T18:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f510727c-54e5-4d0a-8813-8e932796ce64",
@@ -14443,7 +14505,7 @@
   },
   {
     "id": "a9464e11-aac7-404b-a637-5a9c4c5a6f5b",
-    "title": "Equipment Control Panel",
+    "title": "Car Wash Program Screen",
     "stream_url": "http://80.13.184.18:98/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012645.jpg",
@@ -14466,7 +14528,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-10-09T11:58:43.937Z",
-    "modified_at": "2026-10-09T11:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c8c3d3c5-2d0f-4c57-bd68-72a979a80e49",
@@ -15667,7 +15729,7 @@
   },
   {
     "id": "b0fdc50a-45f2-4a71-859d-7d784a1defff",
-    "title": "Gravel Courtyard and White House",
+    "title": "Lawn and Swing Set in Front of a House",
     "stream_url": "http://114.174.170.158/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012586.jpg",
@@ -15692,7 +15754,7 @@
       "architecture"
     ],
     "created_at": "2026-10-08T04:58:43.937Z",
-    "modified_at": "2026-10-19T21:25:34.483Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c56e038a-e92d-44d9-acbf-fbf5dd7525df",
@@ -17580,7 +17642,7 @@
   },
   {
     "id": "d0807d16-84f8-4fa9-8872-f08aaf469118",
-    "title": "Arvidsjaur",
+    "title": "Arvidsjaur Town Centre and Main Road",
     "stream_url": "https://www.youtube-nocookie.com/embed/Dnw_l8f9rUc?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/Dnw_l8f9rUc/hqdefault.jpg",
@@ -17602,10 +17664,12 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
+      "city views",
+      "streets",
       "traffic"
     ],
     "created_at": "2026-10-06T04:28:43.937Z",
-    "modified_at": "2026-10-13T06:03:34.149Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "20b9153c-bb0b-4513-9fcc-01cdf147467d",
@@ -17838,7 +17902,7 @@
   },
   {
     "id": "7b2e1f6a-4177-4dce-a590-423d6a6c2262",
-    "title": "Marina View",
+    "title": "Marina with Moored Boats and Hills",
     "stream_url": "http://153.225.135.209/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012503.jpg",
@@ -17866,7 +17930,7 @@
       "night views"
     ],
     "created_at": "2026-10-05T21:58:43.937Z",
-    "modified_at": "2026-10-05T21:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "53749125-d12e-47d9-8d46-03fb994d0ecf",
@@ -18018,7 +18082,7 @@
   },
   {
     "id": "1cf363df-eeae-4aab-a11e-da0f5ac095ce",
-    "title": "Equipment Control Panel",
+    "title": "Car Wash Program Screen",
     "stream_url": "http://81.250.228.238:88/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012498.jpg",
@@ -18041,7 +18105,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-10-05T17:58:43.937Z",
-    "modified_at": "2026-10-05T17:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "07420ebd-edb1-4109-b204-1ab4045170a9",
@@ -18393,7 +18457,7 @@
   },
   {
     "id": "456991a9-3afe-47fa-be4d-62a11f9fa363",
-    "title": "Missoula Camera",
+    "title": "Lake and Floating Dock beneath Wooded Hills",
     "stream_url": "http://216.14.224.48:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/967124.jpg",
@@ -18414,9 +18478,12 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "lakes",
+      "landscape"
+    ],
     "created_at": "2026-10-05T08:28:43.937Z",
-    "modified_at": "2026-10-16T23:51:48.681Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2661f175-4501-4fd1-b1bb-c72aba4ea7cc",
@@ -18678,7 +18745,7 @@
   },
   {
     "id": "3b049164-e9b7-43be-a1c4-e6ecf3cd6137",
-    "title": "Yard and Driveway View",
+    "title": "Garden Statue on a Terrace",
     "stream_url": "http://148.68.148.186/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012472.jpg",
@@ -18701,7 +18768,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-10-05T00:58:43.937Z",
-    "modified_at": "2026-10-05T00:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "4ad1f3e9-3171-4345-be53-e4d81f63137a",
@@ -18824,7 +18891,7 @@
   },
   {
     "id": "28df0b82-8dcb-4bac-8ee3-a166aefd5e1f",
-    "title": "Skyline",
+    "title": "Melbourne Skyline from Platinum Apartments",
     "stream_url": "https://www.youtube-nocookie.com/embed/l_8DrACHpwY?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/l_8DrACHpwY/hqdefault.jpg",
@@ -18846,11 +18913,10 @@
     "is_enabled": true,
     "is_popular": true,
     "categories": [
-      "landscape",
       "city views"
     ],
     "created_at": "2026-10-04T21:28:43.937Z",
-    "modified_at": "2026-10-12T15:03:34.149Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fa778166-f909-4b19-b351-a9e74d9593a8",
@@ -19230,7 +19296,7 @@
   },
   {
     "id": "96c6f49f-2969-47a3-bf54-856e6e10998d",
-    "title": "Steamboat Springs",
+    "title": "Steamboat Springs Ski Village and Mountain Slopes",
     "stream_url": "https://www.youtube-nocookie.com/embed/0GKH_DSg_v0?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/0GKH_DSg_v0/hqdefault.jpg",
@@ -19256,7 +19322,7 @@
       "ski resorts"
     ],
     "created_at": "2026-10-04T11:28:43.937Z",
-    "modified_at": "2026-10-04T11:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "1d55af31-b9b9-4964-b950-664a9c05ff38",
@@ -19755,7 +19821,7 @@
   },
   {
     "id": "e0167015-5f78-4fdb-a567-d4995609df31",
-    "title": "Mont-Saxonnex Nature Camera",
+    "title": "Les Karellis Ski Resort Base Area",
     "stream_url": "https://www.youtube-nocookie.com/embed/vVdepOnLGWg?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/vVdepOnLGWg/hqdefault.jpg",
@@ -19777,11 +19843,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "nature",
-      "ski resorts"
+      "ski resorts",
+      "mountains"
     ],
     "created_at": "2026-10-03T22:28:43.937Z",
-    "modified_at": "2026-10-11T21:42:09.210Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d954144e-fa16-4b87-b237-93c2ea0d4d8f",
@@ -21223,7 +21289,7 @@
   },
   {
     "id": "d1375edc-2c91-47cb-8089-d3c4b21cbbd9",
-    "title": "Obscured or Low-Visibility Camera View",
+    "title": "Covered Terrace and Garden Trees",
     "stream_url": "http://100.11.29.140:8081/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012385.jpg",
@@ -21246,7 +21312,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-10-02T09:58:43.937Z",
-    "modified_at": "2026-10-02T09:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "9040e413-67f2-4abe-8ca6-7c21ef57134a",
@@ -21336,7 +21402,7 @@
   },
   {
     "id": "1b9399a5-0d5f-486a-9301-16a3254a758b",
-    "title": "Animal Enclosure",
+    "title": "Indoor Dog Kennel beside a Service Aisle",
     "stream_url": "http://75.99.178.3:3567/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012381.jpg",
@@ -21361,7 +21427,7 @@
       "animals"
     ],
     "created_at": "2026-10-02T06:58:43.937Z",
-    "modified_at": "2026-10-02T06:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "07317a3a-5b1e-4b8a-b7ec-ff9d0f1cfd98",
@@ -21682,7 +21748,7 @@
   },
   {
     "id": "b5f13e3c-c061-4472-b63c-c6d86121f9fd",
-    "title": "Animal Enclosure",
+    "title": "Indoor Dog Kennels from Above",
     "stream_url": "http://75.99.178.3:3562/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012369.jpg",
@@ -21707,7 +21773,7 @@
       "animals"
     ],
     "created_at": "2026-10-01T21:58:43.937Z",
-    "modified_at": "2026-10-01T21:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "798167c0-71bb-48a0-b077-dc8391727edc",
@@ -22002,7 +22068,7 @@
   },
   {
     "id": "636c21f7-bea8-4519-b74d-a022defadb6d",
-    "title": "Parked Car",
+    "title": "Paved Road from Above",
     "stream_url": "http://118.82.60.27:81/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012355.jpg",
@@ -22024,10 +22090,10 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "parking"
+      "roads"
     ],
     "created_at": "2026-10-01T13:58:43.937Z",
-    "modified_at": "2026-10-01T13:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "7bc931e8-43cd-44c6-a1e4-e114553e06ad",
@@ -23118,7 +23184,7 @@
   },
   {
     "id": "8d9b6442-fb63-458f-8298-63269bb243d6",
-    "title": "City Panorama",
+    "title": "City Rooftops and Street Grid",
     "stream_url": "http://124.87.34.130:81/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012311.jpg",
@@ -23144,7 +23210,7 @@
       "night views"
     ],
     "created_at": "2026-09-30T09:58:43.937Z",
-    "modified_at": "2026-09-30T09:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "6f1b8c45-47e7-4335-8d85-3706ea1c5ed0",
@@ -23733,7 +23799,7 @@
   },
   {
     "id": "1232e5cc-2ea9-49c0-bd2a-cf5b9bc070a3",
-    "title": "Garage Entrance",
+    "title": "Covered Parking Spaces and Garage Entrance",
     "stream_url": "http://153.171.55.153:10000/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012289.jpg",
@@ -23754,9 +23820,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "parking"
+    ],
     "created_at": "2026-09-29T18:58:43.937Z",
-    "modified_at": "2026-09-29T18:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "11490df8-4f20-4545-949c-9b3ce5bf2ca7",
@@ -26827,7 +26895,7 @@
   },
   {
     "id": "db3adb2c-be0f-439c-a421-8281e02f8dc6",
-    "title": "Yard and Driveway View",
+    "title": "Enclosed Courtyard and Glass Doors",
     "stream_url": "http://177.5.174.233:9999/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012150.jpg",
@@ -26850,7 +26918,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-26T13:58:43.937Z",
-    "modified_at": "2026-09-26T13:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "673299bd-e5c2-4435-bbe9-2766245ed3b2",
@@ -27083,7 +27151,7 @@
   },
   {
     "id": "a3308859-6794-4ef6-9d68-f9936709308e",
-    "title": "Camera restart and diagnostic screen",
+    "title": "Hall with Rows of Chairs and a Covered Table",
     "stream_url": "http://122.186.233.16/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012143.jpg",
@@ -27106,7 +27174,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-26T06:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "50b5cfeb-1ce7-4675-9b80-cf3e6005c0d3",
@@ -27169,7 +27237,7 @@
   },
   {
     "id": "4e9b6413-03bd-4ef5-abf5-3275ce9266a4",
-    "title": "Business Entrance",
+    "title": "Vending Machines beside a Road",
     "stream_url": "http://180.32.59.197:8085/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012141.jpg",
@@ -27194,7 +27262,7 @@
       "shops"
     ],
     "created_at": "2026-09-26T04:58:43.937Z",
-    "modified_at": "2026-09-26T04:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "4df70992-9b2d-4362-8446-92009403f3bc",
@@ -27718,7 +27786,7 @@
   },
   {
     "id": "4a98695d-7bad-461a-b5d6-ad2307eb9d5d",
-    "title": "Construction Site",
+    "title": "High-Rise Construction Site",
     "stream_url": "http://5.106.18.32/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012123.jpg",
@@ -27741,7 +27809,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-25T14:58:43.937Z",
-    "modified_at": "2026-09-25T14:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "da969a70-d205-429a-9a50-0a233044a91b",
@@ -28089,7 +28157,7 @@
   },
   {
     "id": "e8264089-4743-4d8e-89ed-975913673b66",
-    "title": "Yard and Driveway View",
+    "title": "Utility Room with Pipes and Equipment",
     "stream_url": "http://93.181.37.242:92/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012112.jpg",
@@ -28112,7 +28180,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-25T05:58:43.937Z",
-    "modified_at": "2026-09-25T05:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "82894685-ef7e-40ab-9e98-9e0c59541f9c",
@@ -29391,7 +29459,7 @@
   },
   {
     "id": "59264c9e-9f76-4d58-ba36-43f877b67cf7",
-    "title": "Surfside Beach",
+    "title": "Beach View from River City Café",
     "stream_url": "https://www.youtube-nocookie.com/embed/PdudbIiVIKQ?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/PdudbIiVIKQ/hqdefault.jpg",
@@ -29417,7 +29485,7 @@
       "sea views"
     ],
     "created_at": "2026-09-23T21:28:43.937Z",
-    "modified_at": "2026-09-23T21:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fb37496b-f804-4fa6-be89-6c42d24b61b7",
@@ -29824,7 +29892,7 @@
   },
   {
     "id": "8e2d6c34-ba80-41a8-9052-10a7695770b7",
-    "title": "Overexposed Camera View",
+    "title": "Household Storage and Shelving",
     "stream_url": "http://45.133.107.202:88/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012060.jpg",
@@ -29847,7 +29915,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-23T10:58:43.937Z",
-    "modified_at": "2026-09-23T10:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d22d9d6b-fdcf-46ff-8340-cc9c83321949",
@@ -30173,7 +30241,7 @@
   },
   {
     "id": "7fefca4f-3f8b-412f-beda-862cab303c2e",
-    "title": "Industrial Workshop",
+    "title": "Utility Room with a Pressure Tank",
     "stream_url": "http://80.178.99.163/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1012042.jpg",
@@ -30196,7 +30264,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-23T01:58:43.937Z",
-    "modified_at": "2026-09-23T01:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "e12ee2b5-66f2-4df4-8f32-804a7bf37313",
@@ -31042,7 +31110,7 @@
   },
   {
     "id": "f288a50a-a1c0-4455-bbd7-901143ed51f6",
-    "title": "North Conway",
+    "title": "North Conway Village Main Street",
     "stream_url": "https://www.youtube-nocookie.com/embed/H8bFFw-0ZQE?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/H8bFFw-0ZQE/hqdefault.jpg",
@@ -31064,10 +31132,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
+      "streets",
       "traffic"
     ],
     "created_at": "2026-09-22T04:28:43.937Z",
-    "modified_at": "2026-10-06T00:42:09.210Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3fd370fd-58fb-474d-bb0a-10b6daa3883c",
@@ -31514,7 +31583,7 @@
   },
   {
     "id": "cd0197e6-dfd1-422f-8780-7707cf040017",
-    "title": "Unavailable Camera",
+    "title": "Roof and Fenced Courtyard",
     "stream_url": "http://187.103.88.18:3000/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1011995.jpg",
@@ -31537,11 +31606,11 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-21T16:58:43.937Z",
-    "modified_at": "2026-09-21T16:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8da84aaf-7fb9-41ec-8b8f-0d022af1f1b8",
-    "title": "Workshop Storage and Tools",
+    "title": "Indoor Corridor with a Traffic Cone",
     "stream_url": "http://61.216.171.212:119/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1011994.jpg",
@@ -31564,7 +31633,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-21T15:58:43.937Z",
-    "modified_at": "2026-10-19T21:25:34.483Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2ff4a88e-7611-4b5c-b339-4d4a33303055",
@@ -32242,7 +32311,7 @@
   },
   {
     "id": "8143f75f-222e-4a95-b2aa-1a47d60a2826",
-    "title": "Camera restart and diagnostic screen",
+    "title": "Enclosed Yard and Metal Gate",
     "stream_url": "http://178.194.205.116:9000/cgi-bin/snapshot.cgi?COUNTER",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1011973.jpg",
@@ -32265,7 +32334,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-20T22:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8b664403-e1d3-47af-8d9a-83727c0424e0",
@@ -33262,7 +33331,7 @@
   },
   {
     "id": "295a6719-d06b-447e-9817-3581d0b0a1db",
-    "title": "Fort Morgan",
+    "title": "Glenn Miller Park, Fort Morgan",
     "stream_url": "https://www.youtube-nocookie.com/embed/OhpHaGm0Gxw?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/OhpHaGm0Gxw/hqdefault.jpg",
@@ -33284,10 +33353,10 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "traffic"
+      "landscape"
     ],
     "created_at": "2026-09-19T21:28:43.937Z",
-    "modified_at": "2026-10-04T21:12:09.210Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f8159756-ae81-43d6-adac-7d1c0bb45f89",
@@ -34597,7 +34666,7 @@
   },
   {
     "id": "7a51c67f-7e0c-409e-9662-3a34cbfbe100",
-    "title": "Ormond Beach",
+    "title": "Ormond-by-the-Sea North Beach",
     "stream_url": "https://www.youtube-nocookie.com/embed/P6oEr7toC3E?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/P6oEr7toC3E/hqdefault.jpg",
@@ -34623,7 +34692,7 @@
       "sea views"
     ],
     "created_at": "2026-09-18T12:28:43.937Z",
-    "modified_at": "2026-10-04T10:03:34.149Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2b977292-694f-43eb-88d3-88fed72fccaa",
@@ -35116,7 +35185,7 @@
   },
   {
     "id": "86a3ca60-8b08-407f-bfe2-2906f28b1c72",
-    "title": "Havre de Grace",
+    "title": "Havre de Grace Waterfront from the Decoy Camera",
     "stream_url": "https://www.youtube-nocookie.com/embed/uOC4CPHiOFM?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/uOC4CPHiOFM/hqdefault.jpg",
@@ -35142,7 +35211,7 @@
       "bays"
     ],
     "created_at": "2026-09-17T23:28:43.937Z",
-    "modified_at": "2026-10-16T18:30:23.741Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d26142c4-ad29-48f0-8a6b-6c9da278d1e5",
@@ -35323,7 +35392,7 @@
   },
   {
     "id": "f74f2b19-c3e9-4f8e-b6d6-54ebf9ebcb87",
-    "title": "Parking area",
+    "title": "Marked Parking Bays from Above",
     "stream_url": "http://68.187.7.203:10004/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011819.jpg",
@@ -35348,7 +35417,7 @@
       "parking"
     ],
     "created_at": "2026-09-17T17:58:43.937Z",
-    "modified_at": "2026-09-17T17:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8be60e94-7b31-4a39-94ba-7b90852f2e6c",
@@ -35582,7 +35651,7 @@
   },
   {
     "id": "cb33c1d7-549e-4ca2-9c77-17e9fa608a76",
-    "title": "Indistinct Camera View",
+    "title": "Paved Service Yard with Buckets and Hoses",
     "stream_url": "http://24.20.234.253:8000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011800.jpg",
@@ -35605,7 +35674,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-17T11:58:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "ff2a9495-68ed-4575-b385-bcc831b53954",
@@ -36140,7 +36209,7 @@
   },
   {
     "id": "81e99dc3-8177-431e-b9cf-0801dd94ff87",
-    "title": "Highway traffic",
+    "title": "Highway Toll Plaza and Approach Lanes",
     "stream_url": "http://103.151.177.124:221/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011733.jpg",
@@ -36166,7 +36235,7 @@
       "traffic"
     ],
     "created_at": "2026-09-16T21:58:43.937Z",
-    "modified_at": "2026-09-16T21:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "ceb3a319-811b-4d53-846e-f496885e1a03",
@@ -37945,7 +38014,7 @@
   },
   {
     "id": "ab358be0-876f-440d-8421-72673945fa0d",
-    "title": "Aparecida",
+    "title": "Aparecida and the National Shrine",
     "stream_url": "https://www.youtube-nocookie.com/embed/m2tH8rAcz7A?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/m2tH8rAcz7A/hqdefault.jpg",
@@ -37972,7 +38041,7 @@
       "city views"
     ],
     "created_at": "2026-09-15T01:28:43.937Z",
-    "modified_at": "2026-10-13T08:39:35.950Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "b377314d-1489-43be-9ba1-39694ffe3321",
@@ -38246,7 +38315,7 @@
   },
   {
     "id": "7d25036c-84db-4c2e-9b2b-f92c26c6c1c1",
-    "title": "Concrete Wall and Narrow Paved Passage",
+    "title": "Moored Boats in a Marina",
     "stream_url": "http://81.130.130.211:8196/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011555.jpg",
@@ -38267,9 +38336,13 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "marinas",
+      "boats",
+      "waterfront"
+    ],
     "created_at": "2026-09-14T17:58:43.937Z",
-    "modified_at": "2026-10-20T08:08:24.362Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3c1f0faf-d034-4dc0-aa3c-86d806a5a14c",
@@ -38333,7 +38406,7 @@
   },
   {
     "id": "6ce055d5-667a-4188-a4e3-8dab56589ae1",
-    "title": "Parking area",
+    "title": "Tree-Lined Parking Lot",
     "stream_url": "http://68.187.7.203:10001/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011536.jpg",
@@ -38358,7 +38431,7 @@
       "parking"
     ],
     "created_at": "2026-09-14T15:58:43.937Z",
-    "modified_at": "2026-09-14T15:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "012622c5-dea1-408c-98d1-dada2c9edc81",
@@ -38620,7 +38693,7 @@
   },
   {
     "id": "7444a418-3ac4-4e98-9174-f77a6e1fc282",
-    "title": "No video signal",
+    "title": "Open Sea and Horizon",
     "stream_url": "http://24.247.5.72:8051/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011500.jpg",
@@ -38641,9 +38714,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "sea views"
+    ],
     "created_at": "2026-09-14T08:58:43.937Z",
-    "modified_at": "2026-09-14T08:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "5b5c40c6-2374-4ce9-8fde-51c8630165ce",
@@ -39678,7 +39753,7 @@
   },
   {
     "id": "bb27b7b4-5a70-46d2-aad3-4c87e3c488c7",
-    "title": "Town square",
+    "title": "Town Square and Church in Skalica",
     "stream_url": "http://188.123.114.79:8008/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011382.jpg",
@@ -39702,10 +39777,11 @@
     "categories": [
       "squares",
       "architecture",
+      "churches",
       "city views"
     ],
     "created_at": "2026-09-13T06:58:43.937Z",
-    "modified_at": "2026-09-13T06:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "a7ba2558-4aeb-44b8-9445-48458c0e5842",
@@ -39853,7 +39929,7 @@
   },
   {
     "id": "3051fe73-e8b0-4c33-b469-7d0aeee647ef",
-    "title": "Village, Mammoth",
+    "title": "The Village Plaza at Mammoth Lakes",
     "stream_url": "https://www.youtube-nocookie.com/embed/MwHWDokyUhw?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/MwHWDokyUhw/hqdefault.jpg",
@@ -39875,11 +39951,11 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "landscape",
-      "ski resorts"
+      "ski resorts",
+      "squares"
     ],
     "created_at": "2026-09-13T02:28:43.937Z",
-    "modified_at": "2026-09-13T02:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "022e3fca-6cf0-41a6-9ae8-9298d2c86e2a",
@@ -40120,7 +40196,7 @@
   },
   {
     "id": "0e561449-0398-493b-86a9-1f857fadfe46",
-    "title": "Highway traffic",
+    "title": "Divided Highway and Roadside Traffic",
     "stream_url": "http://157.20.204.69:8061/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011319.jpg",
@@ -40146,7 +40222,7 @@
       "traffic"
     ],
     "created_at": "2026-09-12T19:58:43.937Z",
-    "modified_at": "2026-09-12T19:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "a1700a5f-80cc-43a8-b93f-cabcdb7d3f30",
@@ -41362,7 +41438,7 @@
   },
   {
     "id": "c19352fe-6f1b-4bee-87be-0fa067cf4170",
-    "title": "Parking area",
+    "title": "Parking Lot and Loading Bays",
     "stream_url": "http://185.160.20.147:9999/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011152.jpg",
@@ -41387,7 +41463,7 @@
       "parking"
     ],
     "created_at": "2026-09-11T13:58:43.937Z",
-    "modified_at": "2026-09-11T13:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "ce89303d-ec7e-47c9-965c-1039a593263f",
@@ -42097,7 +42173,7 @@
   },
   {
     "id": "69579a43-1f2a-4e86-9e03-745fbd860f92",
-    "title": "Storage or service area",
+    "title": "Workshop Tables and Stools",
     "stream_url": "http://118.238.254.182:8060/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1011060.jpg",
@@ -42120,7 +42196,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-10T19:58:43.937Z",
-    "modified_at": "2026-09-10T19:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "dd385b49-d5ab-466d-b635-26f5c28a7a7d",
@@ -43050,7 +43126,7 @@
   },
   {
     "id": "e2b38468-0d62-47ed-a65e-8356c36099f2",
-    "title": "Unverified camera",
+    "title": "Utility Cabinets below a Wooded Slope",
     "stream_url": "http://180.62.218.1:30001/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1010974.jpg",
@@ -43073,7 +43149,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-09T19:58:43.937Z",
-    "modified_at": "2026-09-09T19:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "1eb161cd-ef20-4b55-bb9b-47d201e092ba",
@@ -43165,7 +43241,7 @@
   },
   {
     "id": "66115abc-c049-47f6-bc58-8e1e338fa5fb",
-    "title": "Highway traffic",
+    "title": "Divided Highway with a Grassy Median",
     "stream_url": "http://202.162.214.254:2133/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1010955.jpg",
@@ -43191,7 +43267,7 @@
       "traffic"
     ],
     "created_at": "2026-09-09T16:58:43.937Z",
-    "modified_at": "2026-09-09T16:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "dfcbf7a3-52f1-4a40-bad5-8bbe1ce99c5a",
@@ -43508,7 +43584,7 @@
   },
   {
     "id": "dee15c0d-7754-45a9-96cc-e8ab39865e3f",
-    "title": "Marina and boats",
+    "title": "Moored Motorboats and Harbour Lights",
     "stream_url": "http://158.248.123.195:8080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1010916.jpg",
@@ -43535,7 +43611,7 @@
       "waterfront"
     ],
     "created_at": "2026-09-09T07:58:43.937Z",
-    "modified_at": "2026-09-09T07:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "e2709a92-eb23-4f6b-a33f-7b5bc668be37",
@@ -43798,7 +43874,7 @@
   },
   {
     "id": "a833676c-401c-4145-9a39-2aabeafe52f7",
-    "title": "Parking area",
+    "title": "Parking Bays beside a Building",
     "stream_url": "http://174.97.131.30:82/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1010886.jpg",
@@ -43823,7 +43899,7 @@
       "parking"
     ],
     "created_at": "2026-09-09T00:58:43.937Z",
-    "modified_at": "2026-09-09T00:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "48a87c22-149c-4233-b19d-a0430b68b252",
@@ -43884,7 +43960,7 @@
   },
   {
     "id": "e923167e-409c-4aa0-8e1d-fc1102594a87",
-    "title": "Marina and boats",
+    "title": "Mystic River Harbour Entrance",
     "stream_url": "http://32.216.135.146/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/1010872.jpg",
@@ -43911,7 +43987,7 @@
       "waterfront"
     ],
     "created_at": "2026-09-08T22:58:43.937Z",
-    "modified_at": "2026-09-08T22:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "87c9f59d-5242-4354-8bee-86d2d384a387",
@@ -44062,7 +44138,7 @@
   },
   {
     "id": "17855b54-c33b-4ca9-bcb2-c8766ea9d371",
-    "title": "Woods Hole",
+    "title": "Woods Hole Harbor and Ferry Dock",
     "stream_url": "https://www.youtube-nocookie.com/embed/TE6N2eDrsR0?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/TE6N2eDrsR0/hqdefault.jpg",
@@ -44083,9 +44159,13 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "harbours",
+      "boats",
+      "waterfront"
+    ],
     "created_at": "2026-09-08T18:28:43.937Z",
-    "modified_at": "2026-09-08T18:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f2d59fd2-d4fd-49a8-9b79-a73ccbb9802b",
@@ -45355,7 +45435,7 @@
   },
   {
     "id": "3b10fc93-b6bf-4994-bded-803c4b3fd36a",
-    "title": "Marina and boats",
+    "title": "Marina Docks and Distant Hills",
     "stream_url": "http://45.67.8.214:82/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1010466.jpg",
@@ -45382,7 +45462,7 @@
       "waterfront"
     ],
     "created_at": "2026-09-07T10:58:43.937Z",
-    "modified_at": "2026-09-07T10:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "0ccb2df1-ac26-4600-aeb2-5ca2ed45173e",
@@ -45592,7 +45672,7 @@
   },
   {
     "id": "7a7f40f8-25a6-4fd3-831b-386a340a40fb",
-    "title": "Rooftop",
+    "title": "Rooftop Solar Panels",
     "stream_url": "http://202.216.1.24:83/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1010276.jpg",
@@ -45617,7 +45697,7 @@
       "nature"
     ],
     "created_at": "2026-09-07T04:58:43.937Z",
-    "modified_at": "2026-09-07T04:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "bd35c2fe-a08c-4c2c-8808-1fdbf29e4d58",
@@ -45826,7 +45906,7 @@
   },
   {
     "id": "cd14a350-def6-4eda-a30d-4a39aaa93246",
-    "title": "Mountain view",
+    "title": "Mountain Valley from a Wooden Balcony",
     "stream_url": "http://85.4.116.213/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1010207.jpg",
@@ -45852,7 +45932,7 @@
       "landscape"
     ],
     "created_at": "2026-09-06T22:58:43.937Z",
-    "modified_at": "2026-09-06T22:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "1662371f-3e89-4881-b216-bf52549cbe33",
@@ -46268,7 +46348,7 @@
   },
   {
     "id": "096d695c-3c8b-4453-9fd9-b2521206e5a1",
-    "title": "Laguna Beach",
+    "title": "Laguna Beach Shore from the Christian Retreat",
     "stream_url": "https://www.youtube-nocookie.com/embed/nT8aBQx8OS4?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/nT8aBQx8OS4/hqdefault.jpg",
@@ -46294,7 +46374,7 @@
       "sea views"
     ],
     "created_at": "2026-09-06T12:28:43.937Z",
-    "modified_at": "2026-09-06T12:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "e41a57de-965e-4c24-b0e3-3862286c5252",
@@ -46698,7 +46778,7 @@
   },
   {
     "id": "9d17cdd2-7008-47e7-b84c-b5371a5c2164",
-    "title": "Parking area",
+    "title": "Parking Lot with Vans and Cars",
     "stream_url": "http://91.203.177.39:85/webcapture.jpg?command=snap&channel=1?0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1005236.jpg",
@@ -46723,7 +46803,7 @@
       "parking"
     ],
     "created_at": "2026-09-06T01:58:43.937Z",
-    "modified_at": "2026-09-06T01:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "e6de1ccf-1413-4726-af47-8b28a91a1744",
@@ -46990,7 +47070,7 @@
   },
   {
     "id": "5f4d6d33-08fe-4140-9aa5-2c00c630aad1",
-    "title": "Carolina Beach",
+    "title": "Carolina Beach Surf at Hamlet Avenue",
     "stream_url": "https://www.youtube-nocookie.com/embed/cVRG4zYdUP0?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/cVRG4zYdUP0/hqdefault.jpg",
@@ -47016,7 +47096,7 @@
       "sea views"
     ],
     "created_at": "2026-09-05T18:28:43.937Z",
-    "modified_at": "2026-09-05T18:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "e522fdd5-eae2-4cef-9557-4ca182bacbc7",
@@ -47256,7 +47336,7 @@
   },
   {
     "id": "1d83ddf2-3e22-463a-9233-b07f35e30cd4",
-    "title": "Street view",
+    "title": "Narrow Road and Roadside Buildings",
     "stream_url": "http://86.123.146.146:81/webcapture.jpg?command=snap&channel=1?0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/1002789.jpg",
@@ -47282,7 +47362,7 @@
       "roads"
     ],
     "created_at": "2026-09-05T11:58:43.937Z",
-    "modified_at": "2026-09-05T11:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "da92a2d0-620c-4718-bc19-1c4ca34737a1",
@@ -47879,7 +47959,7 @@
   },
   {
     "id": "5b950b84-634f-4548-8a90-3e266e682ceb",
-    "title": "Parking area",
+    "title": "Roadside Parking and Passing Cars",
     "stream_url": "http://98.147.54.22:8001/webcapture.jpg?command=snap&channel=1?0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/998468.jpg",
@@ -47901,10 +47981,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "parking"
+      "parking",
+      "streets"
     ],
     "created_at": "2026-09-04T20:58:43.937Z",
-    "modified_at": "2026-09-04T20:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "6d00ab3d-ee70-4504-8b30-10ddd1015ab7",
@@ -48957,7 +49038,7 @@
   },
   {
     "id": "a4432bf4-11cf-4e15-a4f0-51c51a6d800c",
-    "title": "Workshop interior",
+    "title": "3D Printer Build Plate and Print Head",
     "stream_url": "http://81.167.67.93:8080/?action=stream",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/990969.jpg",
@@ -48980,7 +49061,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-03T17:58:43.937Z",
-    "modified_at": "2026-09-03T17:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "7b5ad0cd-21cb-4acd-af5e-34de61469ad0",
@@ -49482,7 +49563,7 @@
   },
   {
     "id": "214c3d80-fdee-4f2c-9e91-1db6b4df33a3",
-    "title": "Highway traffic",
+    "title": "Divided Highway and Exit Ramp",
     "stream_url": "http://103.151.177.124:90/jpg/image.jpg?0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/986197.jpg",
@@ -49508,7 +49589,7 @@
       "traffic"
     ],
     "created_at": "2026-09-03T04:58:43.937Z",
-    "modified_at": "2026-09-03T04:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "1f35e7fd-4a47-450b-90d1-1a8b5896da3c",
@@ -49570,7 +49651,7 @@
   },
   {
     "id": "4d0bb459-234d-4631-968f-1a31378f2da9",
-    "title": "Highway traffic",
+    "title": "Multi-Lane Highway beside Industrial Buildings",
     "stream_url": "http://103.151.177.124:89/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/985979.jpg",
@@ -49596,7 +49677,7 @@
       "traffic"
     ],
     "created_at": "2026-09-03T02:58:43.937Z",
-    "modified_at": "2026-09-03T02:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8937aa72-7949-457a-976c-f5e89a1d7d8e",
@@ -51832,7 +51913,7 @@
   },
   {
     "id": "9ffd7eae-d15b-479f-952c-8b6da20fd744",
-    "title": "Lucerne",
+    "title": "Lucerne Waterfront and Old Town",
     "stream_url": "https://www.youtube-nocookie.com/embed/QIt1FaDMnQc?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/QIt1FaDMnQc/hqdefault.jpg",
@@ -51860,7 +51941,7 @@
       "city views"
     ],
     "created_at": "2026-08-31T19:28:43.937Z",
-    "modified_at": "2026-08-31T19:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "117c44ef-0172-4de1-9d3e-004bb1e583b2",
@@ -51951,7 +52032,7 @@
   },
   {
     "id": "68cc9ae1-d8f1-4c8a-8c26-8175ce7f46d6",
-    "title": "South Africa",
+    "title": "Nkorho Bush Lodge Wildlife Camera",
     "stream_url": "https://www.youtube-nocookie.com/embed/dIChLG4_WNs?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/dIChLG4_WNs/hqdefault.jpg",
@@ -51973,10 +52054,11 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "animals"
+      "animals",
+      "wildlife"
     ],
     "created_at": "2026-08-31T16:28:43.937Z",
-    "modified_at": "2026-10-06T04:39:35.950Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "6b1e260c-9d94-4252-b24a-f6fec6ffe712",
@@ -53322,7 +53404,7 @@
   },
   {
     "id": "a3e3ad10-6b83-442f-b17e-e16529ab6932",
-    "title": "Lake and wooded hills",
+    "title": "Lake and Floating Dock beneath Wooded Hills",
     "stream_url": "http://216.14.224.48/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/967124.jpg",
@@ -53350,7 +53432,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-30T06:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3f495580-433d-4c7b-91eb-a178d88741ca",
@@ -53525,7 +53607,7 @@
   },
   {
     "id": "66de157b-27f3-4523-afe5-66057d794e94",
-    "title": "Taipei River View",
+    "title": "Dadaocheng Wharf on the Tamsui River",
     "stream_url": "https://www.youtube-nocookie.com/embed/Ndo_8RuefH4?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/Ndo_8RuefH4/hqdefault.jpg",
@@ -53548,10 +53630,10 @@
     "is_popular": false,
     "categories": [
       "rivers",
-      "city views"
+      "waterfront"
     ],
     "created_at": "2026-08-30T01:28:43.937Z",
-    "modified_at": "2026-08-30T01:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "cdd9587c-5065-4a13-8a41-a5b36628f222",
@@ -53819,7 +53901,7 @@
   },
   {
     "id": "7f6f8745-e8d1-4c35-831e-6b99dad0d634",
-    "title": "Cape Town City View",
+    "title": "Sea Point Coast and Lion’s Head",
     "stream_url": "https://www.youtube-nocookie.com/embed/4Zu64CmAjMo?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/4Zu64CmAjMo/hqdefault.jpg",
@@ -53841,10 +53923,12 @@
     "is_enabled": true,
     "is_popular": true,
     "categories": [
-      "city views"
+      "city views",
+      "sea views",
+      "mountains"
     ],
     "created_at": "2026-08-29T18:28:43.937Z",
-    "modified_at": "2026-10-05T05:09:35.950Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "a51a47ea-b1d6-41ed-b613-493bdcaf640e",
@@ -54028,7 +54112,7 @@
   },
   {
     "id": "ca88ee4c-2f2a-4184-bf11-39caa309312e",
-    "title": "Lake and wooded hills",
+    "title": "Lake and Floating Dock beneath Wooded Hills",
     "stream_url": "http://216.14.224.50/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/962770.jpg",
@@ -54056,7 +54140,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-29T12:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "89733aa3-59a0-4dc5-9696-cbf61cdbbe35",
@@ -54176,7 +54260,7 @@
   },
   {
     "id": "27674c87-4d06-41b2-9b77-c75d92ca111a",
-    "title": "Green hills and road",
+    "title": "Road below a Mountain Slope",
     "stream_url": "http://202.183.63.201/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/961443.jpg",
@@ -54203,7 +54287,7 @@
       "roads"
     ],
     "created_at": "2026-08-29T09:58:43.937Z",
-    "modified_at": "2026-08-29T09:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c9253491-4588-4883-b9bf-ba17efa46366",
@@ -54410,7 +54494,7 @@
   },
   {
     "id": "7bd0df0d-5de0-4756-8db5-84ebc237275c",
-    "title": "Lake and wooded hills",
+    "title": "Lake and Floating Dock beneath Wooded Hills",
     "stream_url": "http://216.14.224.49/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/958619.jpg",
@@ -54438,7 +54522,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-29T03:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "01482b92-6754-4202-8393-2c6d0f4d0b89",
@@ -54562,7 +54646,7 @@
   },
   {
     "id": "59afa126-eebb-46ac-92f5-3a117f06c970",
-    "title": "Lake and wooded hills",
+    "title": "Lake and Floating Dock beneath Wooded Hills",
     "stream_url": "http://216.14.224.51/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/957958.jpg",
@@ -54590,7 +54674,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-28T23:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f84a4c65-01f3-48b2-849a-a4c4bd2b3cce",
@@ -54685,7 +54769,7 @@
   },
   {
     "id": "edbdf6bb-674c-4cbe-af64-047fc973aa75",
-    "title": "Tossa de Mar",
+    "title": "Tossa de Mar Bay and Fortified Headland",
     "stream_url": "https://www.youtube-nocookie.com/embed/nWFcWooDAxI?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/nWFcWooDAxI/hqdefault.jpg",
@@ -54707,13 +54791,13 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "landscape",
+      "bays",
       "beaches",
-      "monuments",
-      "sea views"
+      "sea views",
+      "historic sites"
     ],
     "created_at": "2026-08-28T21:28:43.937Z",
-    "modified_at": "2026-08-28T21:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "680974da-6f23-46bb-bfa3-dba8a3a2003f",
@@ -55965,7 +56049,7 @@
   },
   {
     "id": "50fd306f-dc31-49c9-9a1e-83020a578e5e",
-    "title": "Unverified camera",
+    "title": "Open Field and Distant Tree Line",
     "stream_url": "http://121.119.162.154/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/938811.jpg",
@@ -55986,9 +56070,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "landscape"
+    ],
     "created_at": "2026-08-27T13:58:43.937Z",
-    "modified_at": "2026-08-27T13:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "a577fa0f-8c07-43da-9829-6f18eba62b4b",
@@ -56282,7 +56368,7 @@
   },
   {
     "id": "b74cf667-267f-41c1-bc63-c287246ac12a",
-    "title": "Industrial or service interior",
+    "title": "Factory Machinery behind Safety Rails",
     "stream_url": "http://94.81.229.117:85/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/937528.jpg",
@@ -56305,7 +56391,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-08-27T05:58:43.937Z",
-    "modified_at": "2026-08-27T05:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2bc5b91a-110e-48a4-b271-1b27393595a6",
@@ -56429,7 +56515,7 @@
   },
   {
     "id": "39fadf1e-39dc-44e4-b06b-6642efa700da",
-    "title": "Industrial or service interior",
+    "title": "Factory Worktables and Production Materials",
     "stream_url": "http://47.181.86.62:8082/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/936242.jpg",
@@ -56452,7 +56538,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-08-27T01:58:43.937Z",
-    "modified_at": "2026-08-27T01:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "912db081-a1c1-4805-950f-722948923095",
@@ -56915,7 +57001,7 @@
   },
   {
     "id": "73bd074d-3494-4612-ad9c-b4a9678f7987",
-    "title": "Building Exterior",
+    "title": "Coastal Groyne and Sea Horizon",
     "stream_url": "http://45.65.86.63:8000/img/video.mjpeg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/932345.jpg",
@@ -56937,10 +57023,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "architecture"
+      "sea views",
+      "waterfront"
     ],
     "created_at": "2026-08-26T13:58:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "df088fd3-8139-44ab-94bb-0305666f3f28",
@@ -57001,7 +57088,7 @@
   },
   {
     "id": "e58560f6-ede2-4fc6-9250-540edffe1e73",
-    "title": "Industrial or service interior",
+    "title": "Bicycle Storage and Utility Door",
     "stream_url": "http://213.108.163.244:802/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/932106.jpg",
@@ -57024,7 +57111,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-08-26T11:58:43.937Z",
-    "modified_at": "2026-08-26T11:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "faa1d5b7-89ed-4911-9542-4690381e7817",
@@ -57669,7 +57756,7 @@
   },
   {
     "id": "752b2300-ff2a-4bec-8214-f00a6179236a",
-    "title": "Rear framework of an outdoor advertising display",
+    "title": "Outdoor Digital Billboard",
     "stream_url": "http://218.219.195.166:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/925517.jpg",
@@ -57692,7 +57779,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-08-25T18:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "b9d228bc-cc2f-47d7-a0e6-461b9f26e3ae",
@@ -58863,7 +58950,7 @@
   },
   {
     "id": "7f8b43a7-23ef-492a-88de-d3c67f3313cf",
-    "title": "Daytona Beach",
+    "title": "Embry-Riddle Flight Line in Daytona Beach",
     "stream_url": "http://155.31.14.41:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/328515.jpg",
@@ -58888,7 +58975,7 @@
       "airports"
     ],
     "created_at": "2026-08-24T13:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2f955ee4-e863-4dcf-bafb-5ae969f2d3b7",
@@ -59243,7 +59330,7 @@
   },
   {
     "id": "d5b5ddc4-54de-4097-bddf-5a4812df3b7e",
-    "title": "Coastal panorama",
+    "title": "Bay and Distant Headland",
     "stream_url": "http://62.110.217.34:8080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/917819.jpg",
@@ -59269,7 +59356,7 @@
       "landscape"
     ],
     "created_at": "2026-08-24T03:58:43.937Z",
-    "modified_at": "2026-08-24T03:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8823aaad-f441-49c1-b3d3-32fbdd6ba9f8",
@@ -60896,7 +60983,7 @@
   },
   {
     "id": "48076273-f09f-452e-9c56-c506b49b4889",
-    "title": "Solar Panel Rows beside an Electrical Substation",
+    "title": "Cable Wakeboarding Course and Shoreline",
     "stream_url": "http://130.180.86.110:8082/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/899493.jpg",
@@ -60917,9 +61004,11 @@
     },
     "is_enabled": true,
     "is_popular": true,
-    "categories": [],
+    "categories": [
+      "sport"
+    ],
     "created_at": "2026-08-22T10:58:43.937Z",
-    "modified_at": "2026-10-20T08:08:24.362Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "00e59f29-9e9c-4a92-97cb-a3605f3f0f65",
@@ -61467,7 +61556,7 @@
   },
   {
     "id": "92add132-1eef-4628-97c0-a687acaf35d2",
-    "title": "Solar panel array",
+    "title": "Fields, Greenhouses and a Farm Road",
     "stream_url": "http://111.70.6.19:8081/cgi-bin/viewer/video.jpg?r=0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/896393.jpg",
@@ -61488,9 +61577,11 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "landscape"
+    ],
     "created_at": "2026-08-21T20:58:43.937Z",
-    "modified_at": "2026-08-21T20:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "1524fe69-d25b-4f85-b45f-9ce6d29f3dde",
@@ -63968,7 +64059,7 @@
   },
   {
     "id": "c53d638a-2695-4361-932f-bafbb5a39251",
-    "title": "Baltimore Beach View",
+    "title": "White-Sand Beach and Seafront",
     "stream_url": "http://205.215.255.11:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/723208.jpg",
@@ -63990,10 +64081,11 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "beaches"
+      "beaches",
+      "sea views"
     ],
     "created_at": "2026-08-19T06:28:43.937Z",
-    "modified_at": "2026-08-19T06:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f5dbbeb8-7c90-43ae-8565-90acec636821",
@@ -64609,7 +64701,7 @@
   },
   {
     "id": "ce8a5fab-ae8b-403e-b47d-43c0d82fc0e9",
-    "title": "Waterfront View",
+    "title": "Open Water and Distant Shoreline",
     "stream_url": "http://180.43.84.117:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/883645.jpg",
@@ -64630,9 +64722,11 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "waterfront"
+    ],
     "created_at": "2026-08-18T14:58:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8e52202f-5424-4925-ba5f-2b6d2e6000e2",
@@ -64690,7 +64784,7 @@
   },
   {
     "id": "935bbf77-c34f-49fd-9465-b1380c171c3c",
-    "title": "Samara City View",
+    "title": "Indoor Stairwell with Red Handrail",
     "stream_url": "http://94.231.131.81:80/webcapture.jpg?command=snap&channel=1?0",
     "stream_type": "unknown",
     "preview_url": "http://insecam.org/static/thumb/995443.jpg",
@@ -64711,11 +64805,9 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [
-      "city views"
-    ],
+    "categories": [],
     "created_at": "2026-08-18T12:28:43.937Z",
-    "modified_at": "2026-09-18T22:33:34.149Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "5bf68e24-975a-47b6-ba29-e9f3ef4380fd",
@@ -68288,7 +68380,7 @@
   },
   {
     "id": "ed4c9f9a-e3c8-47c6-8c95-0ab288b43456",
-    "title": "Road intersection",
+    "title": "NY 69 and Clinton Street Intersection",
     "stream_url": "http://24.30.252.59/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/856159.jpg",
@@ -68311,10 +68403,11 @@
     "is_popular": false,
     "categories": [
       "roads",
-      "traffic"
+      "traffic",
+      "streets"
     ],
     "created_at": "2026-08-14T19:58:43.937Z",
-    "modified_at": "2026-08-14T19:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "022d8a50-355f-4ed6-8f87-cbd3ad6de9ca",
@@ -69758,7 +69851,7 @@
   },
   {
     "id": "e7ba6ddf-b9fa-48e9-8202-406e7370d6cb",
-    "title": "Sea horizon in haze",
+    "title": "Beach and Headland",
     "stream_url": "http://122.215.159.103/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/841742.jpg",
@@ -69780,11 +69873,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "sea views",
-      "weather"
+      "beaches",
+      "sea views"
     ],
     "created_at": "2026-08-13T07:58:43.937Z",
-    "modified_at": "2026-08-13T07:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8273065d-0fa7-45eb-bf41-63727d300cfe",
@@ -69906,7 +69999,7 @@
   },
   {
     "id": "4ba3b336-df10-4e02-9650-a2882b7b4728",
-    "title": "Marina and boats",
+    "title": "Harbour and Illuminated Waterfront Buildings",
     "stream_url": "http://213.236.250.78/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/839027.jpg",
@@ -69933,7 +70026,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-13T03:58:43.937Z",
-    "modified_at": "2026-08-13T03:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "61210746-7559-487e-8480-bd00e112b538",
@@ -70806,7 +70899,7 @@
   },
   {
     "id": "c8a6ae32-efbe-48ab-9cbc-7670068551fe",
-    "title": "Marina and boats",
+    "title": "Marina with Rows of Moored Motorboats",
     "stream_url": "http://50.251.97.18/oneshotimage1?0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/833049.jpg",
@@ -70833,7 +70926,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-12T05:58:43.937Z",
-    "modified_at": "2026-08-12T05:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fc8f0ee3-9cfe-4410-81ae-e4928b21db26",
@@ -71010,7 +71103,7 @@
   },
   {
     "id": "fe6e8645-b466-446c-b7ae-d930ebd7ef59",
-    "title": "Unverified camera",
+    "title": "Rooftops below a Wooded Hillside",
     "stream_url": "http://219.111.32.220/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/830837.jpg",
@@ -71031,9 +71124,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "landscape"
+    ],
     "created_at": "2026-08-12T00:58:43.937Z",
-    "modified_at": "2026-08-12T00:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d5242539-87ef-4e94-a180-e072d596d2bd",
@@ -71906,7 +72001,7 @@
   },
   {
     "id": "b673ccdc-ff59-4a37-9e3f-29e26dc7804a",
-    "title": "Shinjuku Traffic Camera",
+    "title": "Kabukicho Street in Shinjuku",
     "stream_url": "https://www.youtube-nocookie.com/embed/DjdUEyjx8GM?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/DjdUEyjx8GM/hqdefault.jpg",
@@ -71928,11 +72023,12 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "traffic",
-      "shops"
+      "streets",
+      "city views",
+      "pedestrian areas"
     ],
     "created_at": "2026-08-11T02:28:43.937Z",
-    "modified_at": "2026-08-11T02:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "78f34b7e-51f7-47c1-b203-b63c84e9f972",
@@ -72079,7 +72175,7 @@
   },
   {
     "id": "6299b2b9-3a48-48b0-8c84-1349fa00a26d",
-    "title": "Unverified camera",
+    "title": "City Intersection and Pedestrian Crossings",
     "stream_url": "http://89.104.109.62:8081/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/811506.jpg",
@@ -72100,9 +72196,12 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "streets",
+      "traffic"
+    ],
     "created_at": "2026-08-10T21:58:43.937Z",
-    "modified_at": "2026-08-10T21:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "ba5120e7-3677-4c12-9dad-7a6b3ededc5c",
@@ -72981,7 +73080,7 @@
   },
   {
     "id": "20e42112-ecd3-46dc-9c4a-11793ccd73b4",
-    "title": "Marina and boats",
+    "title": "Sailboats at a Marina Dock",
     "stream_url": "http://46.14.58.189/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/805685.jpg",
@@ -73008,7 +73107,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-09T23:58:43.937Z",
-    "modified_at": "2026-08-09T23:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c8de3db5-e69e-4efb-871a-6299185a9d1c",
@@ -73238,7 +73337,7 @@
   },
   {
     "id": "b718e6eb-259a-4223-a9ef-04077d2db03f",
-    "title": "Water channel beside a paved courtyard",
+    "title": "Pedestrian Plaza beside a Water Channel",
     "stream_url": "http://219.100.51.169/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/804860.jpg",
@@ -73259,9 +73358,11 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "pedestrian areas"
+    ],
     "created_at": "2026-08-09T16:58:43.937Z",
-    "modified_at": "2026-08-09T16:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "6c7ba8d7-3b9e-4e17-bfca-20ee2c022f63",
@@ -73695,7 +73796,7 @@
   },
   {
     "id": "c3a44c18-1fc4-4629-b702-0f2995fab9e5",
-    "title": "Rural road through wet lens",
+    "title": "Unpaved Road and Roadside Slopes",
     "stream_url": "http://61.25.167.161/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/802131.jpg",
@@ -73721,7 +73822,7 @@
       "weather"
     ],
     "created_at": "2026-08-09T05:58:43.937Z",
-    "modified_at": "2026-08-09T05:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "ed386640-84b5-4018-9e78-3ab774959e80",
@@ -73867,7 +73968,7 @@
   },
   {
     "id": "f26cbb78-7e5a-4229-ab47-519a1601c0be",
-    "title": "Highway traffic",
+    "title": "Divided Highway and Exit Lanes",
     "stream_url": "http://24.35.236.131/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/799280.jpg",
@@ -73894,7 +73995,7 @@
       "traffic"
     ],
     "created_at": "2026-08-09T00:58:43.937Z",
-    "modified_at": "2026-08-09T00:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c1710ebb-7658-40f5-bf47-d2114686adef",
@@ -75036,7 +75137,7 @@
   },
   {
     "id": "d02787e6-90da-4828-b20a-16ee571ac10a",
-    "title": "Mississauga Lake View",
+    "title": "Tomahawk Resort Waterfront",
     "stream_url": "http://69.157.197.139:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/760064.jpg",
@@ -75058,10 +75159,11 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "lakes"
+      "lakes",
+      "waterfront"
     ],
     "created_at": "2026-08-07T20:28:43.937Z",
-    "modified_at": "2026-08-07T20:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "ccbc9eb3-3799-4755-90cd-c62e4ef31fe6",
@@ -75476,7 +75578,7 @@
   },
   {
     "id": "0a4d7548-af23-4cf0-bdb5-426dae06da09",
-    "title": "Highway traffic",
+    "title": "Divided Highway and Frontage Road",
     "stream_url": "http://50.246.145.122/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/757737.jpg",
@@ -75503,7 +75605,7 @@
       "traffic"
     ],
     "created_at": "2026-08-07T09:58:43.937Z",
-    "modified_at": "2026-08-07T09:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "294fe306-10d6-436c-a911-7fd38fc88a3e",
@@ -77440,7 +77542,7 @@
   },
   {
     "id": "9e3504dd-7988-42bb-8a26-991f5529d95e",
-    "title": "Marina and boats",
+    "title": "Marina Docks from a Waterfront Balcony",
     "stream_url": "http://193.214.77.234:8001/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/715526.jpg",
@@ -77467,7 +77569,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-05T08:58:43.937Z",
-    "modified_at": "2026-08-05T08:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "95ec428e-2a43-47d4-95c9-507c2c1a0718",
@@ -78029,7 +78131,7 @@
   },
   {
     "id": "ea9c3ab0-08e2-4f94-8a8e-2c3a9570b3ae",
-    "title": "Coastal dunes, beach and houses",
+    "title": "Tybee Island Lighthouse and Coastal Houses",
     "stream_url": "http://50.252.186.195/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/708003.jpg",
@@ -78051,13 +78153,12 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "beaches",
-      "sea views",
-      "nature",
-      "architecture"
+      "landmarks",
+      "towers",
+      "sea views"
     ],
     "created_at": "2026-08-04T18:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "cc5066d1-fd76-4c26-8533-8e3893a0a6a4",
@@ -79764,7 +79865,7 @@
   },
   {
     "id": "bc165ce6-5396-4bd8-ba0e-63b48ec5dac0",
-    "title": "Flat Rooftop and Distant Mountains",
+    "title": "Industrial Silos and Access Road",
     "stream_url": "http://65.19.231.17/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/690403.jpg",
@@ -79789,7 +79890,7 @@
       "mountains"
     ],
     "created_at": "2026-08-02T23:58:43.937Z",
-    "modified_at": "2026-10-19T21:25:34.483Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "9be9353d-2102-4a9e-9442-856545a9e909",
@@ -80941,7 +81042,7 @@
   },
   {
     "id": "1d0a2748-fc14-4095-9943-9a496146705e",
-    "title": "Shushary Parking Camera",
+    "title": "Car Park and Delivery Loading Area",
     "stream_url": "http://94.72.19.56:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/329758.jpg",
@@ -80966,7 +81067,7 @@
       "parking"
     ],
     "created_at": "2026-08-01T19:28:43.937Z",
-    "modified_at": "2026-08-01T19:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c885ac0a-df40-40cd-95e6-ae824a4ef754",
@@ -81174,7 +81275,7 @@
   },
   {
     "id": "2a330257-83bd-497a-ae32-a1f23a68383f",
-    "title": "Marina and boats",
+    "title": "Sailboat Masts and Marina Lights",
     "stream_url": "http://62.214.4.36/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/684538.jpg",
@@ -81201,7 +81302,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-01T13:58:43.937Z",
-    "modified_at": "2026-08-01T13:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "cfdf41d9-c902-4cb1-92cd-07b5b334611f",
@@ -82185,7 +82286,7 @@
   },
   {
     "id": "002d6c68-adb6-4431-9856-ae162549fd9a",
-    "title": "Highway traffic",
+    "title": "Highway Median and Distant Overpass",
     "stream_url": "http://50.246.145.124/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/637174.jpg",
@@ -82211,7 +82312,7 @@
       "traffic"
     ],
     "created_at": "2026-07-31T12:58:43.937Z",
-    "modified_at": "2026-07-31T12:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "5a8e46d0-8ac0-4cf0-898e-d9e7916c5eb7",
@@ -82743,7 +82844,7 @@
   },
   {
     "id": "d7a91e18-8ba3-4818-85a0-4a0899c16376",
-    "title": "Orlando City View",
+    "title": "Tree-Lined City Neighbourhood from Above",
     "stream_url": "http://71.41.73.146:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/238797.jpg",
@@ -82768,7 +82869,7 @@
       "city views"
     ],
     "created_at": "2026-07-30T23:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2bb3c2ac-8843-4654-b340-06f3a03d2ba3",
@@ -83349,7 +83450,7 @@
   },
   {
     "id": "90e8c903-9c01-4ffa-9d19-b85a3dbf14fd",
-    "title": "Highway traffic",
+    "title": "Highway and Service Road",
     "stream_url": "http://24.35.236.133/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/633773.jpg",
@@ -83375,7 +83476,7 @@
       "traffic"
     ],
     "created_at": "2026-07-30T07:58:43.937Z",
-    "modified_at": "2026-07-30T07:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "147ee747-4e87-43cc-8dce-c41ecbec317f",
@@ -83583,7 +83684,7 @@
   },
   {
     "id": "a9e53139-ba9b-4c6f-b6ac-9f88dee241fd",
-    "title": "Charlotte River View",
+    "title": "Yacht Marina with a Bridge in the Background",
     "stream_url": "http://70.63.123.20:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/794116.jpg",
@@ -83605,17 +83706,17 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "rivers",
+      "marinas",
+      "boats",
       "bridges",
-      "bays",
-      "boats"
+      "waterfront"
     ],
     "created_at": "2026-07-30T02:28:43.937Z",
-    "modified_at": "2026-09-19T21:39:35.950Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3f19c265-8b0e-48df-bcb9-4355739a9a4c",
-    "title": "Beach, breaking waves and seafront walkway",
+    "title": "Rocky Seafront and Coastal Walkway",
     "stream_url": "http://67.53.203.146:8082/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/631694.jpg",
@@ -83637,12 +83738,11 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "beaches",
       "sea views",
       "waterfront"
     ],
     "created_at": "2026-07-30T01:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2e667c57-248f-4e99-a3d4-1301d4268efb",
@@ -83988,7 +84088,7 @@
   },
   {
     "id": "cf6b75c5-6750-4202-ac3d-dd3fe71af419",
-    "title": "Shinjuku Rail Camera",
+    "title": "Shinjuku Railway Tracks near Omoide Yokocho",
     "stream_url": "https://www.youtube-nocookie.com/embed/GLQhbRGv5qU?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/GLQhbRGv5qU/hqdefault.jpg",
@@ -84010,14 +84110,15 @@
     "is_enabled": true,
     "is_popular": true,
     "categories": [
-      "trains"
+      "trains",
+      "city views"
     ],
     "created_at": "2026-07-29T16:28:43.937Z",
-    "modified_at": "2026-09-08T19:12:09.210Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3fbd4901-f1b8-46dd-bdee-0d08c75d334f",
-    "title": "Camera Housing and Obstructed Window View",
+    "title": "Hillside and Buildings below a Ridge",
     "stream_url": "http://162.252.89.116/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/626822.jpg",
@@ -84038,9 +84139,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "landscape"
+    ],
     "created_at": "2026-07-29T15:58:43.937Z",
-    "modified_at": "2026-10-19T21:25:34.483Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fb6e6cf7-72f3-4510-8375-0bfe59f3534a",
@@ -84075,7 +84178,7 @@
   },
   {
     "id": "e14d862c-9431-4e79-af8b-a20ab2825017",
-    "title": "Marina",
+    "title": "Harbour Heliport and Cargo Cranes",
     "stream_url": "http://207.194.15.97/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/622832.jpg",
@@ -84097,12 +84200,12 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "marinas",
-      "boats",
-      "night views"
+      "airports",
+      "ports",
+      "waterfront"
     ],
     "created_at": "2026-07-29T13:58:43.937Z",
-    "modified_at": "2026-07-29T13:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "9c1ad114-6ee8-41cb-a72b-56b229f4ca18",
@@ -85346,7 +85449,7 @@
   },
   {
     "id": "6f5b3ee6-f025-4802-bf4c-601248f77e61",
-    "title": "Asahikawa Nature Camera",
+    "title": "Rocky Coast and Breaking Waves",
     "stream_url": "http://124.155.75.190:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/689174.jpg",
@@ -85368,10 +85471,12 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "nature"
+      "sea views",
+      "nature",
+      "waterfront"
     ],
     "created_at": "2026-07-28T06:28:43.937Z",
-    "modified_at": "2026-07-28T06:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fc96494f-8b8a-4fd6-8d4b-7188c2aa5825",
@@ -85961,7 +86066,7 @@
   },
   {
     "id": "7cf98173-1a69-4a00-a1c9-f565adf4e5a7",
-    "title": "Daytona Beach",
+    "title": "Light Aircraft on the Daytona Beach Apron",
     "stream_url": "http://155.31.14.42:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/373129.jpg",
@@ -85986,7 +86091,7 @@
       "airports"
     ],
     "created_at": "2026-07-27T15:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "19ebed3b-53b5-457c-8035-70d82d0ed2d8",
@@ -86073,7 +86178,7 @@
   },
   {
     "id": "808ec1c6-03de-480a-8234-e3018e9aed28",
-    "title": "Berlin Scenic View",
+    "title": "Hilltop Buildings above a Valley",
     "stream_url": "http://80.243.36.3:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/242275.jpg",
@@ -86100,7 +86205,7 @@
       "mountains"
     ],
     "created_at": "2026-07-27T12:28:43.937Z",
-    "modified_at": "2026-10-30T18:53:01.223Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "bdde8483-8385-4027-9d85-4dddc63fe35c",
@@ -86721,7 +86826,7 @@
   },
   {
     "id": "51db5186-341e-43c9-8db5-a2b31f6271f6",
-    "title": "Cape Town Nature Camera",
+    "title": "Las Cumbres Observatory Domes at Sutherland",
     "stream_url": "http://196.21.92.82:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/240398.jpg",
@@ -86743,11 +86848,10 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "astronomy",
-      "nature"
+      "astronomy"
     ],
     "created_at": "2026-07-26T20:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8610e837-42fd-402e-9529-770e5e166069",
@@ -86926,7 +87030,7 @@
   },
   {
     "id": "0347c708-8b22-4f5d-93c2-d307f1c6b8cc",
-    "title": "Missoula Lake View",
+    "title": "Lake and Floating Dock beneath Wooded Hills",
     "stream_url": "http://216.14.224.50:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/962770.jpg",
@@ -86956,7 +87060,7 @@
       "mountains"
     ],
     "created_at": "2026-07-26T15:28:43.937Z",
-    "modified_at": "2026-07-26T15:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "dea953ca-94fb-4b06-9776-b021325c4e03",
@@ -88277,7 +88381,7 @@
   },
   {
     "id": "caae7b63-398e-46be-b58e-03613351525c",
-    "title": "Fernley Scenic View",
+    "title": "Mountain Ridge and Tower Platform",
     "stream_url": "http://206.230.61.55:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/168490.jpg",
@@ -88299,10 +88403,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
+      "mountains",
       "landscape"
     ],
     "created_at": "2026-07-25T06:28:43.937Z",
-    "modified_at": "2026-07-25T06:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "07dee9e6-d5ac-4952-9f06-cb5a2827ffee",
@@ -89119,7 +89224,7 @@
   },
   {
     "id": "1e91d743-0631-4c6c-987e-df7e33a223a3",
-    "title": "College Park Camera",
+    "title": "Solomons Harbor and Waterfront",
     "stream_url": "http://131.118.241.3:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/866168.jpg",
@@ -89142,10 +89247,10 @@
     "is_popular": false,
     "categories": [
       "harbours",
-      "boats"
+      "waterfront"
     ],
     "created_at": "2026-07-24T09:28:43.937Z",
-    "modified_at": "2026-07-24T09:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "78b8db89-ce9b-41fd-b446-9c905b4313a3",
@@ -90551,7 +90656,7 @@
   },
   {
     "id": "c72f6b32-feaf-43ff-8266-407fe3cdae17",
-    "title": "Harbour and boats",
+    "title": "Harbour Lights and Moored Boats",
     "stream_url": "http://142.0.109.159/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/411241.jpg",
@@ -90578,11 +90683,11 @@
       "waterfront"
     ],
     "created_at": "2026-07-22T21:58:43.937Z",
-    "modified_at": "2026-07-22T21:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "da74c139-287b-4c8e-b16f-0c3a69bf967c",
-    "title": "Honolulu Camera",
+    "title": "Submillimeter Array Antennas on Maunakea",
     "stream_url": "http://128.171.116.47:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/580676.jpg",
@@ -90607,7 +90712,7 @@
       "astronomy"
     ],
     "created_at": "2026-07-22T21:28:43.937Z",
-    "modified_at": "2026-07-22T21:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2e2f7b60-fe03-4e86-b102-dd4744cf0548",
@@ -90819,7 +90924,7 @@
   },
   {
     "id": "be9015ab-c477-476e-bcba-fc0e91b8e2d3",
-    "title": "Jamestown Traffic Camera",
+    "title": "Downtown Jamestown Street and Traffic Signals",
     "stream_url": "http://64.77.205.67:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/334133.jpg",
@@ -90841,10 +90946,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
+      "streets",
       "traffic"
     ],
     "created_at": "2026-07-22T15:28:43.937Z",
-    "modified_at": "2026-07-22T15:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "dca9aa26-a9a1-4fbe-9e0e-3f1b44571b53",
@@ -90906,7 +91012,7 @@
   },
   {
     "id": "762a9123-3178-4aab-bbed-bd90ebce7b45",
-    "title": "Geneva Boat Camera",
+    "title": "Sailboats at a Marina Dock",
     "stream_url": "http://46.14.58.189:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/805685.jpg",
@@ -90928,12 +91034,12 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
+      "marinas",
       "boats",
-      "bays",
-      "harbours"
+      "waterfront"
     ],
     "created_at": "2026-07-22T13:28:43.937Z",
-    "modified_at": "2026-07-22T13:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "72ddf19b-fc3e-473c-8e8e-622f440fb84e",
@@ -91225,7 +91331,7 @@
   },
   {
     "id": "69d1b83c-afbb-4644-b9dd-b1ca1e046ed2",
-    "title": "Dortmund Boat Camera",
+    "title": "Sailboat Mast and Harbour Docks",
     "stream_url": "http://62.214.4.38:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/258686.jpg",
@@ -91251,7 +91357,7 @@
       "harbours"
     ],
     "created_at": "2026-07-22T05:28:43.937Z",
-    "modified_at": "2026-07-22T05:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "cdbabe6c-141a-4665-a844-29647f1a680e",
@@ -91949,7 +92055,7 @@
   },
   {
     "id": "3f7bf27a-bb1a-448f-9492-fc66a6c636ec",
-    "title": "Chicago Animal Camera",
+    "title": "Indoor Animal Playroom",
     "stream_url": "http://23.25.52.58:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/241070.jpg",
@@ -91974,7 +92080,7 @@
       "animals"
     ],
     "created_at": "2026-07-21T11:28:43.937Z",
-    "modified_at": "2026-07-21T11:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f50baa25-a5aa-4470-b183-020f7e335024",
@@ -92295,7 +92401,7 @@
   },
   {
     "id": "52d2f188-5102-4cf0-afdf-07f57c5e9f03",
-    "title": "Interior ceiling and roof beams",
+    "title": "Industrial Hall and Long Service Aisles",
     "stream_url": "http://87.57.109.42:85/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/372708.jpg",
@@ -92318,7 +92424,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-07-21T02:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2c5c1a98-9565-45b2-ab83-4fa2fa4d280a",
@@ -92463,7 +92569,7 @@
   },
   {
     "id": "04ca0b48-0fac-44aa-8b16-9f1a491b2c36",
-    "title": "Uddevalla City View",
+    "title": "Uddevalla Town Panorama",
     "stream_url": "http://91.195.155.180:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/243968.jpg",
@@ -92488,7 +92594,7 @@
       "city views"
     ],
     "created_at": "2026-07-20T22:28:43.937Z",
-    "modified_at": "2026-09-04T10:12:09.210Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "8b193728-8e50-4d83-a024-cffee2a05f6f",
@@ -92659,7 +92765,7 @@
   },
   {
     "id": "53a2a0b5-d26c-40a1-b6e3-4335ea9a9dbc",
-    "title": "Moscow Traffic Camera",
+    "title": "City Street and Tree-Lined Pedestrian Paths",
     "stream_url": "http://91.233.230.12:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/241947.jpg",
@@ -92681,10 +92787,12 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "traffic"
+      "streets",
+      "city views",
+      "pedestrian areas"
     ],
     "created_at": "2026-07-20T17:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "49a799de-f079-4984-8478-d1684f032301",
@@ -93721,7 +93829,7 @@
   },
   {
     "id": "bc5f44f6-2e88-4f3c-8b75-dcd82673dd07",
-    "title": "Riverview City View",
+    "title": "Commercial District and Distant City Skyline",
     "stream_url": "http://107.144.0.218:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/243302.jpg",
@@ -93746,7 +93854,7 @@
       "city views"
     ],
     "created_at": "2026-07-19T15:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3cee0368-a688-4d80-97d2-5b8313d588ab",
@@ -93835,7 +93943,7 @@
   },
   {
     "id": "8795415a-3937-45c4-a9e2-2342ed92a4b5",
-    "title": "Tokyo Mountain View",
+    "title": "Agricultural Plain and Distant Mountains",
     "stream_url": "http://61.120.99.201:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/689285.jpg",
@@ -93860,7 +93968,7 @@
       "mountains"
     ],
     "created_at": "2026-07-19T12:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "02e34a8b-079b-4f59-b8e2-114f287b975d",
@@ -93893,7 +94001,7 @@
   },
   {
     "id": "33bcd080-5f81-4535-b216-751ec48fadb0",
-    "title": "City skyline",
+    "title": "City Buildings around a Lake",
     "stream_url": "http://71.43.214.237/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/301100.jpg",
@@ -93916,10 +94024,10 @@
     "is_popular": false,
     "categories": [
       "city views",
-      "night views"
+      "lakes"
     ],
     "created_at": "2026-07-19T10:58:43.937Z",
-    "modified_at": "2026-07-19T10:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3e800a6c-7ac5-46c2-9a18-a27de5cb466e",
@@ -94042,7 +94150,7 @@
   },
   {
     "id": "c325bf8c-e8de-4b03-beed-322a470fc8a2",
-    "title": "Oslo Scenic View",
+    "title": "Harbour and Illuminated Waterfront Buildings",
     "stream_url": "http://213.236.250.78:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/839027.jpg",
@@ -94064,13 +94172,12 @@
     "is_enabled": true,
     "is_popular": true,
     "categories": [
-      "landscape",
-      "sights",
-      "marinas",
-      "monuments"
+      "harbours",
+      "waterfront",
+      "city views"
     ],
     "created_at": "2026-07-19T07:28:43.937Z",
-    "modified_at": "2026-09-03T14:12:09.210Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f6f8dcd4-93b8-4da5-abea-0c3b272fd4e7",
@@ -94128,7 +94235,7 @@
   },
   {
     "id": "a0961e1b-6889-40f4-88a5-871cd151a7f5",
-    "title": "Allendale Camera",
+    "title": "Waterbirds along the Shore",
     "stream_url": "http://71.83.5.157:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/168157.jpg",
@@ -94149,9 +94256,12 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "birds",
+      "animals"
+    ],
     "created_at": "2026-07-19T05:28:43.937Z",
-    "modified_at": "2026-07-19T05:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "c2d87136-529a-4371-99ff-59fbdaca46d5",
@@ -94510,7 +94620,7 @@
   },
   {
     "id": "2847e456-a76c-4297-809f-5a0f932bc53a",
-    "title": "Unverified camera",
+    "title": "Paved Steps beside a Street",
     "stream_url": "http://27.121.163.77:8001/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/269947.jpg",
@@ -94531,9 +94641,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "streets"
+    ],
     "created_at": "2026-07-18T19:58:43.937Z",
-    "modified_at": "2026-07-18T19:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "67fd7122-66b4-40f6-9eeb-ba87b8543e60",
@@ -94886,7 +94998,7 @@
   },
   {
     "id": "eac06580-58b5-49ec-8263-3836dbcef9c5",
-    "title": "Roma Camera",
+    "title": "Noto Cathedral and Staircase",
     "stream_url": "http://88.53.197.250:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/255001.jpg",
@@ -94908,10 +95020,12 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "monuments"
+      "churches",
+      "architecture",
+      "landmarks"
     ],
     "created_at": "2026-07-18T10:28:43.937Z",
-    "modified_at": "2026-08-31T00:46:58.468Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "f203aae0-d811-4cbc-b017-dd968addf3c2",
@@ -95401,7 +95515,7 @@
   },
   {
     "id": "d2bc2b2d-0cf6-4e40-a31b-ec4f9fd0b1de",
-    "title": "Rijswijk Camera",
+    "title": "Puppies in a Whelping Area",
     "stream_url": "http://77.162.93.116:80/img/video.mjpeg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/937828.jpg",
@@ -95422,9 +95536,11 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "animals"
+    ],
     "created_at": "2026-07-17T21:28:43.937Z",
-    "modified_at": "2026-07-17T21:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "42322a1e-e1a1-409a-9547-ecc1494af924",
@@ -95689,7 +95805,7 @@
   },
   {
     "id": "8ba4abb2-326d-44b8-8fd4-90b8e9af3d4d",
-    "title": "Oslo Lake View",
+    "title": "Lakeshore and Tree-Lined Path",
     "stream_url": "http://86.62.189.146:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/915354.jpg",
@@ -95716,7 +95832,7 @@
       "nature"
     ],
     "created_at": "2026-07-17T14:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "10cb2881-9601-435b-ba88-922099113487",
@@ -95805,7 +95921,7 @@
   },
   {
     "id": "cc35a15f-c0d5-480b-82a1-5789d9787362",
-    "title": "Moscow Traffic Camera",
+    "title": "City Avenue and Apartment Blocks",
     "stream_url": "http://91.233.230.13:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/241914.jpg",
@@ -95827,10 +95943,12 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "traffic"
+      "streets",
+      "traffic",
+      "city views"
     ],
     "created_at": "2026-07-17T11:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3bb215d9-5113-4fae-8df5-672db7b090ee",
@@ -95921,7 +96039,7 @@
   },
   {
     "id": "cc411567-6d5d-4b03-9914-a744f56971cd",
-    "title": "Orlando Traffic Camera",
+    "title": "Beach and Seafront Buildings",
     "stream_url": "http://97.68.104.34:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/565429.jpg",
@@ -95943,11 +96061,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "traffic",
-      "beaches"
+      "beaches",
+      "sea views"
     ],
     "created_at": "2026-07-17T08:28:43.937Z",
-    "modified_at": "2026-07-17T08:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "1188ad03-c65f-4078-81d2-d22d6f921b91",
@@ -96537,7 +96655,7 @@
   },
   {
     "id": "cdbbc5f2-c98a-4f36-bdc5-f54fe9bae766",
-    "title": "Orlando City View",
+    "title": "Marina and Downtown Skyline",
     "stream_url": "http://97.76.81.99:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/240031.jpg",
@@ -96559,10 +96677,13 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "city views"
+      "city views",
+      "marinas",
+      "boats",
+      "waterfront"
     ],
     "created_at": "2026-07-16T17:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fc47085c-d181-41d7-ab15-1a3871ec3f0b",
@@ -96687,7 +96808,7 @@
   },
   {
     "id": "d6c03dbd-b14f-4a92-9b74-7a088fe9172d",
-    "title": "Equipment or service monitoring",
+    "title": "Industrial Machinery and Control Equipment",
     "stream_url": "http://174.137.72.31:50000/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/255796.jpg",
@@ -96710,7 +96831,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-07-16T13:58:43.937Z",
-    "modified_at": "2026-07-16T13:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "3b720054-d7eb-4207-80cb-c1d1badf42b5",
@@ -96772,7 +96893,7 @@
   },
   {
     "id": "017b22ff-c63a-4a18-875a-e6cef2a29432",
-    "title": "Beach and sea",
+    "title": "Sandy Beach and Breaking Waves",
     "stream_url": "http://211.12.215.21/oneshotimage1?0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/255736.jpg",
@@ -96798,7 +96919,7 @@
       "sea views"
     ],
     "created_at": "2026-07-16T11:58:43.937Z",
-    "modified_at": "2026-07-16T11:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d90c35b7-f46b-409a-83db-fd866d3fc329",
@@ -96924,7 +97045,7 @@
   },
   {
     "id": "94370332-2ce1-4781-a8fe-dc956f0f39ce",
-    "title": "Wooded valley and distant hills",
+    "title": "Suspension Bridge across a Wooded Valley",
     "stream_url": "http://61.211.241.238/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/253372.jpg",
@@ -96946,11 +97067,12 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
+      "bridges",
       "forests",
       "landscape"
     ],
     "created_at": "2026-07-16T07:58:43.937Z",
-    "modified_at": "2026-07-16T07:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "a73a336f-73c8-4d79-847f-f671d73d85ba",
@@ -97383,7 +97505,7 @@
   },
   {
     "id": "7dcc8a35-29d8-4b47-b7a6-66b014ba03be",
-    "title": "Tokyo Nature Camera",
+    "title": "Wooded Valley and Distant Hills",
     "stream_url": "http://183.177.132.177:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/805260.jpg",
@@ -97405,10 +97527,11 @@
     "is_enabled": false,
     "is_popular": false,
     "categories": [
-      "nature"
+      "landscape",
+      "forests"
     ],
     "created_at": "2026-07-15T20:28:43.937Z",
-    "modified_at": "2026-07-15T20:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "97accc22-ab4e-4b5a-a475-7f2fd6fd5ea1",
@@ -97646,7 +97769,7 @@
   },
   {
     "id": "c08c2aad-1245-4f42-870e-2214cd7a5f7f",
-    "title": "City Panorama",
+    "title": "Uddevalla Town Panorama",
     "stream_url": "http://91.195.155.180/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/243968.jpg",
@@ -97671,7 +97794,7 @@
       "city views"
     ],
     "created_at": "2026-07-15T13:58:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "cb0185d0-cbfe-4e4d-95ac-6b8aa9cf7b85",
@@ -97939,7 +98062,7 @@
   },
   {
     "id": "8283c677-4666-484c-a95e-6747d670755d",
-    "title": "Road intersection",
+    "title": "Signalised Road Junction and Entrance Signs",
     "stream_url": "http://96.91.10.218/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/243297.jpg",
@@ -97965,11 +98088,11 @@
       "traffic"
     ],
     "created_at": "2026-07-15T05:58:43.937Z",
-    "modified_at": "2026-07-15T05:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "e18f4901-f89b-47aa-8219-94784ec29eb7",
-    "title": "China",
+    "title": "Inside a Smart Logistics Warehouse",
     "stream_url": "https://www.youtube-nocookie.com/embed/HYMiz3j98M8?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/HYMiz3j98M8/hqdefault.jpg",
@@ -97992,7 +98115,7 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-07-15T05:28:43.937Z",
-    "modified_at": "2026-07-15T05:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "db5825eb-4440-4189-af6a-eb354b4e9fa4",
@@ -98263,7 +98386,7 @@
   },
   {
     "id": "13162b7e-d06f-4389-a3bc-ed46ceda650c",
-    "title": "Tyreso Beach View",
+    "title": "Marina Basin and Moored Sailboats",
     "stream_url": "http://194.71.159.17:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/168568.jpg",
@@ -98285,11 +98408,12 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "beaches",
-      "marinas"
+      "marinas",
+      "boats",
+      "waterfront"
     ],
     "created_at": "2026-07-14T21:28:43.937Z",
-    "modified_at": "2026-07-14T21:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "fd7ad7d6-04ee-4c64-a8c9-8eb366a7a288",
@@ -98468,7 +98592,7 @@
   },
   {
     "id": "a6cf941e-a998-480e-a2ae-a823c2b5907b",
-    "title": "Barnstable Parking Camera",
+    "title": "Coastal Road and Rail Line",
     "stream_url": "http://50.199.215.189:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://insecam.org/static/thumb/827973.jpg",
@@ -98490,10 +98614,11 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "parking"
+      "roads",
+      "trains"
     ],
     "created_at": "2026-07-14T16:28:43.937Z",
-    "modified_at": "2026-09-12T04:39:35.950Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "66993523-0add-4b04-bb0e-a4c898d3554b",
@@ -99055,7 +99180,7 @@
   },
   {
     "id": "a7d84528-5907-47cb-9203-99910bffc999",
-    "title": "Lake and wooded hills",
+    "title": "Lake and Floating Dock beneath Wooded Hills",
     "stream_url": "http://216.14.230.72/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/240696.jpg",
@@ -99083,7 +99208,7 @@
       "waterfront"
     ],
     "created_at": "2026-07-14T01:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "06f4c308-c082-4765-b115-449b835f765f",
@@ -99266,7 +99391,7 @@
   },
   {
     "id": "c42e4843-de47-460b-9597-ae553b9e319d",
-    "title": "Rocky Ground Close-Up",
+    "title": "Terraced Fields and Irrigation Ditches",
     "stream_url": "http://203.141.204.87/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/240272.jpg",
@@ -99287,9 +99412,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "landscape"
+    ],
     "created_at": "2026-07-13T20:58:43.937Z",
-    "modified_at": "2026-07-13T20:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "238785c0-c708-46ad-a101-1561675f6ba6",
@@ -99472,7 +99599,7 @@
   },
   {
     "id": "f07d2963-8517-4c17-bb26-6cb966c61b63",
-    "title": "Town rooftops",
+    "title": "Concrete Water Basins and Distant Buildings",
     "stream_url": "http://168.156.125.101/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/239941.jpg",
@@ -99498,7 +99625,7 @@
       "sunrise & sunset"
     ],
     "created_at": "2026-07-13T15:58:43.937Z",
-    "modified_at": "2026-07-13T15:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "68c04f92-f9d4-467b-bd18-ec7415bc3ab8",
@@ -99800,7 +99927,7 @@
   },
   {
     "id": "c8aeed7e-2c46-4c33-b5a3-b5ed538260da",
-    "title": "Town square",
+    "title": "Paved Town Square and Bus Stop",
     "stream_url": "http://195.228.161.126:8080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/239091.jpg",
@@ -99826,7 +99953,7 @@
       "pedestrian areas"
     ],
     "created_at": "2026-07-13T07:58:43.937Z",
-    "modified_at": "2026-07-13T07:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2a051763-19a1-475d-90f4-022f44fa7e37",
@@ -101661,7 +101788,7 @@
   },
   {
     "id": "4a9ec083-4862-43d1-8780-4d6fd861b095",
-    "title": "Raahe",
+    "title": "Raahe Coastal Town Panorama",
     "stream_url": "https://www.youtube-nocookie.com/embed/UqSUxvRzr1Q?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/UqSUxvRzr1Q/hqdefault.jpg",
@@ -101689,7 +101816,7 @@
       "city views"
     ],
     "created_at": "2026-07-11T10:28:43.937Z",
-    "modified_at": "2026-07-11T10:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "a1fab97d-24f7-4a69-8557-df974130495b",
@@ -102174,7 +102301,7 @@
   },
   {
     "id": "5dfd7d34-280a-47de-9fb3-bc773cf41158",
-    "title": "Truck Trailers beside Trees",
+    "title": "HATNet Telescopes at Whipple Observatory",
     "stream_url": "http://192.33.141.123/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/188510.jpg",
@@ -102195,9 +102322,11 @@
     },
     "is_enabled": true,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "astronomy"
+    ],
     "created_at": "2026-07-10T21:58:43.937Z",
-    "modified_at": "2026-10-13T15:35:13.000Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "9f54819d-41f9-4028-a1fb-b61ed4f5fa78",
@@ -102437,7 +102566,7 @@
   },
   {
     "id": "c48ad9b7-3a42-4dc6-beb0-936335913c13",
-    "title": "Apple tree close-up",
+    "title": "Road Tunnel beside a Wooded Hillside",
     "stream_url": "http://210.136.200.86/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/181048.jpg",
@@ -102459,10 +102588,10 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "nature"
+      "roads"
     ],
     "created_at": "2026-07-10T15:58:43.937Z",
-    "modified_at": "2026-07-10T15:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "7f4517ed-32e7-426d-885e-b176905b3afe",
@@ -102905,7 +103034,7 @@
   },
   {
     "id": "6d1799ff-f87a-4e85-8163-09de5189b8c1",
-    "title": "Unverified camera",
+    "title": "Farm Buildings and Open Fields",
     "stream_url": "http://80.73.112.171/axis-cgi/mjpg/video.cgi?camera=&resolution=640x480",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/169825.jpg",
@@ -102926,9 +103055,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "landscape"
+    ],
     "created_at": "2026-07-10T03:58:43.937Z",
-    "modified_at": "2026-07-10T03:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "033f5edd-854a-4a4b-87ed-d2f7e1d1a492",
@@ -103403,7 +103534,7 @@
   },
   {
     "id": "45717e8d-09a0-47ff-a9b5-e85a09b89f15",
-    "title": "Harbour and boats",
+    "title": "Boats and Harbour Slipway",
     "stream_url": "http://24.180.232.6:8000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/168349.jpg",
@@ -103430,7 +103561,7 @@
       "waterfront"
     ],
     "created_at": "2026-07-09T15:58:43.937Z",
-    "modified_at": "2026-07-09T15:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "54709fff-5f5b-46cf-987c-c6c2f4c6fe4a",
@@ -103464,7 +103595,7 @@
   },
   {
     "id": "c4e87505-7328-4872-8d56-bdbed13cda28",
-    "title": "Helsinki City View",
+    "title": "Helsinki Harbour and Waterfront Quays",
     "stream_url": "https://www.youtube-nocookie.com/embed/LMZQ7eFhm58?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/LMZQ7eFhm58/hqdefault.jpg",
@@ -103486,12 +103617,13 @@
     "is_enabled": true,
     "is_popular": true,
     "categories": [
-      "city views",
+      "harbours",
       "boats",
-      "harbours"
+      "waterfront",
+      "city views"
     ],
     "created_at": "2026-07-09T14:28:43.937Z",
-    "modified_at": "2026-07-09T14:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "32e2e7cf-511a-4629-8755-4d91b1849de8",
@@ -103524,7 +103656,7 @@
   },
   {
     "id": "1191beb2-dcc0-44c2-8d93-6b5b40cb318d",
-    "title": "Lakeside town",
+    "title": "Waterbirds along the Lakeshore",
     "stream_url": "http://71.83.5.157/mjpg/video.mjpg",
     "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/168157.jpg",
@@ -103548,10 +103680,11 @@
     "categories": [
       "lakes",
       "waterfront",
-      "architecture"
+      "birds",
+      "animals"
     ],
     "created_at": "2026-07-09T12:58:43.937Z",
-    "modified_at": "2026-07-09T12:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "767dc91f-4573-4bf8-a018-20ba56e1131e",
@@ -104236,7 +104369,7 @@
   },
   {
     "id": "725233ce-7446-439c-959f-4521691a94d9",
-    "title": "Obscured camera image",
+    "title": "Farm Fields and Wooded Hillside",
     "stream_url": "http://219.103.63.52/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
     "stream_type": "snapshot",
     "preview_url": "http://www.insecam.org/static/thumb/151090.jpg",
@@ -104257,9 +104390,11 @@
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "landscape"
+    ],
     "created_at": "2026-07-08T19:58:43.937Z",
-    "modified_at": "2026-07-08T19:58:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d5c24061-1b25-4aec-beb1-a7394e004983",
@@ -104622,7 +104757,7 @@
   },
   {
     "id": "e3e86d9f-5c70-4f81-a52d-36fad23f9099",
-    "title": "Saint-Privé Nature Camera",
+    "title": "Wooded Garden Terrace and Stone House",
     "stream_url": "https://www.youtube-nocookie.com/embed/pOL0u6K4wLI?autoplay=0&amp;state=1",
     "stream_type": "youtube",
     "preview_url": "https://i.ytimg.com/vi/pOL0u6K4wLI/hqdefault.jpg",
@@ -104647,7 +104782,7 @@
       "nature"
     ],
     "created_at": "2026-07-08T10:28:43.937Z",
-    "modified_at": "2026-07-08T10:28:43.937Z"
+    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "d759989a-7cc0-43df-9656-d994ebe13564",
