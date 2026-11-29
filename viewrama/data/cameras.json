@@ -2818,36 +2818,6 @@
     "modified_at": "2026-10-11T23:42:09.210Z"
   },
   {
-    "id": "e0167015-5f78-4fdb-a567-d4995609df31",
-    "title": "Les Karellis Ski Resort Base Area",
-    "stream_url": "https://www.youtube-nocookie.com/embed/vVdepOnLGWg?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/vVdepOnLGWg/hqdefault.jpg",
-    "location": {
-      "country": "France",
-      "country_code": "FR",
-      "region": "Auvergne-Rhône-Alpes",
-      "city": "Albanne",
-      "coordinate": {
-        "latitude": 46.049645,
-        "longitude": 6.493423
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": true,
-    "is_popular": false,
-    "categories": [
-      "ski resorts",
-      "mountains"
-    ],
-    "created_at": "2026-10-03T22:28:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
     "id": "ed97bcc3-2835-4bac-a297-2f363a0f5d59",
     "title": "Bergamo Skyline",
     "stream_url": "https://www.youtube-nocookie.com/embed/fXiekt4_Ulo?autoplay=0&amp;state=1",
@@ -3598,7 +3568,7 @@
     "title": "Lakeshore Lawn and Boathouse",
     "stream_url": "http://68.43.207.2/img/video.mjpeg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1012244.jpg",
+    "preview_url": "http://68.43.207.2/img/snapshot.cgi",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -3658,7 +3628,7 @@
     "title": "Roadside View",
     "stream_url": "http://96.29.155.100:2008/img/video.mjpeg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1012233.jpg",
+    "preview_url": "http://96.29.155.100:2008/img/snapshot.cgi",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -9199,7 +9169,7 @@
     "title": "Marina Docks and Distant Hills",
     "stream_url": "http://45.67.8.214:82/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1010466.jpg",
+    "preview_url": "http://45.67.8.214:82/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "location": {
       "country": "Norway",
       "country_code": "NO",
@@ -9230,7 +9200,7 @@
     "title": "Rooftop Solar Panels",
     "stream_url": "http://202.216.1.24:83/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1010276.jpg",
+    "preview_url": "http://202.216.1.24:83/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -9259,7 +9229,7 @@
     "title": "Village and mountains",
     "stream_url": "http://94.101.60.59:6666/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1010265.jpg",
+    "preview_url": "http://94.101.60.59:6666/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "location": {
       "country": "Italy",
       "country_code": "IT",
@@ -9289,7 +9259,7 @@
     "title": "Cattle in a Barn Stall",
     "stream_url": "http://147.78.24.8:7777/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1010203.jpg",
+    "preview_url": "http://147.78.24.8:7777/jpgmulreq/1/image.jpg?key=1516975535684&lq=1&0",
     "location": {
       "country": "Spain",
       "country_code": "ES",
@@ -9891,7 +9861,7 @@
     "title": "Roadside and village",
     "stream_url": "http://91.139.123.217/mjpeg.cgi",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/997991.jpg",
+    "preview_url": "http://91.139.123.217/image.jpg",
     "location": {
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -10458,8 +10428,8 @@
   {
     "id": "a66168e9-ff1d-4407-87b3-9f93038dc994",
     "title": "Ploughed Field and Distant Hills",
-    "stream_url": "http://84.252.40.201/nph-jpeg.cgi?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://84.252.40.201/nph-mjpeg.cgi?0",
+    "stream_type": "mjpeg",
     "preview_url": "http://84.252.40.201/nph-jpeg.cgi?0",
     "location": {
       "country": "Bulgaria",
@@ -10490,7 +10460,7 @@
     "title": "Picnic table beside a wooded lawn",
     "stream_url": "http://5.186.57.183:83/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/982085.jpg",
+    "preview_url": "http://5.186.57.183:83/GetImage.cgi?CH=1",
     "location": {
       "country": "Denmark",
       "country_code": "DK",
@@ -10852,9 +10822,9 @@
   {
     "id": "c941a15f-de72-405a-aab6-fc212ea460af",
     "title": "Waterfront and jetty",
-    "stream_url": "http://144.92.62.155/nph-jpeg.cgi?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/976437.jpg",
+    "stream_url": "http://144.92.62.155/nph-mjpeg.cgi?0",
+    "stream_type": "mjpeg",
+    "preview_url": "http://144.92.62.155/nph-jpeg.cgi?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -10944,9 +10914,9 @@
   {
     "id": "1759c408-b841-4253-8486-ab4dbe0258f7",
     "title": "Forested hillside",
-    "stream_url": "http://35.8.156.190/nph-jpeg.cgi?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/976411.jpg",
+    "stream_url": "http://35.8.156.190/nph-mjpeg.cgi?0",
+    "stream_type": "mjpeg",
+    "preview_url": "http://35.8.156.190/nph-jpeg.cgi?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -11004,9 +10974,9 @@
   {
     "id": "17a667c6-8ab7-4a2b-8b3e-6509e8461b6f",
     "title": "Forest canopy",
-    "stream_url": "http://129.236.23.32/nph-jpeg.cgi?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/976379.jpg",
+    "stream_url": "http://129.236.23.32/nph-mjpeg.cgi?0",
+    "stream_type": "mjpeg",
+    "preview_url": "http://129.236.23.32/nph-jpeg.cgi?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -11130,7 +11100,7 @@
     "title": "Road beside a Concrete Wall",
     "stream_url": "http://122.116.150.70:81/asp/video.cgi",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/971043.jpg",
+    "preview_url": "http://122.116.150.70:81/asp/image.cgi",
     "location": {
       "country": "Taiwan, Province Of",
       "country_code": "TW",
@@ -12518,7 +12488,7 @@
     "title": "Coastal Groyne and Sea Horizon",
     "stream_url": "http://45.65.86.63:8000/img/video.mjpeg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/932345.jpg",
+    "preview_url": "http://45.65.86.63:8000/img/snapshot.cgi",
     "location": {
       "country": "United Kingdom",
       "country_code": "GB",
@@ -13101,7 +13071,7 @@
     "title": "Solar panel array",
     "stream_url": "http://133.232.66.163:8001/jpg/image.jpg?0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/920419.jpg",
+    "preview_url": "http://133.232.66.163:8001/jpg/image.jpg?0",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -14728,8 +14698,8 @@
   {
     "id": "5c1e835f-0a2f-4479-9ae7-91257e1fa079",
     "title": "Pavement close-up",
-    "stream_url": "http://88.212.33.173:8001/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://88.212.33.173:8001/image1",
+    "stream_type": "unknown",
     "preview_url": "http://88.212.33.173:8001/oneshotimage1?0",
     "location": {
       "country": "Slovakia",
@@ -15085,8 +15055,8 @@
   {
     "id": "bc3cff3f-ed5d-4d20-bd42-946c6a508720",
     "title": "Mountain village buildings",
-    "stream_url": "http://213.221.146.11:8080/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://213.221.146.11:8080/image1",
+    "stream_type": "unknown",
     "preview_url": "http://213.221.146.11:8080/oneshotimage1?0",
     "location": {
       "country": "Switzerland",
@@ -16888,41 +16858,10 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "662b7e5b-3c15-4b19-a7ca-17c800742254",
-    "title": "Dam Square, Amsterdam",
-    "stream_url": "https://www.youtube-nocookie.com/embed/Gd9d4q6WvUY?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/Gd9d4q6WvUY/hqdefault.jpg",
-    "location": {
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "region": "North Holland",
-      "city": "Amsterdam",
-      "coordinate": {
-        "latitude": 52.37293,
-        "longitude": 4.89336
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 3840,
-      "height": 2160
-    },
-    "is_enabled": true,
-    "is_popular": true,
-    "categories": [
-      "city views",
-      "squares",
-      "monuments"
-    ],
-    "created_at": "2026-08-12T11:28:43.937Z",
-    "modified_at": "2026-09-26T14:09:35.950Z"
-  },
-  {
     "id": "c8a6ae32-efbe-48ab-9cbc-7670068551fe",
     "title": "Marina with Rows of Moored Motorboats",
-    "stream_url": "http://50.251.97.18/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://50.251.97.18/image1",
+    "stream_type": "mjpeg",
     "preview_url": "http://50.251.97.18/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -19004,7 +18943,7 @@
     "title": "Ski slope in summer",
     "stream_url": "http://213.226.239.152/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/699512.jpg",
+    "preview_url": "http://213.226.239.152/GetImage.cgi?CH=1",
     "location": {
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -24004,8 +23943,8 @@
   {
     "id": "e4a53619-8042-453b-88d1-c3febbe1733b",
     "title": "Flat Rooftop and Distant Countryside",
-    "stream_url": "http://66.94.163.131/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://66.94.163.131/image1",
+    "stream_type": "mjpeg",
     "preview_url": "http://66.94.163.131/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -24153,8 +24092,8 @@
   {
     "id": "ba9b3f3f-a106-47e2-ba9c-8014e2686cba",
     "title": "Harbour entrance",
-    "stream_url": "http://195.77.185.114:8081/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://195.77.185.114:8081/image1",
+    "stream_type": "unknown",
     "preview_url": "http://195.77.185.114:8081/oneshotimage1?0",
     "location": {
       "country": "Spain",
@@ -24360,9 +24299,9 @@
   {
     "id": "fd209929-0eeb-4d01-8911-4351713d1f73",
     "title": "Road Junction and Autumn Trees",
-    "stream_url": "http://47.23.136.226:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/300484.jpg",
+    "stream_url": "http://47.23.136.226:1024/image1",
+    "stream_type": "unknown",
+    "preview_url": "http://47.23.136.226:1024/oneshotimage1?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -24723,9 +24662,9 @@
   {
     "id": "5f7c9a67-065d-4dba-8242-8cc23cb6df2c",
     "title": "Outdoor sports field and flags",
-    "stream_url": "http://204.14.14.68/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/269743.jpg",
+    "stream_url": "http://204.14.14.68/image1",
+    "stream_type": "mjpeg",
+    "preview_url": "http://204.14.14.68/oneshotimage1?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -24964,7 +24903,7 @@
     "title": "Puppies in a Whelping Area",
     "stream_url": "http://77.162.93.116:80/img/video.mjpeg",
     "stream_type": "mjpeg",
-    "preview_url": "http://insecam.org/static/thumb/937828.jpg",
+    "preview_url": "http://77.162.93.116:80/img/snapshot.cgi",
     "location": {
       "country": "The Netherlands",
       "country_code": "NL",
@@ -25691,9 +25630,9 @@
   {
     "id": "18b78b94-61ed-452f-86c4-5012d96c0f83",
     "title": "Airfield Equipment and American Flag",
-    "stream_url": "http://216.226.126.213/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/251265.jpg",
+    "stream_url": "http://216.226.126.213/image1",
+    "stream_type": "mjpeg",
+    "preview_url": "http://216.226.126.213/oneshotimage1?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -25838,8 +25777,8 @@
   {
     "id": "cec744d2-d60c-4ab6-9bd6-69f4ca5bfdd9",
     "title": "Autumn Forest Canopy and Distant Horizon",
-    "stream_url": "http://62.141.70.118/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://62.141.70.118/video1",
+    "stream_type": "rtsp",
     "preview_url": "http://62.141.70.118/oneshotimage1?0",
     "location": {
       "country": "Russian Federation",
@@ -27670,8 +27609,8 @@
   {
     "id": "c46c5337-1642-43db-901e-fa2e20717946",
     "title": "Town Buildings and Autumn Woodland",
-    "stream_url": "http://89.39.108.179:8080/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://89.39.108.179:8080/image1",
+    "stream_type": "unknown",
     "preview_url": "http://89.39.108.179:8080/oneshotimage1?0",
     "location": {
       "country": "Romania",
@@ -27910,8 +27849,8 @@
   {
     "id": "9097dc8e-106b-4871-b8ba-bec125e71dff",
     "title": "Street and trees beside a building",
-    "stream_url": "http://47.21.225.42:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://47.21.225.42:1024/image1",
+    "stream_type": "unknown",
     "preview_url": "http://47.21.225.42:1024/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -28392,8 +28331,8 @@
   {
     "id": "8ca5a0a8-6522-4e39-8240-60980cb64e84",
     "title": "Town Rooftops and Main Street",
-    "stream_url": "http://108.48.124.102/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://108.48.124.102/image1",
+    "stream_type": "mjpeg",
     "preview_url": "http://108.48.124.102/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -28422,8 +28361,8 @@
   {
     "id": "c424ec93-7727-4d40-8545-5e2b7fd48a21",
     "title": "City buildings in rain",
-    "stream_url": "http://68.195.211.106:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://68.195.211.106/video1",
+    "stream_type": "rtsp",
     "preview_url": "http://68.195.211.106:1024/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -28483,8 +28422,8 @@
   {
     "id": "70822cd9-666e-4276-8b6f-1c1c95b993e1",
     "title": "Golf Course Greens and Tree-Lined Paths",
-    "stream_url": "http://194.184.218.106/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://194.184.218.106/image1",
+    "stream_type": "unknown",
     "preview_url": "http://194.184.218.106/oneshotimage1?0",
     "location": {
       "country": "Italy",
