@@ -1084,36 +1084,6 @@
     "modified_at": "2026-11-28T22:43:06Z"
   },
   {
-    "id": "f9dcfa91-fa54-5382-85bc-beb92b5161fb",
-    "title": "Waves Breaking on a Rocky Shore",
-    "stream_url": "http://58.93.120.98:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://58.93.120.98:8080/-wvhttp-01-/GetOneShot?image_size=640x480",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Saitama",
-      "city": "Saitama",
-      "coordinate": {
-        "latitude": 35.867,
-        "longitude": 139.65
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "sea views",
-      "waterfront"
-    ],
-    "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
     "id": "5a9013a6-0e33-5eb5-ad86-40d46f300958",
     "title": "Outdoor Fence",
     "stream_url": "http://125.199.218.178:8002/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
@@ -8955,36 +8925,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "ad849a14-8d1e-5d40-8b16-46c1977e4374",
-    "title": "River Rapids and a Wooded Bank",
-    "stream_url": "http://121.92.219.229:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
-    "stream_type": "mjpeg",
-    "preview_url": "http://121.92.219.229:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Osaka",
-      "city": "Osaka",
-      "coordinate": {
-        "latitude": 34.69389,
-        "longitude": 135.50222
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "rivers",
-      "nature"
-    ],
-    "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "7b4e2e66-6f9b-50c8-a8f5-7e5ec0334727",
     "title": "Raised Solar Panels beside a Service Path",
     "stream_url": "http://153.142.223.83:10081/cgi-bin/mjpeg?resolution=640&framerate=5",
@@ -11091,36 +11031,6 @@
     ],
     "created_at": "2026-10-11T22:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "827dba91-b5ee-4534-92f1-f13ad75af556",
-    "title": "Roundabout and Road Approaches",
-    "stream_url": "http://86.127.212.219:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://86.127.212.219/record/current.jpg",
-    "location": {
-      "country": "Romania",
-      "country_code": "RO",
-      "region": "Brăila County",
-      "city": "Brăila",
-      "coordinate": {
-        "latitude": 45.26667,
-        "longitude": 27.98333
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 960
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "roads"
-    ],
-    "created_at": "2026-10-11T22:28:43.937Z",
-    "modified_at": "2026-11-29T07:07:29Z"
   },
   {
     "id": "ff60fd9c-cffe-471c-9a40-b9dc0ee57717",
@@ -15103,35 +15013,6 @@
     ],
     "created_at": "2026-10-06T16:58:43.937Z",
     "modified_at": "2026-11-10T16:20:27.964Z"
-  },
-  {
-    "id": "ce8040e2-23b1-4ba4-9c60-2be5d1074c0d",
-    "title": "Rooftop and Water View",
-    "stream_url": "http://203.112.36.251/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
-    "stream_type": "mjpeg",
-    "preview_url": "http://203.112.36.251/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Kagawa",
-      "city": "Takamatsu",
-      "coordinate": {
-        "latitude": 34.35,
-        "longitude": 134.05
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "waterfront"
-    ],
-    "created_at": "2026-10-06T15:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "31eddc77-da0c-4a1a-a918-5c9094118e9c",
@@ -26785,36 +26666,6 @@
     "modified_at": "2026-09-20T21:58:43.937Z"
   },
   {
-    "id": "a81587c9-b0e5-48b8-9748-2d1f3099aa5f",
-    "title": "Billiards Table in a Bar",
-    "stream_url": "http://92.71.207.70:8010/cgi-bin/snapshot.cgi?COUNTER",
-    "stream_type": "snapshot",
-    "preview_url": "http://92.71.207.70:8010/cgi-bin/snapshot.cgi?COUNTER",
-    "location": {
-      "country": "Netherlands",
-      "country_code": "NL",
-      "region": "Noord-Holland",
-      "city": "Amsterdam",
-      "coordinate": {
-        "latitude": 52.37403,
-        "longitude": 4.88969
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 576
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "sport",
-      "bars & restaurants"
-    ],
-    "created_at": "2026-09-20T19:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "79cfc8e8-a2dd-414e-b3d8-16c41788199b",
     "title": "Vegetable Garden and Greenhouse",
     "stream_url": "http://112.167.106.48:9053/cgi-bin/snapshot.cgi?COUNTER",
@@ -27563,35 +27414,6 @@
     "modified_at": "2026-11-27T09:48:36.914091Z"
   },
   {
-    "id": "2521484a-ef99-43ab-99c5-5243a7f77052",
-    "title": "Road Junction and Traffic Island",
-    "stream_url": "http://109.252.242.62:91/cgi-bin/snapshot.cgi?COUNTER",
-    "stream_type": "snapshot",
-    "preview_url": "http://109.252.242.62:91/cgi-bin/snapshot.cgi?COUNTER",
-    "location": {
-      "country": "Russian Federation",
-      "country_code": "RU",
-      "region": "Moskva",
-      "city": "Moscow",
-      "coordinate": {
-        "latitude": 55.75222,
-        "longitude": 37.61556
-      },
-      "timezone": "+03:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 360
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "roads"
-    ],
-    "created_at": "2026-09-19T15:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "de30b55f-9cc9-485e-ba05-6c4da86d27c3",
     "title": "Garden Entrance Path",
     "stream_url": "http://95.153.112.142:8081/cgi-bin/snapshot.cgi?COUNTER",
@@ -28022,36 +27844,6 @@
     ],
     "created_at": "2026-09-19T03:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "a295cbe9-7770-4a77-8f73-e151f265233f",
-    "title": "Mers Les Bains Beach",
-    "stream_url": "https://www.youtube-nocookie.com/embed/Kq_9wTO0dhU?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/Kq_9wTO0dhU/hqdefault.jpg",
-    "location": {
-      "country": "France",
-      "country_code": "FR",
-      "region": "Hauts-de-France",
-      "city": "Mers-les-Bains",
-      "coordinate": {
-        "latitude": 47.842088,
-        "longitude": -1.681822
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views"
-    ],
-    "created_at": "2026-09-19T03:28:43.937Z",
-    "modified_at": "2026-10-04T12:12:09.210Z"
   },
   {
     "id": "3bb232b9-a5ac-4252-adcd-d2686989328d",
@@ -28522,7 +28314,7 @@
     "title": "Camera Error or No Video Signal",
     "stream_url": "http://80.217.163.83:10015/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011871.jpg",
+    "preview_url": "http://80.217.163.83:10015/jpg/image.jpg",
     "location": {
       "country": "Sweden",
       "country_code": "SE",
@@ -28746,7 +28538,7 @@
     "title": "No video signal",
     "stream_url": "http://80.217.163.83:10015/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011871.jpg",
+    "preview_url": "http://80.217.163.83:10015/jpg/image.jpg",
     "location": {
       "country": "Sweden",
       "country_code": "SE",
@@ -28829,7 +28621,7 @@
     "title": "Garden path and gate",
     "stream_url": "http://105.242.65.176:8000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011854.jpg",
+    "preview_url": "http://105.242.65.176:8000/jpg/image.jpg",
     "location": {
       "country": "South Africa",
       "country_code": "ZA",
@@ -28885,7 +28677,7 @@
     "title": "Dogs in an Indoor Play Area",
     "stream_url": "http://76.174.89.51/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011833.jpg",
+    "preview_url": "http://76.174.89.51/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -28914,7 +28706,7 @@
     "title": "Dogs in an Indoor Play Area",
     "stream_url": "http://174.78.86.222:880/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011829.jpg",
+    "preview_url": "http://174.78.86.222:880/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -29001,7 +28793,7 @@
     "title": "Factory Floor and Machinery Platform",
     "stream_url": "http://50.149.80.66:50050/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011816.jpg",
+    "preview_url": "http://50.149.80.66:50050/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -29028,7 +28820,7 @@
     "title": "Interior Landing and Wall",
     "stream_url": "http://70.89.179.37/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011810.jpg",
+    "preview_url": "http://70.89.179.37/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -29084,7 +28876,7 @@
     "title": "Indoor Table and Seating",
     "stream_url": "http://194.116.8.10:94/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011803.jpg",
+    "preview_url": "http://194.116.8.10:94/jpg/image.jpg",
     "location": {
       "country": "Italy",
       "country_code": "IT",
@@ -29313,7 +29105,7 @@
     "title": "No video signal",
     "stream_url": "http://221.120.6.2:8081/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011738.jpg",
+    "preview_url": "http://221.120.6.2:8081/jpg/image.jpg",
     "location": {
       "country": "Taiwan, Province Of",
       "country_code": "TW",
@@ -29429,7 +29221,7 @@
     "title": "Bar Counter and Shelves",
     "stream_url": "http://217.22.133.232/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011715.jpg",
+    "preview_url": "http://217.22.133.232/jpg/image.jpg",
     "location": {
       "country": "Switzerland",
       "country_code": "CH",
@@ -29546,7 +29338,7 @@
     "title": "No video signal",
     "stream_url": "http://159.255.189.6:17000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011706.jpg",
+    "preview_url": "http://159.255.189.6:17000/jpg/image.jpg",
     "location": {
       "country": "Poland",
       "country_code": "PL",
@@ -29798,7 +29590,7 @@
     "title": "Rural Yard and Fenced Field",
     "stream_url": "http://198.153.90.222:4002/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011666.jpg",
+    "preview_url": "http://198.153.90.222:4002/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -29855,7 +29647,7 @@
     "title": "Dogs in a Tiled Indoor Enclosure",
     "stream_url": "http://12.53.100.150:98/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011660.jpg",
+    "preview_url": "http://12.53.100.150:98/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -30004,7 +29796,7 @@
     "title": "Obstructed camera view",
     "stream_url": "http://98.10.156.141:88/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011648.jpg",
+    "preview_url": "http://98.10.156.141:88/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -30091,7 +29883,7 @@
     "title": "Covered Porch and Garden Entrance",
     "stream_url": "http://66.24.88.30:55080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011644.jpg",
+    "preview_url": "http://66.24.88.30:55080/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -30230,7 +30022,7 @@
     "title": "Storage Racks and Stacked Boxes",
     "stream_url": "http://27.131.183.5:6664/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011623.jpg",
+    "preview_url": "http://27.131.183.5:6664/jpg/image.jpg",
     "location": {
       "country": "Thailand",
       "country_code": "TH",
@@ -30251,35 +30043,6 @@
     "categories": [],
     "created_at": "2026-09-15T12:58:43.937Z",
     "modified_at": "2026-10-20T08:08:24.362Z"
-  },
-  {
-    "id": "a5017408-2c3d-4c2a-8ac0-93208bda288d",
-    "title": "Water flowing from a large drainage pipe",
-    "stream_url": "http://80.15.125.250:8181/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://80.15.125.250:8181/jpg/image.jpg",
-    "location": {
-      "country": "France",
-      "country_code": "FR",
-      "region": "Ile-De-France",
-      "city": "Paris",
-      "coordinate": {
-        "latitude": 48.85341,
-        "longitude": 2.3488
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 576
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature"
-    ],
-    "created_at": "2026-09-15T11:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "fa521bad-7fc0-450d-93fd-346751e74375",
@@ -30745,7 +30508,7 @@
     "title": "No video signal",
     "stream_url": "http://37.221.254.195:8280/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011520.jpg",
+    "preview_url": "http://37.221.254.195:8280/jpg/image.jpg",
     "location": {
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -30858,7 +30621,7 @@
     "title": "Dogs in an Indoor Enclosure",
     "stream_url": "http://12.53.100.150:99/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011510.jpg",
+    "preview_url": "http://12.53.100.150:99/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -30887,7 +30650,7 @@
     "title": "Open Sea and Horizon",
     "stream_url": "http://24.247.5.72:8051/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011500.jpg",
+    "preview_url": "http://24.247.5.72:8051/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -31119,7 +30882,7 @@
     "title": "Garden patio with chairs and a fire pit",
     "stream_url": "http://47.27.196.175:8008/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011457.jpg",
+    "preview_url": "http://47.27.196.175:8008/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -31178,7 +30941,7 @@
     "title": "Lawn and Trees beyond a Patio",
     "stream_url": "http://73.60.210.98:8060/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011444.jpg",
+    "preview_url": "http://73.60.210.98:8060/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -31201,36 +30964,6 @@
     ],
     "created_at": "2026-09-13T17:58:43.937Z",
     "modified_at": "2026-10-13T15:35:13.000Z"
-  },
-  {
-    "id": "874f6c4d-4920-44c3-a91d-be63f3e3eca4",
-    "title": "Mont Joux",
-    "stream_url": "https://www.youtube-nocookie.com/embed/elGbyX0KCMg?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/elGbyX0KCMg/hqdefault.jpg",
-    "location": {
-      "country": "France",
-      "country_code": "FR",
-      "region": "Auvergne-Rhône-Alpes",
-      "city": "Saint-Gervais-les-Bains",
-      "coordinate": {
-        "latitude": 45.963069,
-        "longitude": 6.9094689
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "ski resorts"
-    ],
-    "created_at": "2026-09-13T15:28:43.937Z",
-    "modified_at": "2026-10-01T18:42:09.210Z"
   },
   {
     "id": "7133aec3-ae7f-4299-9884-eb312804face",
@@ -31490,7 +31223,7 @@
     "title": "No video signal",
     "stream_url": "http://71.246.107.71:7000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011353.jpg",
+    "preview_url": "http://71.246.107.71:7000/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -31953,7 +31686,7 @@
     "title": "Pond and Trees beyond Vegetation",
     "stream_url": "http://173.245.145.39:5080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011251.jpg",
+    "preview_url": "http://173.245.145.39:5080/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -32074,7 +31807,7 @@
     "title": "No video signal",
     "stream_url": "http://130.180.115.6:8802/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011217.jpg",
+    "preview_url": "http://130.180.115.6:8802/jpg/image.jpg",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -32220,7 +31953,7 @@
     "title": "No video signal",
     "stream_url": "http://73.205.96.224:1193/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011187.jpg",
+    "preview_url": "http://73.205.96.224:1193/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -32686,7 +32419,7 @@
     "title": "Indistinct Camera View",
     "stream_url": "http://217.63.50.213:8888/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011109.jpg",
+    "preview_url": "http://217.63.50.213:8888/jpg/image.jpg",
     "location": {
       "country": "Netherlands",
       "country_code": "NL",
@@ -32981,7 +32714,7 @@
     "title": "Workshop Tables and Stools",
     "stream_url": "http://118.238.254.182:8060/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011060.jpg",
+    "preview_url": "http://118.238.254.182:8060/jpg/image.jpg",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -33214,7 +32947,7 @@
     "title": "No video signal",
     "stream_url": "http://149.106.237.165:8099/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1011017.jpg",
+    "preview_url": "http://149.106.237.165:8099/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -33441,7 +33174,7 @@
     "title": "Dogs in an Indoor Pen",
     "stream_url": "http://174.78.86.222/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010998.jpg",
+    "preview_url": "http://174.78.86.222/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -33499,7 +33232,7 @@
     "title": "No video signal",
     "stream_url": "http://173.245.143.98/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010997.jpg",
+    "preview_url": "http://173.245.143.98/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -33553,7 +33286,7 @@
     "title": "Monitoring graph",
     "stream_url": "http://93.159.118.4:51001/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010994.jpg",
+    "preview_url": "http://93.159.118.4:51001/jpg/image.jpg",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -33637,7 +33370,7 @@
     "title": "Garden",
     "stream_url": "http://24.60.196.129:8080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010976.jpg",
+    "preview_url": "http://24.60.196.129:8080/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -34037,7 +33770,7 @@
     "title": "Beachfront Buildings and Breaking Waves",
     "stream_url": "http://66.23.208.60:1025/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010915.jpg",
+    "preview_url": "http://66.23.208.60:1025/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -34151,7 +33884,7 @@
     "title": "Dining room",
     "stream_url": "http://68.187.7.203:10009/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010906.jpg",
+    "preview_url": "http://68.187.7.203:10009/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -34527,7 +34260,7 @@
     "title": "No video signal",
     "stream_url": "http://81.221.175.78:9000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010842.jpg",
+    "preview_url": "http://81.221.175.78:9000/jpg/image.jpg",
     "location": {
       "country": "Switzerland",
       "country_code": "CH",
@@ -34554,7 +34287,7 @@
     "title": "Garden Fence and Ground Vegetation",
     "stream_url": "http://82.65.61.45:8085/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010839.jpg",
+    "preview_url": "http://82.65.61.45:8085/axis-cgi/jpg/image.cgi",
     "location": {
       "country": "France",
       "country_code": "FR",
@@ -34733,7 +34466,7 @@
     "title": "No video signal",
     "stream_url": "http://80.235.76.111:18081/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010778.jpg",
+    "preview_url": "http://80.235.76.111:18081/jpg/image.jpg",
     "location": {
       "country": "Estonia",
       "country_code": "EE",
@@ -34818,7 +34551,7 @@
     "title": "Outdoor Work Surface beside a Door",
     "stream_url": "http://174.141.163.166:8080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1010766.jpg",
+    "preview_url": "http://174.141.163.166:8080/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -35190,36 +34923,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "8344ce71-b63b-4376-a9d1-2e5c25c3a6ce",
-    "title": "Roads and Urban Buildings",
-    "stream_url": "http://109.166.169.204:9000/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://109.166.169.204:9000/jpg/image.jpg",
-    "location": {
-      "country": "Romania",
-      "country_code": "RO",
-      "region": "Bucuresti",
-      "city": "Bucharest",
-      "coordinate": {
-        "latitude": 44.43225,
-        "longitude": 26.10626
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 3840,
-      "height": 2160
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "city views",
-      "roads"
-    ],
-    "created_at": "2026-09-07T15:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "acf34a5b-f393-4ee7-8414-2c1b647dfa66",
     "title": "Harbor Springs",
     "stream_url": "https://www.youtube-nocookie.com/embed/iPm4jZcBKPU?autoplay=0&amp;state=1",
@@ -35250,37 +34953,6 @@
     ],
     "created_at": "2026-09-07T14:28:43.937Z",
     "modified_at": "2026-09-07T14:28:43.937Z"
-  },
-  {
-    "id": "260b3d9a-0561-4ff9-8a1a-19d5be1817b4",
-    "title": "Mountain Valley beyond Evergreen Trees",
-    "stream_url": "http://188.175.15.238/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://188.175.15.238/jpg/image.jpg",
-    "location": {
-      "country": "Czech Republic",
-      "country_code": "CZ",
-      "region": "Moravskoslezsky Kraj",
-      "city": "Ostrava",
-      "coordinate": {
-        "latitude": 49.83465,
-        "longitude": 18.28204
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 768,
-      "height": 576
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "mountains",
-      "forests",
-      "landscape"
-    ],
-    "created_at": "2026-09-07T12:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "506a0783-fc03-474c-bfb7-059e16061b60",
@@ -37085,37 +36757,6 @@
     "modified_at": "2026-09-04T23:58:43.937Z"
   },
   {
-    "id": "7b13b2f3-caca-476c-a9e3-d358dcd2ad46",
-    "title": "Wooded Hills beneath Cloudy Skies",
-    "stream_url": "http://217.91.0.13/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://217.91.0.13/record/current.jpg",
-    "location": {
-      "country": "Germany",
-      "country_code": "DE",
-      "region": "Bayern",
-      "city": "Nuremberg",
-      "coordinate": {
-        "latitude": 49.44778,
-        "longitude": 11.06833
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "mountains",
-      "nature"
-    ],
-    "created_at": "2026-09-04T21:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "f88fe4dd-69bd-4e24-81aa-c3715296d4b7",
     "title": "Nalçacı Tramvay Durağı",
     "stream_url": "https://player.tvkur.com/l/c77i6qj84cnrb6mlji5g",
@@ -38132,36 +37773,6 @@
     "modified_at": "2026-09-03T12:28:43.937Z"
   },
   {
-    "id": "b5e4c729-e43f-45f4-b5f6-a07d248efe77",
-    "title": "Wooded footpath",
-    "stream_url": "http://86.123.146.149:81/webcapture.jpg?command=snap&channel=1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://86.123.146.149:81/webcapture.jpg?command=snap&channel=1?0",
-    "location": {
-      "country": "Romania",
-      "country_code": "RO",
-      "region": "Sibiu",
-      "city": "Sibiu",
-      "coordinate": {
-        "latitude": 45.8,
-        "longitude": 24.15
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 576
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "pedestrian areas",
-      "nature"
-    ],
-    "created_at": "2026-09-03T11:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "a254643e-3b77-480a-896c-fe45a2db3cb3",
     "title": "Work yard and access road",
     "stream_url": "http://182.52.50.152:81/webcapture.jpg?command=snap&channel=1?0",
@@ -38794,35 +38405,6 @@
     "categories": [],
     "created_at": "2026-09-02T15:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "9a784a5a-dead-46f4-8575-14526848cc71",
-    "title": "Ceres Valley",
-    "stream_url": "https://www.youtube-nocookie.com/embed/zVor15exZmU?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/zVor15exZmU/hqdefault.jpg",
-    "location": {
-      "country": "South Africa",
-      "country_code": "ZA",
-      "region": "Western Cape",
-      "city": "Ceres",
-      "coordinate": {
-        "latitude": -29,
-        "longitude": 24
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "hotels"
-    ],
-    "created_at": "2026-09-02T15:28:43.937Z",
-    "modified_at": "2026-09-26T06:42:09.210Z"
   },
   {
     "id": "d2e39c0e-941e-4d7c-9cb8-a9365e1211df",
@@ -39725,36 +39307,6 @@
     "modified_at": "2026-09-01T03:58:43.937Z"
   },
   {
-    "id": "208d3a8b-f787-4292-bb03-0822c6655289",
-    "title": "Grimentz",
-    "stream_url": "https://www.youtube-nocookie.com/embed/iCxfe27HpaY?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/iCxfe27HpaY/hqdefault.jpg",
-    "location": {
-      "country": "Switzerland",
-      "country_code": "CH",
-      "region": "Valais",
-      "city": "Ayer",
-      "coordinate": {
-        "latitude": 46.17942,
-        "longitude": 7.57573
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "ski resorts"
-    ],
-    "created_at": "2026-09-01T03:28:43.937Z",
-    "modified_at": "2026-09-01T03:28:43.937Z"
-  },
-  {
     "id": "0615a857-af50-4e15-9d66-44deb78cccd0",
     "title": "Forest monitoring view",
     "stream_url": "http://205.149.147.165/nph-jpeg.cgi?0",
@@ -40018,38 +39570,6 @@
     "modified_at": "2026-11-27T09:48:36.914091Z"
   },
   {
-    "id": "9ffd7eae-d15b-479f-952c-8b6da20fd744",
-    "title": "Lucerne Waterfront and Old Town",
-    "stream_url": "https://www.youtube-nocookie.com/embed/QIt1FaDMnQc?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/QIt1FaDMnQc/hqdefault.jpg",
-    "location": {
-      "country": "Switzerland",
-      "country_code": "CH",
-      "region": "Lucerne",
-      "city": "Luzern",
-      "coordinate": {
-        "latitude": 34.86151,
-        "longitude": -82.43151
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "marinas",
-      "boats",
-      "city views"
-    ],
-    "created_at": "2026-08-31T19:28:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
     "id": "117c44ef-0172-4de1-9d3e-004bb1e583b2",
     "title": "Vegetation research monitoring",
     "stream_url": "http://205.149.147.141/nph-jpeg.cgi?0",
@@ -40135,36 +39655,6 @@
     ],
     "created_at": "2026-08-31T16:58:43.937Z",
     "modified_at": "2026-08-31T16:58:43.937Z"
-  },
-  {
-    "id": "68cc9ae1-d8f1-4c8a-8c26-8175ce7f46d6",
-    "title": "Nkorho Bush Lodge Wildlife Camera",
-    "stream_url": "https://www.youtube-nocookie.com/embed/dIChLG4_WNs?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/dIChLG4_WNs/hqdefault.jpg",
-    "location": {
-      "country": "South Africa",
-      "country_code": "ZA",
-      "region": "Mpumalanga",
-      "city": "Sabi-Sand Game Reserve",
-      "coordinate": {
-        "latitude": -29,
-        "longitude": 24
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "animals",
-      "wildlife"
-    ],
-    "created_at": "2026-08-31T16:28:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "6b1e260c-9d94-4252-b24a-f6fec6ffe712",
@@ -40628,38 +40118,6 @@
     "categories": [],
     "created_at": "2026-08-31T01:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "53d7add9-e27b-482b-afbe-f780609d673e",
-    "title": "Trelleborg City Park",
-    "stream_url": "https://www.youtube-nocookie.com/embed/85OM8_W_mag?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/85OM8_W_mag/hqdefault.jpg",
-    "location": {
-      "country": "Sweden",
-      "country_code": "SE",
-      "region": "Skåne",
-      "city": "Trelleborg",
-      "coordinate": {
-        "latitude": 62,
-        "longitude": 15
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "boats",
-      "harbours",
-      "nature"
-    ],
-    "created_at": "2026-08-31T01:28:43.937Z",
-    "modified_at": "2026-09-24T23:12:09.210Z"
   },
   {
     "id": "e0c3f660-4d45-43a2-8551-0cb1d2659652",
@@ -41557,7 +41015,7 @@
     "title": "No video signal",
     "stream_url": "http://185.98.0.130/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/964431.jpg",
+    "preview_url": "http://185.98.0.130/jpg/image.jpg",
     "location": {
       "country": "Bosnia And Herzegovina",
       "country_code": "BA",
@@ -41901,65 +41359,6 @@
     "modified_at": "2026-08-29T05:28:43.937Z"
   },
   {
-    "id": "38ed3963-eb3f-44ed-a793-f358c8844ddf",
-    "title": "Khao Lak Center, Phang Nga",
-    "stream_url": "https://www.youtube-nocookie.com/embed/Vpt0GLuvi9g?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/Vpt0GLuvi9g/hqdefault.jpg",
-    "location": {
-      "country": "Thailand",
-      "country_code": "TH",
-      "region": "Phang Nga",
-      "city": "Ban Khao Lak",
-      "coordinate": {
-        "latitude": 8.7005,
-        "longitude": 98.26447
-      },
-      "timezone": "+07:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic"
-    ],
-    "created_at": "2026-08-29T02:28:43.937Z",
-    "modified_at": "2026-08-29T02:28:43.937Z"
-  },
-  {
-    "id": "cf6855b5-0421-4139-be60-8c7ecb066b78",
-    "title": "Road traffic split view",
-    "stream_url": "http://86.121.159.12/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://86.121.159.12/record/current.jpg",
-    "location": {
-      "country": "Romania",
-      "country_code": "RO",
-      "region": "Bucuresti",
-      "city": "Bucharest",
-      "coordinate": {
-        "latitude": 44.43225,
-        "longitude": 26.10626
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 2560,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "roads",
-      "traffic"
-    ],
-    "created_at": "2026-08-28T22:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "eee28190-97da-4c73-b8a5-531551abf260",
     "title": "Rooftop Edge and Overgrown Yard",
     "stream_url": "http://195.222.51.150:8888/mjpg/video.mjpg",
@@ -41987,37 +41386,6 @@
     ],
     "created_at": "2026-08-28T18:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "c84f9d10-681d-45f4-aeee-b7f820b5051e",
-    "title": "Plaza de España, Vigo",
-    "stream_url": "https://www.youtube-nocookie.com/embed/f5gxcYb0XCg?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/f5gxcYb0XCg/hqdefault.jpg",
-    "location": {
-      "country": "Spain",
-      "country_code": "ES",
-      "region": "Galicia",
-      "city": "Vigo",
-      "coordinate": {
-        "latitude": 42.23282,
-        "longitude": -8.72264
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 854,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "city views",
-      "monuments"
-    ],
-    "created_at": "2026-08-28T18:28:43.937Z",
-    "modified_at": "2026-09-24T01:03:34.149Z"
   },
   {
     "id": "195dae14-7b8d-4bbe-9c32-15be1897e4f7",
@@ -42190,35 +41558,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "a5402f06-0b3f-4c7c-8145-77b320de59af",
-    "title": "Nangan Airport Hall",
-    "stream_url": "https://www.youtube-nocookie.com/embed/HwUzhqm259g?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/HwUzhqm259g/hqdefault.jpg",
-    "location": {
-      "country": "Taiwan",
-      "country_code": "TW",
-      "region": "Lienchiang County",
-      "city": "Nangan",
-      "coordinate": {
-        "latitude": 49.11127,
-        "longitude": 9.73908
-      },
-      "timezone": "+08:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "airports"
-    ],
-    "created_at": "2026-08-28T08:28:43.937Z",
-    "modified_at": "2026-08-28T08:28:43.937Z"
-  },
-  {
     "id": "dedc69d2-1b28-44f4-82e6-15b2feb8993e",
     "title": "House entrance and paved path",
     "stream_url": "http://80.153.205.89:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
@@ -42245,35 +41584,6 @@
       "architecture"
     ],
     "created_at": "2026-08-28T07:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "d301ac64-041a-470c-bc34-4e2401492e2b",
-    "title": "Town parking area",
-    "stream_url": "http://85.202.156.79/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://85.202.156.79/jpg/image.jpg",
-    "location": {
-      "country": "Poland",
-      "country_code": "PL",
-      "region": "Slaskie",
-      "city": "Czestochowa",
-      "coordinate": {
-        "latitude": 50.79646,
-        "longitude": 19.12409
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 800,
-      "height": 600
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "parking"
-    ],
-    "created_at": "2026-08-28T06:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
@@ -42308,7 +41618,7 @@
     "title": "Roof beams and cables",
     "stream_url": "http://82.127.249.27:8000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/946153.jpg",
+    "preview_url": "http://82.127.249.27:8000/jpg/image.jpg",
     "location": {
       "country": "France",
       "country_code": "FR",
@@ -42450,7 +41760,7 @@
     "title": "Two-Lane Road and Marked Crossing",
     "stream_url": "http://63.40.149.166/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/944129.jpg",
+    "preview_url": "http://63.40.149.166/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -42473,35 +41783,6 @@
     ],
     "created_at": "2026-08-27T23:58:43.937Z",
     "modified_at": "2026-10-19T21:25:34.483Z"
-  },
-  {
-    "id": "b0432ba1-7c44-443c-945e-fea77d7aca26",
-    "title": "Rooftop and Bird Nest",
-    "stream_url": "http://217.86.173.126/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://217.86.173.126/record/current.jpg",
-    "location": {
-      "country": "Germany",
-      "country_code": "DE",
-      "region": "Bayern",
-      "city": "Nuremberg",
-      "coordinate": {
-        "latitude": 49.44778,
-        "longitude": 11.06833
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "birds"
-    ],
-    "created_at": "2026-08-27T22:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "2e5d96e3-3acc-4b6a-a52a-db37c5fed4d1",
@@ -42812,35 +42093,6 @@
     "categories": [],
     "created_at": "2026-08-27T12:58:43.937Z",
     "modified_at": "2026-08-27T12:58:43.937Z"
-  },
-  {
-    "id": "50047a40-c393-4209-bbe5-47fb9c28abba",
-    "title": "Garden trees",
-    "stream_url": "http://87.128.61.124:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://87.128.61.124:8081/record/current.jpg",
-    "location": {
-      "country": "Germany",
-      "country_code": "DE",
-      "region": "Nordrhein-Westfalen",
-      "city": "Bonn",
-      "coordinate": {
-        "latitude": 50.73438,
-        "longitude": 7.09548
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature"
-    ],
-    "created_at": "2026-08-27T11:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "0cdc226a-f17e-4d3f-a043-45eebc5c6890",
@@ -43308,7 +42560,7 @@
     "title": "Industrial Roller Mechanism Close-Up",
     "stream_url": "http://90.63.255.188:81/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/934332.jpg",
+    "preview_url": "http://90.63.255.188:81/jpg/image.jpg",
     "location": {
       "country": "France",
       "country_code": "FR",
@@ -44274,36 +43526,6 @@
     "modified_at": "2026-08-25T13:28:43.937Z"
   },
   {
-    "id": "af1069e9-9f21-4b33-b174-9fb8a09cfe2d",
-    "title": "Road and building views",
-    "stream_url": "http://188.27.232.88:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://188.27.232.88:8080/record/current.jpg",
-    "location": {
-      "country": "Romania",
-      "country_code": "RO",
-      "region": "Sibiu",
-      "city": "Sibiu",
-      "coordinate": {
-        "latitude": 45.8,
-        "longitude": 24.15
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1600,
-      "height": 600
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "roads",
-      "streets"
-    ],
-    "created_at": "2026-08-25T12:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "cbcf379c-dfa6-41a6-951b-dd1ad068b3c0",
     "title": "Gaming machines indoors",
     "stream_url": "http://166.165.9.97:8081/snap.jpg?JpegSize=M&JpegCam=1&r=0",
@@ -44358,36 +43580,6 @@
     ],
     "created_at": "2026-08-25T10:58:43.937Z",
     "modified_at": "2026-10-19T21:25:34.483Z"
-  },
-  {
-    "id": "24859335-b116-4a1a-b24e-0b721981c321",
-    "title": "Falkenberg beach",
-    "stream_url": "https://www.youtube-nocookie.com/embed/BGYTM6E5ls8?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/BGYTM6E5ls8/hqdefault.jpg",
-    "location": {
-      "country": "Sweden",
-      "country_code": "SE",
-      "region": "Halland",
-      "city": "Falkenberg",
-      "coordinate": {
-        "latitude": 46.91807,
-        "longitude": -104.00437
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 3840,
-      "height": 2160
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "hotels"
-    ],
-    "created_at": "2026-08-25T10:28:43.937Z",
-    "modified_at": "2026-09-22T03:42:09.210Z"
   },
   {
     "id": "a29de8f3-8255-4184-a9a9-73c2744391d8",
@@ -44559,98 +43751,6 @@
     "categories": [],
     "created_at": "2026-08-25T02:58:43.937Z",
     "modified_at": "2026-08-25T02:58:43.937Z"
-  },
-  {
-    "id": "19f6d100-2e2a-4ffc-8a24-b9ebb854b1e0",
-    "title": "Train Station, Warsaw",
-    "stream_url": "https://www.youtube-nocookie.com/embed/ymjl0_nRXME?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/ymjl0_nRXME/hqdefault.jpg",
-    "location": {
-      "country": "Poland",
-      "country_code": "PL",
-      "region": "Mazovia",
-      "city": "Warsaw",
-      "coordinate": {
-        "latitude": 52.22977,
-        "longitude": 21.01178
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "trains",
-      "train stations"
-    ],
-    "created_at": "2026-08-25T02:28:43.937Z",
-    "modified_at": "2026-08-25T02:28:43.937Z"
-  },
-  {
-    "id": "40601e17-370a-4ef0-bf9e-87e7acbd6b7a",
-    "title": "Storks nest",
-    "stream_url": "https://www.youtube-nocookie.com/embed/7zEW-SvzliM?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/7zEW-SvzliM/hqdefault.jpg",
-    "location": {
-      "country": "Poland",
-      "country_code": "PL",
-      "region": "Podlaskie",
-      "city": "Suwałki",
-      "coordinate": {
-        "latitude": 39.11251,
-        "longitude": -100.35875
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "birds"
-    ],
-    "created_at": "2026-08-25T00:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
-  },
-  {
-    "id": "4600fc95-97db-4d8e-b590-2d1fb905eeca",
-    "title": "Town Rooftops and Wooded Hills",
-    "stream_url": "http://185.85.25.87/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://185.85.25.87/jpg/image.jpg",
-    "location": {
-      "country": "Italy",
-      "country_code": "IT",
-      "region": "Liguria",
-      "city": "Pietra Ligure",
-      "coordinate": {
-        "latitude": 44.1492,
-        "longitude": 8.28206
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "city views",
-      "architecture",
-      "landscape",
-      "mountains"
-    ],
-    "created_at": "2026-08-24T23:58:43.937Z",
-    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "5259ec6b-be7d-4aff-bba0-9b6043fe125c",
@@ -46009,7 +45109,7 @@
     "title": "Tiled roof and garden foliage",
     "stream_url": "http://176.139.87.16:8082/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/902541.jpg",
+    "preview_url": "http://176.139.87.16:8082/jpg/image.jpg",
     "location": {
       "country": "France",
       "country_code": "FR",
@@ -46639,7 +45739,7 @@
     "title": "Shop Interior and Glass Merchandise Displays",
     "stream_url": "http://185.194.123.84:8001/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/897502.jpg",
+    "preview_url": "http://185.194.123.84:8001/jpg/image.jpg",
     "location": {
       "country": "France",
       "country_code": "FR",
@@ -48961,7 +48061,7 @@
     "title": "No video signal",
     "stream_url": "http://178.163.163.92:6003/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/883257.jpg",
+    "preview_url": "http://178.163.163.92:6003/jpg/image.jpg",
     "location": {
       "country": "Belarus",
       "country_code": "BY",
@@ -49131,7 +48231,7 @@
     "title": "Buildings and gravel parking beside a road",
     "stream_url": "http://80.152.140.75:8001/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/882022.jpg",
+    "preview_url": "http://80.152.140.75:8001/jpg/image.jpg",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -50255,7 +49355,7 @@
     "title": "No video signal",
     "stream_url": "http://128.116.134.121:5000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/872094.jpg",
+    "preview_url": "http://128.116.134.121:5000/jpg/image.jpg",
     "location": {
       "country": "Italy",
       "country_code": "IT",
@@ -50513,7 +49613,7 @@
     "title": "Countryside garden",
     "stream_url": "http://45.46.124.101/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/871179.jpg",
+    "preview_url": "http://45.46.124.101/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -50744,7 +49844,7 @@
     "title": "Grassy field and paved path",
     "stream_url": "http://173.245.149.3/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/866068.jpg",
+    "preview_url": "http://173.245.149.3/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -52246,7 +51346,7 @@
     "title": "Obscured camera image",
     "stream_url": "http://87.191.195.96:8080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/841136.jpg",
+    "preview_url": "http://87.191.195.96:8080/jpg/image.jpg",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -52360,7 +51460,7 @@
     "title": "Dogs in an indoor play area",
     "stream_url": "http://96.76.49.62/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/837850.jpg",
+    "preview_url": "http://96.76.49.62/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -53838,7 +52938,7 @@
     "title": "Mount Laurel Animal Camera",
     "stream_url": "http://96.76.49.62:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://insecam.org/static/thumb/837850.jpg",
+    "preview_url": "http://96.76.49.62:80/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -54273,7 +53373,7 @@
     "title": "Mountain Village and Autumn Woodland",
     "stream_url": "http://83.175.95.217/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/807854.jpg",
+    "preview_url": "http://83.175.95.217/jpg/image.jpg",
     "location": {
       "country": "Austria",
       "country_code": "AT",
@@ -54784,7 +53884,7 @@
     "title": "No video signal",
     "stream_url": "http://12.32.111.165/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/802826.jpg",
+    "preview_url": "http://12.32.111.165/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -55874,7 +54974,7 @@
     "title": "Tomahawk Resort Waterfront",
     "stream_url": "http://69.157.197.139:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://insecam.org/static/thumb/760064.jpg",
+    "preview_url": "http://69.157.197.139:80/jpg/image.jpg",
     "location": {
       "country": "Canada",
       "country_code": "CA",
@@ -56049,7 +55149,7 @@
     "title": "Lake and Distant Wooded Shoreline",
     "stream_url": "http://69.157.197.139/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/760064.jpg",
+    "preview_url": "http://69.157.197.139/jpg/image.jpg",
     "location": {
       "country": "Canada",
       "country_code": "CA",
@@ -56133,7 +55233,7 @@
     "title": "Woodland track",
     "stream_url": "http://162.238.80.113/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/756123.jpg",
+    "preview_url": "http://162.238.80.113/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -57061,7 +56161,7 @@
     "title": "Felixdorf Nature Camera",
     "stream_url": "http://80.75.240.35:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://insecam.org/static/thumb/257870.jpg",
+    "preview_url": "http://80.75.240.35:80/jpg/image.jpg",
     "location": {
       "country": "Austria",
       "country_code": "AT",
@@ -57550,7 +56650,7 @@
     "title": "Indistinct Camera View",
     "stream_url": "http://198.244.125.230:8080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/714527.jpg",
+    "preview_url": "http://198.244.125.230:8080/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -57846,7 +56946,7 @@
     "title": "Tybee Island Lighthouse and Coastal Houses",
     "stream_url": "http://50.252.186.195/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/708003.jpg",
+    "preview_url": "http://50.252.186.195/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -61461,7 +60561,7 @@
     "title": "Rocky Seafront and Coastal Walkway",
     "stream_url": "http://67.53.203.146:8082/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/631694.jpg",
+    "preview_url": "http://67.53.203.146:8082/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -61943,7 +61043,7 @@
     "title": "Radio telescope array",
     "stream_url": "http://128.171.116.47/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/580676.jpg",
+    "preview_url": "http://128.171.116.47/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -62372,7 +61472,7 @@
     "title": "Sea and pier",
     "stream_url": "http://97.68.104.34/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/565429.jpg",
+    "preview_url": "http://97.68.104.34/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -62463,7 +61563,7 @@
     "title": "Unverified camera",
     "stream_url": "http://78.79.196.15:82/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/561693.jpg",
+    "preview_url": "http://78.79.196.15:82/jpg/image.jpg",
     "location": {
       "country": "Sweden",
       "country_code": "SE",
@@ -62519,7 +61619,7 @@
     "title": "No video signal",
     "stream_url": "http://89.106.126.250/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/557694.jpg",
+    "preview_url": "http://89.106.126.250/jpg/image.jpg",
     "location": {
       "country": "Bulgaria",
       "country_code": "BG",
@@ -62660,7 +61760,7 @@
     "title": "No video signal",
     "stream_url": "http://81.187.169.212/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/551005.jpg",
+    "preview_url": "http://81.187.169.212/jpg/image.jpg",
     "location": {
       "country": "United Kingdom",
       "country_code": "GB",
@@ -63434,7 +62534,7 @@
     "title": "Marked Parking Spaces beside a Building",
     "stream_url": "http://198.244.125.230:8081/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/499356.jpg",
+    "preview_url": "http://198.244.125.230:8081/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -63832,7 +62932,7 @@
     "title": "Blank Camera Image",
     "stream_url": "http://143.106.161.110/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/472617.jpg",
+    "preview_url": "http://143.106.161.110/jpg/image.jpg",
     "location": {
       "country": "Brazil",
       "country_code": "BR",
@@ -65003,7 +64103,7 @@
     "title": "Boston Bird Camera",
     "stream_url": "http://8.2.73.51:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://insecam.org/static/thumb/810613.jpg",
+    "preview_url": "http://8.2.73.51:80/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -65032,7 +64132,7 @@
     "title": "Workshop Benches and Stored Equipment",
     "stream_url": "http://96.84.21.221:8082/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/432649.jpg",
+    "preview_url": "http://96.84.21.221:8082/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -65611,7 +64711,7 @@
     "title": "Submillimeter Array Antennas on Maunakea",
     "stream_url": "http://128.171.116.47:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://insecam.org/static/thumb/580676.jpg",
+    "preview_url": "http://128.171.116.47:80/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -66256,7 +65356,7 @@
     "title": "Obscured camera image",
     "stream_url": "http://213.144.89.61:8082/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/380923.jpg",
+    "preview_url": "http://213.144.89.61:8082/jpg/image.jpg",
     "location": {
       "country": "Italy",
       "country_code": "IT",
@@ -66740,7 +65840,7 @@
     "title": "Obscured camera image",
     "stream_url": "http://128.220.160.31/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/370459.jpg",
+    "preview_url": "http://128.220.160.31/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -66767,7 +65867,7 @@
     "title": "City Street and Tree-Lined Pedestrian Paths",
     "stream_url": "http://91.233.230.12:80/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://insecam.org/static/thumb/241947.jpg",
+    "preview_url": "http://91.233.230.12:80/jpg/image.jpg",
     "location": {
       "country": "Russia",
       "country_code": "RU",
@@ -66860,7 +65960,7 @@
     "title": "Lobby interior",
     "stream_url": "http://158.58.130.148/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/365340.jpg",
+    "preview_url": "http://158.58.130.148/jpg/image.jpg",
     "location": {
       "country": "Russian Federation",
       "country_code": "RU",
@@ -66889,7 +65989,7 @@
     "title": "Open Farmland and Distant Horizon",
     "stream_url": "http://128.174.7.150/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/365326.jpg",
+    "preview_url": "http://128.174.7.150/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -67669,7 +66769,7 @@
     "title": "Obscured camera image",
     "stream_url": "http://193.190.230.96/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/274539.jpg",
+    "preview_url": "http://193.190.230.96/jpg/image.jpg",
     "location": {
       "country": "Belgium",
       "country_code": "BE",
@@ -68833,7 +67933,7 @@
     "title": "No video signal",
     "stream_url": "http://217.36.68.34/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/257932.jpg",
+    "preview_url": "http://217.36.68.34/jpg/image.jpg",
     "location": {
       "country": "United Kingdom",
       "country_code": "GB",
@@ -69267,7 +68367,7 @@
     "title": "No video signal",
     "stream_url": "http://72.45.34.209/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/250630.jpg",
+    "preview_url": "http://72.45.34.209/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -69545,7 +68645,7 @@
     "title": "Cattle in a Covered Barn",
     "stream_url": "http://88.81.111.204:8000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/243633.jpg",
+    "preview_url": "http://88.81.111.204:8000/jpg/image.jpg",
     "location": {
       "country": "Ireland",
       "country_code": "IE",
@@ -69714,7 +68814,7 @@
     "title": "No video signal",
     "stream_url": "http://66.188.102.251/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/242438.jpg",
+    "preview_url": "http://66.188.102.251/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -69945,7 +69045,7 @@
     "title": "No video signal",
     "stream_url": "http://14.54.243.66:8083/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/240843.jpg",
+    "preview_url": "http://14.54.243.66:8083/jpg/image.jpg",
     "location": {
       "country": "Korea, Republic Of",
       "country_code": "KR",
@@ -70003,7 +69103,7 @@
     "title": "No video signal",
     "stream_url": "http://68.116.51.74/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/240617.jpg",
+    "preview_url": "http://68.116.51.74/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -70409,7 +69509,7 @@
     "title": "Billiard room",
     "stream_url": "http://217.128.254.187:8081/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/237638.jpg",
+    "preview_url": "http://217.128.254.187:8081/jpg/image.jpg",
     "location": {
       "country": "France",
       "country_code": "FR",
@@ -71023,7 +70123,7 @@
     "title": "No video signal",
     "stream_url": "http://62.93.76.203/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/203011.jpg",
+    "preview_url": "http://62.93.76.203/jpg/image.jpg",
     "location": {
       "country": "Austria",
       "country_code": "AT",
@@ -71339,7 +70439,7 @@
     "title": "Residential Yard and Covered Walkway",
     "stream_url": "http://50.122.133.122:3000/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/188508.jpg",
+    "preview_url": "http://50.122.133.122:3000/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -71623,7 +70723,7 @@
     "title": "Hilltop Communications Equipment and Distant Landscape",
     "stream_url": "http://206.158.4.15:8080/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/170253.jpg",
+    "preview_url": "http://206.158.4.15:8080/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -71741,7 +70841,7 @@
     "title": "Lakeside picnic area",
     "stream_url": "http://150.131.206.15/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/168689.jpg",
+    "preview_url": "http://150.131.206.15/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -71861,7 +70961,7 @@
     "title": "Communications Tower Base and Satellite Dish",
     "stream_url": "http://206.158.6.24/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/168494.jpg",
+    "preview_url": "http://206.158.6.24/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -71918,7 +71018,7 @@
     "title": "Waterfront road and jetty",
     "stream_url": "http://209.143.33.109/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/168483.jpg",
+    "preview_url": "http://209.143.33.109/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -71948,7 +71048,7 @@
     "title": "No video signal",
     "stream_url": "http://213.161.172.115/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/168417.jpg",
+    "preview_url": "http://213.161.172.115/jpg/image.jpg",
     "location": {
       "country": "Norway",
       "country_code": "NO",
@@ -72150,7 +71250,7 @@
     "title": "Shop Merchandise and Covered Entrance",
     "stream_url": "http://93.87.72.254:8082/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/167618.jpg",
+    "preview_url": "http://93.87.72.254:8082/jpg/image.jpg",
     "location": {
       "country": "Serbia",
       "country_code": "RS",
@@ -72179,7 +71279,7 @@
     "title": "No video signal",
     "stream_url": "http://122.212.193.171/mjpg/video.mjpg",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/167528.jpg",
+    "preview_url": "http://122.212.193.171/jpg/image.jpg",
     "location": {
       "country": "Japan",
       "country_code": "JP",
