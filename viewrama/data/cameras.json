@@ -32,9 +32,9 @@
   {
     "id": "5350e487-4ac7-5e20-8b05-47cf1e35a261",
     "title": "Road beside a Guardrail",
-    "stream_url": "http://58.88.45.176:8001/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://58.88.45.176:8001/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1013258.jpg",
+    "preview_url": "http://58.88.45.176:8001/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -61,9 +61,9 @@
   {
     "id": "494ecd4c-c997-5a26-82e3-e153faae3677",
     "title": "Wombat Enclosure at Satsukiyama Zoo",
-    "stream_url": "http://122.145.231.223:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://122.145.231.223:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1013253.jpg",
+    "preview_url": "http://122.145.231.223:8081/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -90,9 +90,9 @@
   {
     "id": "81ce91e1-5c4d-5b5f-817b-7832b420f739",
     "title": "Narrow Outdoor Passage",
-    "stream_url": "http://121.83.216.185:51005/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://121.83.216.185:51005/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1013227.jpg",
+    "preview_url": "http://121.83.216.185:51005/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -117,9 +117,9 @@
   {
     "id": "671ee250-be6e-5eec-aa3b-bdd4fd35cfc1",
     "title": "Pedestrian Crossing",
-    "stream_url": "http://117.102.195.118:8132/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://117.102.195.118:8132/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1013216.jpg",
+    "preview_url": "http://117.102.195.118:8132/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -207,8 +207,8 @@
   {
     "id": "3ce13835-5f2f-5edf-8eb9-e0b3aaffe2f6",
     "title": "Grass beside a Fence",
-    "stream_url": "http://212.110.9.45:8112/snap.jpg?JpegSize=M&JpegCam=1&r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://212.110.9.45:8112/rtsp_tunnel",
+    "stream_type": "rtsp",
     "preview_url": "http://212.110.9.45:8112/snap.jpg?JpegSize=M&JpegCam=1&r=0",
     "location": {
       "country": "Italy",
@@ -222,8 +222,8 @@
       "timezone": "+01:00"
     },
     "resolution": {
-      "width": 512,
-      "height": 910
+      "width": 720,
+      "height": 1280
     },
     "is_enabled": true,
     "is_popular": false,
@@ -234,8 +234,8 @@
   {
     "id": "ea90749a-cb1c-5925-90f6-5f442618e282",
     "title": "Highway Toll Plaza",
-    "stream_url": "http://200.122.223.34:8031/snap.jpg?JpegSize=M&JpegCam=1&r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://200.122.223.34:8031/rtsp_tunnel",
+    "stream_type": "rtsp",
     "preview_url": "http://200.122.223.34:8031/snap.jpg?JpegSize=M&JpegCam=1&r=0",
     "location": {
       "country": "Colombia",
@@ -249,8 +249,8 @@
       "timezone": "-05:00"
     },
     "resolution": {
-      "width": 512,
-      "height": 288
+      "width": 1280,
+      "height": 720
     },
     "is_enabled": true,
     "is_popular": false,
@@ -266,7 +266,7 @@
     "title": "Roadside Lawn and Passing Traffic",
     "stream_url": "http://160.218.212.177:8081/snap.jpg?JpegSize=M&JpegCam=1&r=0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1013177.jpg",
+    "preview_url": "http://160.218.212.177:8081/snap.jpg?JpegSize=M&JpegCam=1&r=0",
     "location": {
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -353,9 +353,9 @@
   {
     "id": "cc09a937-6413-52f9-adc9-b426dededab2",
     "title": "Bird Nest above a Village Street",
-    "stream_url": "http://84.185.229.105/snap.jpg?JpegSize=M&JpegCam=1&r=0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1013134.jpg",
+    "stream_url": "rtsp://84.185.229.105:80/rtsp_tunnel",
+    "stream_type": "rtsp",
+    "preview_url": "http://84.185.229.105/snap.jpg?JpegSize=M&JpegCam=1&r=0",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -382,8 +382,8 @@
   {
     "id": "d61f2066-ee8d-5c02-81c5-c945f0283fa9",
     "title": "Sidewalk and Street Corner",
-    "stream_url": "http://73.190.18.184:10001/snap.jpg?JpegSize=M&JpegCam=1&r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://73.190.18.184:10001/rtsp_tunnel",
+    "stream_type": "rtsp",
     "preview_url": "http://73.190.18.184:10001/snap.jpg?JpegSize=M&JpegCam=1&r=0",
     "location": {
       "country": "United States",
@@ -397,8 +397,8 @@
       "timezone": "-05:00"
     },
     "resolution": {
-      "width": 512,
-      "height": 288
+      "width": 1280,
+      "height": 720
     },
     "is_enabled": true,
     "is_popular": false,
@@ -470,7 +470,7 @@
     "title": "Street Intersection and Cars",
     "stream_url": "http://200.155.158.254:9090/?action=stream",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1013026.jpg",
+    "preview_url": "http://200.155.158.254:9090/?action=snapshot",
     "location": {
       "country": "Brazil",
       "country_code": "BR",
@@ -706,8 +706,8 @@
   {
     "id": "f382ce90-010e-5a80-91f4-fb3c526fe0d1",
     "title": "Paved Yard beside a Street",
-    "stream_url": "http://115.65.242.195:50102/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://115.65.242.195:50102/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://115.65.242.195:50102/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -735,8 +735,8 @@
   {
     "id": "dec68b74-1be2-5b72-aef1-8e8eda22085b",
     "title": "Race Circuit and Pedestrian Overpass",
-    "stream_url": "http://202.124.60.245/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://202.124.60.245/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://202.124.60.245/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -765,8 +765,8 @@
   {
     "id": "9f68b0a6-90b9-5d2d-bbd0-93fde901f542",
     "title": "Meadow and Wooded Hills",
-    "stream_url": "http://111.89.181.59:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://111.89.181.59:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://111.89.181.59:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -794,7 +794,7 @@
   {
     "id": "d47f759c-d096-55ff-a9bf-9b8f8faf0a8a",
     "title": "Mount Fuji above a Wooded Foreground",
-    "stream_url": "http://153.221.224.165:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
+    "stream_url": "http://153.221.224.165:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "stream_type": "snapshot",
     "preview_url": "http://153.221.224.165:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
@@ -825,8 +825,8 @@
   {
     "id": "dfb6ad35-c279-5e0b-a88f-2e3443b45512",
     "title": "City and Parking Lots",
-    "stream_url": "http://220.254.72.196:5001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.72.196:5001/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.72.196:5001/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -856,8 +856,8 @@
   {
     "id": "4eefdd08-d373-40f3-a223-fc6c4c09c2a9",
     "title": "Vegetated Roadside",
-    "stream_url": "http://210.185.143.241:8080/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://210.185.143.241:8080/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://210.185.143.241:8080/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -917,8 +917,8 @@
   {
     "id": "70139944-3f3a-47a0-88cc-60ab8114eece",
     "title": "Alpine Village Buildings",
-    "stream_url": "http://31.164.39.184:50000/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://31.164.39.184:50000/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://31.164.39.184:50000/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Switzerland",
@@ -1038,9 +1038,9 @@
   {
     "id": "4cdcc51e-7d93-4bcc-9989-a6e6eb06001e",
     "title": "Multi-Lane Avenue and Office Buildings",
-    "stream_url": "http://124.155.113.18:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://124.155.113.18:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://124.155.113.18/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1",
+    "preview_url": "http://124.155.113.18:80/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -1160,8 +1160,8 @@
   {
     "id": "2edf4945-52e8-4f16-a9b1-0f840d75664c",
     "title": "Cloudy Sky over a Bay",
-    "stream_url": "http://124.154.25.191/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://124.154.25.191/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://124.154.25.191/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -1219,9 +1219,9 @@
   {
     "id": "58c4cd60-9eef-4d6d-95f9-e4cc4cf22d41",
     "title": "Beach and Waterfront Promenade",
-    "stream_url": "http://82.130.141.93:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://82.130.141.93:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://82.130.141.93/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1",
+    "preview_url": "http://82.130.141.93:80/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Spain",
       "country_code": "ES",
@@ -1554,8 +1554,8 @@
   {
     "id": "f510727c-54e5-4d0a-8813-8e932796ce64",
     "title": "Storefront Entrance",
-    "stream_url": "http://82.172.185.133/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://82.172.185.133/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://82.172.185.133/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Netherlands",
@@ -1643,8 +1643,8 @@
   {
     "id": "92549c27-aeae-4701-9798-a24688deeec4",
     "title": "Street beside a building",
-    "stream_url": "http://201.183.221.130:6001/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://201.183.221.130:6001/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://201.183.221.130:6001/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Ecuador",
@@ -1825,8 +1825,8 @@
   {
     "id": "f92d2406-8a8e-418f-a51d-8b7a475865d3",
     "title": "Dry Hilltop and Distant Landscape",
-    "stream_url": "http://173.239.66.19:8241/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://173.239.66.19:8241/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://173.239.66.19:8241/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "United States",
@@ -2187,8 +2187,8 @@
   {
     "id": "9c42a22e-ee29-40d6-acad-c83bc71044e1",
     "title": "Outdoor Clay Tennis Courts",
-    "stream_url": "http://83.86.207.103:50000/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://83.86.207.103:50000/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://83.86.207.103:50000/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Netherlands",
@@ -2276,8 +2276,8 @@
   {
     "id": "7b2e1f6a-4177-4dce-a590-423d6a6c2262",
     "title": "Marina with Moored Boats and Hills",
-    "stream_url": "http://153.225.135.209/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://153.225.135.209/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://153.225.135.209/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -2338,7 +2338,7 @@
   {
     "id": "b3aec011-2742-4620-b976-4a323af8ddc1",
     "title": "Street Corner",
-    "stream_url": "http://180.39.235.117:8001/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
+    "stream_url": "http://180.39.235.117:8001/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "stream_type": "snapshot",
     "preview_url": "http://180.39.235.117:8001/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
@@ -2399,8 +2399,8 @@
   {
     "id": "cacf51eb-9b42-46c4-8d71-a62a4335303e",
     "title": "Mountain Ski Lift and Grassy Slope",
-    "stream_url": "http://84.205.61.22:10090/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://84.205.61.22:10090/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://84.205.61.22:10090/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Norway",
@@ -2641,9 +2641,9 @@
   {
     "id": "7f23f4b6-0f0b-4f5e-88f5-cbdbaa8d0ac0",
     "title": "Lakeside Dock beneath a Cloudy Sky",
-    "stream_url": "http://71.95.67.17:82/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1012455.jpg",
+    "stream_url": "http://71.95.67.17:82/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
+    "preview_url": "http://71.95.67.17:82/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -2972,8 +2972,8 @@
   {
     "id": "ad43fb14-1348-4380-aa44-3c4b4ba2cdcb",
     "title": "Urban Street",
-    "stream_url": "http://61.211.241.239/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://61.211.241.239/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://61.211.241.239/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -3180,8 +3180,8 @@
   {
     "id": "45dcd01f-c414-4072-bf0f-2db40e2d7245",
     "title": "Moored Boats and Forested Lakeshore",
-    "stream_url": "http://95.143.50.44/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://95.143.50.44/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://95.143.50.44/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Switzerland",
@@ -3240,9 +3240,9 @@
   {
     "id": "acf7edfb-2166-4e06-8e25-2abbdd1158a3",
     "title": "Garden with Trees and Flower Beds",
-    "stream_url": "http://74.75.121.250:50000/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1012340.jpg",
+    "stream_url": "http://74.75.121.250:50000/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
+    "preview_url": "http://74.75.121.250:50000/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -3269,8 +3269,8 @@
   {
     "id": "e3051a6d-d574-42e1-a137-12520524f2a4",
     "title": "Rural Road and Fields",
-    "stream_url": "http://122.249.211.239:8080/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://122.249.211.239:8080/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://122.249.211.239:8080/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -3299,9 +3299,9 @@
   {
     "id": "5e4ecd89-5db3-4a20-8f7d-7e67f1fc1393",
     "title": "Backyard Lawn and Swimming Pool",
-    "stream_url": "http://74.67.105.8:5555/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1012328.jpg",
+    "stream_url": "http://74.67.105.8:5555/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
+    "preview_url": "http://74.67.105.8:5555/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -3359,8 +3359,8 @@
   {
     "id": "9780ecbb-6321-4555-b992-8d2d69fef44d",
     "title": "City Skyline beneath Clouds",
-    "stream_url": "http://153.204.33.138:8001/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://153.204.33.138:8001/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://153.204.33.138:8001/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -3508,9 +3508,9 @@
   {
     "id": "6e63b10a-5a3e-4b8d-9d84-5760201b8be6",
     "title": "Balcony and metal railing",
-    "stream_url": "http://104.49.73.99:8086/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/1012298.jpg",
+    "stream_url": "http://104.49.73.99:8086/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
+    "preview_url": "http://104.49.73.99:8086/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -10313,9 +10313,9 @@
   {
     "id": "b67b55e5-5ca9-4ad0-966e-d59bbacf604a",
     "title": "Industrial city across the water",
-    "stream_url": "http://162.191.11.144:8000/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://162.191.11.144:8000/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1008388.jpg",
+    "preview_url": "http://162.191.11.144:8000/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -10609,8 +10609,8 @@
   {
     "id": "da92a2d0-620c-4718-bc19-1c4ca34737a1",
     "title": "Wooded hillside",
-    "stream_url": "http://124.247.184.30/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://124.247.184.30/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://124.247.184.30/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -10700,9 +10700,9 @@
   {
     "id": "d5ab03a3-931b-45fb-aa8f-b4d25c3d8466",
     "title": "Waterfront View",
-    "stream_url": "http://96.72.166.84:8000/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://96.72.166.84:8000/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/999808.jpg",
+    "preview_url": "http://96.72.166.84:8000/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -10762,7 +10762,7 @@
     "title": "Mountain skyline above mist and autumn trees",
     "stream_url": "http://70.98.52.54:8090/cgi-bin/viewer/video.jpg?r=0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/999322.jpg",
+    "preview_url": "http://70.98.52.54:8090/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -10999,8 +10999,8 @@
   {
     "id": "9a1705a3-2a07-425c-a15e-b7ff74d63135",
     "title": "River and bridge",
-    "stream_url": "http://219.127.113.137/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://219.127.113.137/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://219.127.113.137/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -11211,9 +11211,9 @@
   {
     "id": "214c3d80-fdee-4f2c-9e91-1db6b4df33a3",
     "title": "Divided Highway and Exit Ramp",
-    "stream_url": "http://103.151.177.124:90/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://103.151.177.124:90/jpg/image.jpg?0",
+    "stream_url": "http://103.151.177.124:90/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://103.151.177.124:90/jpg/image.jpg",
     "location": {
       "country": "Indonesia",
       "country_code": "ID",
@@ -11236,7 +11236,7 @@
       "traffic"
     ],
     "created_at": "2026-09-03T04:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "4d0bb459-234d-4631-968f-1a31378f2da9",
@@ -11271,8 +11271,8 @@
   {
     "id": "35192881-c2ea-4430-9a59-c3c0a6d08522",
     "title": "Road and underpass",
-    "stream_url": "http://219.127.113.138/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://219.127.113.138/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://219.127.113.138/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -11301,8 +11301,8 @@
   {
     "id": "c3b88844-143c-452e-981f-120d644aeefb",
     "title": "Road and underpass",
-    "stream_url": "http://210.161.174.118/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://210.161.174.118/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://210.161.174.118/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -11331,9 +11331,9 @@
   {
     "id": "d8e7aba1-ac7d-4dfd-a9d0-ea35588526f6",
     "title": "Road Junction and Pedestrian Crossings",
-    "stream_url": "http://118.21.101.221:90/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
+    "stream_url": "http://118.21.101.221:90/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/982995.jpg",
+    "preview_url": "http://118.21.101.221:90/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -11361,8 +11361,8 @@
   {
     "id": "6717c236-c84e-4f87-b519-e33717c5fef9",
     "title": "River and bridge",
-    "stream_url": "http://210.161.174.117/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://210.161.174.117/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://210.161.174.117/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -11391,8 +11391,8 @@
   {
     "id": "3f0317b2-d6a2-4849-95d4-e173d09dc21f",
     "title": "Wooded parking area",
-    "stream_url": "http://130.180.21.202:8081/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://130.180.21.202:8081/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://130.180.21.202:8081/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Germany",
@@ -11452,8 +11452,8 @@
   {
     "id": "f14c54dd-9dad-4363-819e-9f7b64bca7e6",
     "title": "Sports grounds and buildings",
-    "stream_url": "http://202.183.63.202/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://202.183.63.202/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://202.183.63.202/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -11601,8 +11601,8 @@
   {
     "id": "b7769036-f25b-4516-a05a-4be5b996f229",
     "title": "Village street and hills",
-    "stream_url": "http://2.136.2.155:8080/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://2.136.2.155/live.sdp",
+    "stream_type": "rtsp",
     "preview_url": "http://2.136.2.155:8080/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Spain",
@@ -11616,8 +11616,8 @@
       "timezone": "+01:00"
     },
     "resolution": {
-      "width": 1280,
-      "height": 800
+      "width": 1216,
+      "height": 632
     },
     "is_enabled": true,
     "is_popular": false,
@@ -11629,10 +11629,42 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
+    "id": "45d4ed0c-6a59-4ce6-b532-096023835bc2",
+    "title": "Road junction and pedestrian crossings",
+    "stream_url": "http://175.138.229.51:8082/cgi-bin/viewer/video.jpg?r=0",
+    "stream_type": "snapshot",
+    "preview_url": "http://175.138.229.51:8082/cgi-bin/viewer/video.jpg?r=0",
+    "location": {
+      "country": "Malaysia",
+      "country_code": "MY",
+      "region": "Selangor",
+      "city": "Shah Alam",
+      "coordinate": {
+        "latitude": 3.08507,
+        "longitude": 101.53281
+      },
+      "timezone": "+08:00"
+    },
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "is_enabled": true,
+    "is_popular": false,
+    "categories": [
+      "roads",
+      "traffic",
+      "streets",
+      "night views"
+    ],
+    "created_at": "2026-09-02T01:58:43.937Z",
+    "modified_at": "2026-11-29T08:50:52Z"
+  },
+  {
     "id": "d2a01d36-96b9-4a9d-8b8e-7d22f275fffd",
     "title": "Mountain Road Junction and Valley Cloud",
-    "stream_url": "http://202.215.147.19/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://202.215.147.19/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://202.215.147.19/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -11994,9 +12026,9 @@
   {
     "id": "006baa04-6fbb-464f-8b47-9f4fa0cd648f",
     "title": "Town street and buildings",
-    "stream_url": "http://166.143.227.69:8000/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://166.143.227.69:8000/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/974416.jpg",
+    "preview_url": "http://166.143.227.69:8000/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -12115,8 +12147,8 @@
   {
     "id": "c16a26e6-1fc1-46a3-aecc-4fb3a1f46b9d",
     "title": "High-Speed Train and Railway Tracks",
-    "stream_url": "http://119.47.96.204:8001/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://119.47.96.204:8001/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://119.47.96.204:8001/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -12449,10 +12481,10 @@
   },
   {
     "id": "b0bf6749-7217-4668-a98f-c4d70504168c",
-    "title": "Solar panels and distant skyline",
-    "stream_url": "http://202.213.179.21:8001/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://202.213.179.21:8001/jpg/image.jpg?0",
+    "title": "Solar Array below Wooded Mountain Ridges",
+    "stream_url": "http://202.213.179.21:8001/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://202.213.179.21:8001/jpg/image.jpg",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -12471,16 +12503,17 @@
     "is_enabled": true,
     "is_popular": false,
     "categories": [
-      "landscape"
+      "landscape",
+      "mountains"
     ],
     "created_at": "2026-08-29T10:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "27674c87-4d06-41b2-9b77-c75d92ca111a",
     "title": "Road below a Mountain Slope",
-    "stream_url": "http://202.183.63.201/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://202.183.63.201/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://202.183.63.201/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -12541,8 +12574,8 @@
   {
     "id": "bbf85829-833e-4da7-a2f8-46f8635fbba8",
     "title": "Harbour and breakwater",
-    "stream_url": "http://125.206.12.114/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://125.206.12.114/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://125.206.12.114/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -12634,9 +12667,9 @@
   {
     "id": "7a83ed06-1688-4c18-88a1-f1294f4d2c57",
     "title": "Beach and rocky coast",
-    "stream_url": "http://82.130.141.93/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://82.130.141.93/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/958574.jpg",
+    "preview_url": "http://82.130.141.93/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Spain",
       "country_code": "ES",
@@ -12880,8 +12913,8 @@
   {
     "id": "52e30376-32fc-4056-bb72-6abdabfef192",
     "title": "Sandy Beach and a Wooded Headland",
-    "stream_url": "http://125.206.47.24/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://125.206.47.24/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://125.206.47.24/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -12910,8 +12943,8 @@
   {
     "id": "9a8fa48e-eff1-4ee4-83a4-f8a7041263c7",
     "title": "Wide Sandy Beach and Distant Headland",
-    "stream_url": "http://125.206.47.25/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://125.206.47.25/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://125.206.47.25/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -12999,8 +13032,8 @@
   {
     "id": "5092b5f8-400a-4d6e-a49f-23453b45bc1c",
     "title": "Fast-Flowing River beside Autumn Trees",
-    "stream_url": "http://153.141.37.173:8001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://153.141.37.173:8001/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://153.141.37.173:8001/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -13238,8 +13271,8 @@
   {
     "id": "702a7a87-9c6f-4838-ba62-54a4761b6a69",
     "title": "Waterway through a Wooded Gorge",
-    "stream_url": "http://61.25.167.181/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://61.25.167.181/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://61.25.167.181/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -13329,9 +13362,9 @@
   {
     "id": "8d9259b9-f060-4084-8429-8e3613760868",
     "title": "River and lock gates",
-    "stream_url": "http://108.84.74.93:50000/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/937094.jpg",
+    "stream_url": "http://108.84.74.93:50000/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
+    "preview_url": "http://108.84.74.93:50000/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -13543,8 +13576,8 @@
   {
     "id": "ca0fccf6-d08c-4b6c-9a94-64389a9cdbb3",
     "title": "Empty bird nest close-up",
-    "stream_url": "http://89.203.137.33/snap.jpg?JpegSize=M&JpegCam=1&r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://89.203.137.33:80/rtsp_tunnel",
+    "stream_type": "rtsp",
     "preview_url": "http://89.203.137.33/snap.jpg?JpegSize=M&JpegCam=1&r=0",
     "location": {
       "country": "Czech Republic",
@@ -13558,8 +13591,8 @@
       "timezone": "+01:00"
     },
     "resolution": {
-      "width": 320,
-      "height": 240
+      "width": 704,
+      "height": 576
     },
     "is_enabled": true,
     "is_popular": false,
@@ -13631,8 +13664,8 @@
   {
     "id": "887bcf40-fc98-4c09-b2f8-1b036e4e7d62",
     "title": "City and winding river",
-    "stream_url": "http://58.94.98.128/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://58.94.98.128/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://58.94.98.128/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -13694,10 +13727,10 @@
   },
   {
     "id": "bc27a9d1-0f76-4941-b1e3-ec925001cf0e",
-    "title": "Marina and Breakwater",
-    "stream_url": "http://86.60.241.94/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://86.60.241.94/jpg/image.jpg?0",
+    "title": "Marina Entrance and Breakwater",
+    "stream_url": "http://86.60.241.94/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://86.60.241.94/jpg/image.jpg",
     "location": {
       "country": "Finland",
       "country_code": "FI",
@@ -13721,7 +13754,7 @@
       "waterfront"
     ],
     "created_at": "2026-08-25T13:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "4010634b-8a70-4d7f-bb1a-90aef8dde617",
@@ -13756,8 +13789,8 @@
   {
     "id": "bc7acd9e-e946-4614-b8c2-111458067105",
     "title": "River and surrounding hills",
-    "stream_url": "http://152.65.56.203:8080/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://152.65.56.203/live.sdp",
+    "stream_type": "rtsp",
     "preview_url": "http://152.65.56.203:8080/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Norway",
@@ -13847,10 +13880,10 @@
   },
   {
     "id": "2c5549ba-5db2-4fd2-8cae-9f6f9640ed60",
-    "title": "Ski slope and patches of snow",
-    "stream_url": "http://88.129.182.53:8080/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://88.129.182.53:8080/jpg/image.jpg?0",
+    "title": "Chairlift above a Ski Slope",
+    "stream_url": "http://88.129.182.53:8080/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://88.129.182.53:8080/jpg/image.jpg",
     "location": {
       "country": "Sweden",
       "country_code": "SE",
@@ -13870,17 +13903,18 @@
     "is_popular": false,
     "categories": [
       "ski resorts",
+      "skiing",
       "mountains"
     ],
     "created_at": "2026-08-25T01:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "a1852491-d769-4a71-a453-d9e809605acf",
-    "title": "River through town",
-    "stream_url": "http://24.236.159.170:8081/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://24.236.159.170:8081/jpg/image.jpg?0",
+    "title": "Riverfront Weir and Walkway",
+    "stream_url": "http://24.236.159.170:8081/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://24.236.159.170:8081/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -13900,17 +13934,18 @@
     "is_popular": false,
     "categories": [
       "rivers",
-      "city views"
+      "waterfront",
+      "night views"
     ],
     "created_at": "2026-08-25T00:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "64456fc1-58c1-4051-bec6-a64f5dde96f1",
-    "title": "Toll plaza",
-    "stream_url": "http://173.219.84.12:8000/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://173.219.84.12:8000/jpg/image.jpg?0",
+    "title": "Toll Booths and Approach Lanes",
+    "stream_url": "http://173.219.84.12:8000/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://173.219.84.12:8000/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -13933,7 +13968,7 @@
       "traffic"
     ],
     "created_at": "2026-08-24T21:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "792d7232-91b7-4684-b15b-6479603d1c66",
@@ -13964,10 +13999,10 @@
   },
   {
     "id": "fa6a9d98-7134-4108-b46e-87eedaf6b494",
-    "title": "Solar panel array",
-    "stream_url": "http://153.142.114.60:8001/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://153.142.114.60:8001/jpg/image.jpg?0",
+    "title": "Solar Panels on a Wooded Slope",
+    "stream_url": "http://153.142.114.60:8001/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://153.142.114.60:8001/jpg/image.jpg",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -13987,14 +14022,14 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-08-24T18:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "536b3903-7387-4f4b-b9e0-e4353af23680",
-    "title": "Ski lift and mountain panorama",
-    "stream_url": "http://88.129.182.53:8083/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://88.129.182.53:8083/jpg/image.jpg?0",
+    "title": "Ski Lift and Valley Panorama",
+    "stream_url": "http://88.129.182.53:8083/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://88.129.182.53:8083/jpg/image.jpg",
     "location": {
       "country": "Sweden",
       "country_code": "SE",
@@ -14014,49 +14049,19 @@
     "is_popular": false,
     "categories": [
       "ski resorts",
+      "skiing",
       "mountains",
       "landscape"
     ],
     "created_at": "2026-08-24T15:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "8afe7b3a-2cc1-4c3c-a9e7-3569c97c1bcd",
-    "title": "Waterfront Car Park and Sheltered Bay",
-    "stream_url": "http://213.161.240.154:8080/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/920224.jpg",
-    "location": {
-      "country": "Norway",
-      "country_code": "NO",
-      "region": "More Og Romsdal",
-      "city": "Alesund",
-      "coordinate": {
-        "latitude": 62.47225,
-        "longitude": 6.15492
-      },
-      "timezone": "+01:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": true,
-    "is_popular": false,
-    "categories": [
-      "waterfront",
-      "parking",
-      "bays"
-    ],
-    "created_at": "2026-08-24T14:58:43.937Z",
-    "modified_at": "2026-10-20T08:08:24.362Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "2f955ee4-e863-4dcf-bafb-5ae969f2d3b7",
-    "title": "Industrial harbour",
-    "stream_url": "http://109.247.15.178:6001/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://109.247.15.178:6001/jpg/image.jpg?0",
+    "title": "Cargo Cranes along the Harbour Quay",
+    "stream_url": "http://109.247.15.178:6001/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://109.247.15.178:6001/jpg/image.jpg",
     "location": {
       "country": "Norway",
       "country_code": "NO",
@@ -14080,14 +14085,14 @@
       "waterfront"
     ],
     "created_at": "2026-08-24T12:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "d07fc179-96db-4c58-ba5b-e873699e27ea",
-    "title": "Lakeside buildings and parking",
-    "stream_url": "http://65.175.133.211/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://65.175.133.211/jpg/image.jpg?0",
+    "title": "Lakeside Buildings and Parking",
+    "stream_url": "http://65.175.133.211/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://65.175.133.211/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -14112,7 +14117,7 @@
       "architecture"
     ],
     "created_at": "2026-08-24T11:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "ebade383-6cd1-4fbb-96ff-9a371265940b",
@@ -14145,10 +14150,10 @@
   },
   {
     "id": "6928722d-6762-44c7-aa53-8dfad9ac7722",
-    "title": "Toll plaza",
-    "stream_url": "http://66.76.192.50:8001/jpg/image.jpg?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://66.76.192.50:8001/jpg/image.jpg?0",
+    "title": "Toll Plaza with Multiple Booths",
+    "stream_url": "http://66.76.192.50:8001/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://66.76.192.50:8001/jpg/image.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -14171,7 +14176,7 @@
       "traffic"
     ],
     "created_at": "2026-08-24T09:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
+    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "6e66231f-7134-4782-8735-ad49d6dc347a",
@@ -14956,9 +14961,9 @@
   {
     "id": "a7490e11-a230-45a4-9666-d1c090810740",
     "title": "Mount Fuji and Lakeshore",
-    "stream_url": "http://121.58.129.215/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://121.58.129.215/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/895730.jpg",
+    "preview_url": "http://121.58.129.215/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -15169,8 +15174,8 @@
   {
     "id": "0c6fa036-1537-4deb-9ccd-44a602005914",
     "title": "Curved Seafront Promenade through Haze",
-    "stream_url": "http://133.232.66.140/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://133.232.66.140/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://133.232.66.140/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -15260,9 +15265,9 @@
   {
     "id": "b58ce0bb-5bad-4e55-984f-e32da6240d62",
     "title": "Coastal road and beach",
-    "stream_url": "http://2.84.38.93/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/890155.jpg",
+    "stream_url": "http://2.84.38.93/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://2.84.38.93/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Greece",
       "country_code": "GR",
@@ -15275,8 +15280,8 @@
       "timezone": "+02:00"
     },
     "resolution": {
-      "width": 1920,
-      "height": 1080
+      "width": 640,
+      "height": 360
     },
     "is_enabled": true,
     "is_popular": false,
@@ -15382,8 +15387,8 @@
   {
     "id": "27bbbbda-25b3-4615-adcd-b94f49f057ec",
     "title": "Marina and sailboats",
-    "stream_url": "http://115.179.36.5/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://115.179.36.5/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://115.179.36.5/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -15413,8 +15418,8 @@
   {
     "id": "527b6ce9-5d68-4619-a4cc-2d4a7fd3f088",
     "title": "Cattle in a barn",
-    "stream_url": "http://89.35.88.16:8001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://89.35.88.16:8001/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://89.35.88.16:8001/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Bulgaria",
@@ -15774,8 +15779,8 @@
   {
     "id": "ce8a5fab-ae8b-403e-b47d-43c0d82fc0e9",
     "title": "Open Water and Distant Shoreline",
-    "stream_url": "http://180.43.84.117:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://180.43.84.117:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://180.43.84.117:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -15955,8 +15960,8 @@
   {
     "id": "95dc832f-991b-4486-a711-695d98c298a6",
     "title": "Cloudy Mountain Valley",
-    "stream_url": "http://218.219.244.42/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://218.219.244.42/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://218.219.244.42/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -15985,8 +15990,8 @@
   {
     "id": "186349de-46e4-4a33-9303-9b1f2143cfb1",
     "title": "Paved junction",
-    "stream_url": "http://78.26.126.26/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://78.26.126.26/live.sdp",
+    "stream_type": "rtsp",
     "preview_url": "http://78.26.126.26/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Italy",
@@ -16104,9 +16109,9 @@
   {
     "id": "4b0ddf68-fe22-42f0-8c6b-8da3ed100b01",
     "title": "Open Water and Distant Coastal Hills",
-    "stream_url": "http://219.117.193.12/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://219.117.193.12/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/878132.jpg",
+    "preview_url": "http://219.117.193.12/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -16256,7 +16261,7 @@
     "title": "Dim interior passage",
     "stream_url": "http://125.227.94.196:89/webcapture.jpg?command=snap&channel=1?0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/876621.jpg",
+    "preview_url": "http://125.227.94.196:89/webcapture.jpg?command=snap&channel=1?0",
     "location": {
       "country": "Taiwan, Province Of",
       "country_code": "TW",
@@ -16281,8 +16286,8 @@
   {
     "id": "93f84c78-bc29-4716-9512-88985c4d466d",
     "title": "Beach beneath a pier",
-    "stream_url": "http://118.21.39.196/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.21.39.196/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.21.39.196/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -16369,9 +16374,9 @@
   {
     "id": "94637aaa-ac18-4889-b331-1e24dad1d4a2",
     "title": "Solar panels and equipment",
-    "stream_url": "http://61.213.123.156:50001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/874268.jpg",
+    "stream_url": "http://61.213.123.156:50001/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
+    "preview_url": "http://61.213.123.156:50001/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -16396,8 +16401,8 @@
   {
     "id": "1ea75c5e-a205-4594-9b2f-45a87811a550",
     "title": "Grassy slope and trees",
-    "stream_url": "http://91.201.127.150:8080/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://91.201.127.150:8080/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://91.201.127.150:8080/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Netherlands",
@@ -16455,8 +16460,8 @@
   {
     "id": "0288f619-2e7a-40c0-83fb-2c64d2abdc3f",
     "title": "Narrow water channel",
-    "stream_url": "http://121.1.176.117/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://121.1.176.117/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://121.1.176.117/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -16577,8 +16582,8 @@
   {
     "id": "e0ae03e5-7f38-4c91-bf63-5069997765ed",
     "title": "Rooftop bird nest",
-    "stream_url": "http://89.187.201.52:8090/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "http://89.187.201.52:8090/video.mjpg",
+    "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/869002.jpg",
     "location": {
       "country": "Germany",
@@ -16592,8 +16597,8 @@
       "timezone": "+01:00"
     },
     "resolution": {
-      "width": 1600,
-      "height": 1200
+      "width": 1280,
+      "height": 960
     },
     "is_enabled": true,
     "is_popular": false,
@@ -16607,9 +16612,9 @@
   {
     "id": "40271e6a-d4b9-4a94-b4a7-926bc47149b8",
     "title": "Ski slope in summer",
-    "stream_url": "http://109.90.49.50:81/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://109.90.49.50:81/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/868911.jpg",
+    "preview_url": "http://109.90.49.50:81/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -16637,9 +16642,9 @@
   {
     "id": "ffeddf68-7d58-48bd-9798-3a4fed862350",
     "title": "Vehicle yard and access lanes",
-    "stream_url": "http://128.22.30.18/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
+    "stream_url": "http://128.22.30.18/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/866868.jpg",
+    "preview_url": "http://128.22.30.18/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -17093,8 +17098,8 @@
   {
     "id": "5e34fff6-f35d-45dd-a98b-874196aa43c4",
     "title": "Wind turbines in mist",
-    "stream_url": "http://121.1.179.58/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://121.1.179.58/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://121.1.179.58/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -17123,8 +17128,8 @@
   {
     "id": "1b213861-4932-46d8-a2a1-d781fbeebf97",
     "title": "Railway tracks and road crossing",
-    "stream_url": "http://60.139.96.32/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://60.139.96.32/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://60.139.96.32/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -17184,8 +17189,8 @@
   {
     "id": "f880bd69-126e-4ba5-a87e-fb3b4f9e7389",
     "title": "Solar Panels and Vegetation",
-    "stream_url": "http://36.2.153.24:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://36.2.153.24:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://36.2.153.24:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -17335,9 +17340,9 @@
   {
     "id": "97ec986c-6830-44a6-8a8e-3636ed383470",
     "title": "Mountain village green",
-    "stream_url": "http://83.243.191.198:8080/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/850038.jpg",
+    "stream_url": "http://83.243.191.198:8080/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
+    "preview_url": "http://83.243.191.198:8080/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Norway",
       "country_code": "NO",
@@ -17549,8 +17554,8 @@
   {
     "id": "c06e20d7-3449-4708-a07a-01f73572a237",
     "title": "Blurred marina panorama",
-    "stream_url": "http://58.94.97.144/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://58.94.97.144/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://58.94.97.144/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -17639,7 +17644,7 @@
   {
     "id": "e7ba6ddf-b9fa-48e9-8202-406e7370d6cb",
     "title": "Beach and Headland",
-    "stream_url": "http://122.215.159.103/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
+    "stream_url": "http://122.215.159.103/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "stream_type": "snapshot",
     "preview_url": "http://122.215.159.103/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
@@ -17939,8 +17944,8 @@
   {
     "id": "b739e315-f1fc-4d43-a610-a5bd526cdc8e",
     "title": "Coastal road bridge",
-    "stream_url": "http://118.21.116.37/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.21.116.37/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.21.116.37/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -17970,8 +17975,8 @@
   {
     "id": "1ba75b7b-b086-41c4-9bdf-1e2f97ff2ea0",
     "title": "Front garden beside a street",
-    "stream_url": "http://178.213.116.36:81/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://178.213.116.36:81/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://178.213.116.36:81/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Russian Federation",
@@ -18238,7 +18243,7 @@
   {
     "id": "8406a69c-230e-4978-86b6-1c960da50814",
     "title": "Harbour through Haze",
-    "stream_url": "http://61.125.205.99/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
+    "stream_url": "http://61.125.205.99/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "stream_type": "snapshot",
     "preview_url": "http://61.125.205.99/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
@@ -18269,8 +18274,8 @@
   {
     "id": "9cc850b8-546b-422e-8971-42bde0d42ef9",
     "title": "Marina and boats",
-    "stream_url": "http://37.159.251.90:8080/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "http://37.159.251.90:8080/video.mjpg",
+    "stream_type": "mjpeg",
     "preview_url": "http://www.insecam.org/static/thumb/814043.jpg",
     "location": {
       "country": "Italy",
@@ -18300,8 +18305,8 @@
   {
     "id": "a92ce7fe-2934-4b62-8167-a4b7866a3270",
     "title": "River and waterfront buildings",
-    "stream_url": "http://118.22.53.84:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.22.53.84:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.22.53.84:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -18331,8 +18336,8 @@
   {
     "id": "716e1374-6a8d-4d3d-b567-f99ff424e1ca",
     "title": "Water channel and control gate",
-    "stream_url": "http://118.22.53.84:50001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.22.53.84:50001/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.22.53.84:50001/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -18483,7 +18488,7 @@
     "title": "Bridge over a river",
     "stream_url": "http://109.206.96.75:8080/cam_1.cgi",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/812476.jpg",
+    "preview_url": "http://109.206.96.75:8080/cam_1.jpg",
     "location": {
       "country": "Serbia",
       "country_code": "RS",
@@ -18633,8 +18638,8 @@
   {
     "id": "29a6beb8-5189-47e6-9d1e-d5ed9af9577c",
     "title": "Parked Car beside a Fenced Walkway",
-    "stream_url": "http://96.232.251.5:60001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://96.232.251.5:60001/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://96.232.251.5:60001/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "United States",
@@ -18784,9 +18789,9 @@
   {
     "id": "0bf334fa-10c0-4d9d-bec0-853d37d77fa7",
     "title": "Wooded Road Junction",
-    "stream_url": "http://183.177.132.177/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://183.177.132.177/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/805260.jpg",
+    "preview_url": "http://183.177.132.177/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -18843,8 +18848,8 @@
   {
     "id": "b29db283-f116-4ed3-bf4a-723518baa89a",
     "title": "Ground-Mounted Solar Panels below Hills",
-    "stream_url": "http://61.213.93.171:50001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://61.213.93.171:50001/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://61.213.93.171:50001/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -18932,8 +18937,8 @@
   {
     "id": "c3a44c18-1fc4-4629-b702-0f2995fab9e5",
     "title": "Unpaved Road and Roadside Slopes",
-    "stream_url": "http://61.25.167.161/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://61.25.167.161/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://61.25.167.161/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -19083,9 +19088,9 @@
   {
     "id": "f74c40f1-d751-4148-bb8c-42e053f4512b",
     "title": "City buildings and traffic",
-    "stream_url": "http://124.155.113.18/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://124.155.113.18/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/793756.jpg",
+    "preview_url": "http://124.155.113.18/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -19205,8 +19210,8 @@
   {
     "id": "b62a22e6-5bd0-41c5-b900-9c11c6de2582",
     "title": "Village street through dirty lens",
-    "stream_url": "http://77.252.78.102/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "http://77.252.78.102/video.mjpg",
+    "stream_type": "mjpeg",
     "preview_url": "http://77.252.78.102/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Poland",
@@ -19266,9 +19271,9 @@
   {
     "id": "545afad6-5889-4fa8-b9e7-7f278aa13387",
     "title": "River and bridge in town",
-    "stream_url": "http://206.72.28.209/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://206.72.28.209/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/764416.jpg",
+    "preview_url": "http://206.72.28.209/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -19358,8 +19363,8 @@
   {
     "id": "f2b1a085-c1d8-4932-846c-968e9d205bc2",
     "title": "Town and lake panorama",
-    "stream_url": "http://123.226.230.136/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "http://123.226.230.136/video.mjpg",
+    "stream_type": "mjpeg",
     "preview_url": "http://123.226.230.136/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Japan",
@@ -19373,8 +19378,8 @@
       "timezone": "+09:00"
     },
     "resolution": {
-      "width": 7552,
-      "height": 1416
+      "width": 6352,
+      "height": 584
     },
     "is_enabled": true,
     "is_popular": false,
@@ -19421,7 +19426,7 @@
     "title": "Town Centre and Roundabout",
     "stream_url": "http://109.233.191.130:8080/cam_1.cgi",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/759172.jpg",
+    "preview_url": "http://109.233.191.130:8080/cam_1.jpg",
     "location": {
       "country": "Serbia",
       "country_code": "RS",
@@ -19572,8 +19577,8 @@
   {
     "id": "97ff8a34-caa9-49d2-a50a-0ca3f45e568a",
     "title": "Harbour waterfront",
-    "stream_url": "http://153.156.82.99/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://153.156.82.99/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://153.156.82.99/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -19602,9 +19607,9 @@
   {
     "id": "cfd147b2-1d4a-4ce5-b157-2ed2058b662a",
     "title": "Sandy Beach and Lifeguard Tower",
-    "stream_url": "http://218.42.253.97/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://218.42.253.97/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/752749.jpg",
+    "preview_url": "http://218.42.253.97/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -19662,9 +19667,9 @@
   {
     "id": "f35633cc-7f84-41bb-8752-c50b4d158061",
     "title": "Roundabout",
-    "stream_url": "http://121.1.179.87:50001/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://121.1.179.87:50001/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/750689.jpg",
+    "preview_url": "http://121.1.179.87:50001/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -19843,8 +19848,8 @@
   {
     "id": "18502a84-c886-4066-a1d6-f5e64b072d94",
     "title": "Residential courtyard and swimming pool",
-    "stream_url": "http://85.187.13.35:8888/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "http://85.187.13.35:8888/video.mjpg",
+    "stream_type": "mjpeg",
     "preview_url": "http://85.187.13.35:8888/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Bulgaria",
@@ -19901,8 +19906,8 @@
   {
     "id": "e940b7b2-67e2-4591-9124-9225b8d2a45f",
     "title": "Okuragahama Beach and Surf",
-    "stream_url": "http://124.247.180.32/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://124.247.180.32/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://124.247.180.32/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -19932,7 +19937,7 @@
   {
     "id": "c8fa1898-3cec-42d6-89a8-17fd5d97613d",
     "title": "Water channel and sluice gates",
-    "stream_url": "http://153.156.169.20/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
+    "stream_url": "http://153.156.169.20/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "stream_type": "snapshot",
     "preview_url": "http://153.156.169.20/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
@@ -19961,9 +19966,9 @@
   {
     "id": "efe7caf2-d8dd-4e2b-807e-356d62a8f12b",
     "title": "Grass airfield",
-    "stream_url": "http://176.98.119.2:8888/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/738802.jpg",
+    "stream_url": "rtsp://176.98.119.2/live.sdp",
+    "stream_type": "rtsp",
+    "preview_url": "http://176.98.119.2:8888/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Poland",
       "country_code": "PL",
@@ -20143,8 +20148,8 @@
   {
     "id": "718095e2-308c-4a55-a594-3aed20306327",
     "title": "City Street and Parked Cars",
-    "stream_url": "http://79.3.196.235/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://79.3.196.235/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://79.3.196.235/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Italy",
@@ -20296,8 +20301,8 @@
   {
     "id": "87fd4933-acff-4d2f-8d81-807d5fc8a844",
     "title": "Solar panel array",
-    "stream_url": "http://121.1.140.203:8080/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://121.1.140.203:8080/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://121.1.140.203:8080/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -20323,8 +20328,8 @@
   {
     "id": "a963a472-768a-4cf4-84af-f4dd62baad63",
     "title": "Beach and waves",
-    "stream_url": "http://119.10.162.173:8080/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://119.10.162.173:8080/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://119.10.162.173:8080/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -20445,9 +20450,9 @@
   {
     "id": "7d1cd6eb-5cfd-4f27-9753-444314450416",
     "title": "Rocky Animal Enclosure",
-    "stream_url": "http://64.251.74.41/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://64.251.74.41/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/692021.jpg",
+    "preview_url": "http://64.251.74.41/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Canada",
       "country_code": "CA",
@@ -20504,9 +20509,9 @@
   {
     "id": "934aabac-7063-48fc-bcf3-2dd8cfefac73",
     "title": "Coastal bay and hills",
-    "stream_url": "http://218.45.5.68/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://218.45.5.68/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/691907.jpg",
+    "preview_url": "http://218.45.5.68/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20535,9 +20540,9 @@
   {
     "id": "e28070c4-b1c9-407b-afe5-33ade198ef3c",
     "title": "Trees in a grassy park",
-    "stream_url": "http://219.117.253.186/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://219.117.253.186/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/691793.jpg",
+    "preview_url": "http://219.117.253.186/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20565,9 +20570,9 @@
   {
     "id": "582bb493-ab60-4ee2-a1b1-7d7817bcf786",
     "title": "Forest road",
-    "stream_url": "http://133.43.28.115/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://133.43.28.115/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/691461.jpg",
+    "preview_url": "http://133.43.28.115/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20595,9 +20600,9 @@
   {
     "id": "c6d14cd4-7f17-4079-b9da-45e4e7f0a467",
     "title": "Beach and Parallel Lines of Surf",
-    "stream_url": "http://218.224.118.87/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://218.224.118.87/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/691450.jpg",
+    "preview_url": "http://218.224.118.87/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20625,9 +20630,9 @@
   {
     "id": "bb85361c-a50a-4ee0-afc3-3784d97451da",
     "title": "Coastal inlet and wooded hills",
-    "stream_url": "http://210.237.44.45/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://210.237.44.45/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/691060.jpg",
+    "preview_url": "http://210.237.44.45/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20656,9 +20661,9 @@
   {
     "id": "7059a1fd-0378-4925-8a05-0b3244e9bfd8",
     "title": "Town and surrounding hills",
-    "stream_url": "http://218.223.38.14/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://218.223.38.14/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/690726.jpg",
+    "preview_url": "http://218.223.38.14/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20748,9 +20753,9 @@
   {
     "id": "3d2deedb-0e2a-4ba3-a3fc-3ecf6fde93f3",
     "title": "River and wooded valley",
-    "stream_url": "http://218.45.5.39/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://218.45.5.39/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/690416.jpg",
+    "preview_url": "http://218.45.5.39/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20779,9 +20784,9 @@
   {
     "id": "bc165ce6-5396-4bd8-ba0e-63b48ec5dac0",
     "title": "Industrial Silos and Access Road",
-    "stream_url": "http://65.19.231.17/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://65.19.231.17/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/690403.jpg",
+    "preview_url": "http://65.19.231.17/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -20808,9 +20813,9 @@
   {
     "id": "39faf042-2593-4ae3-9cff-778b527b881f",
     "title": "Open fields under cloudy sky",
-    "stream_url": "http://183.77.125.199/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://183.77.125.199/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/690186.jpg",
+    "preview_url": "http://183.77.125.199/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20838,9 +20843,9 @@
   {
     "id": "cfca65c3-f915-499d-bc71-5ba2140e7b74",
     "title": "Rural road and traffic",
-    "stream_url": "http://218.45.5.71/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://218.45.5.71/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/690176.jpg",
+    "preview_url": "http://218.45.5.71/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20868,9 +20873,9 @@
   {
     "id": "b1492788-33c4-4d41-9974-39b7cb90d3e7",
     "title": "Coastal railway and beach",
-    "stream_url": "http://218.45.5.70/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://218.45.5.70/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/690161.jpg",
+    "preview_url": "http://218.45.5.70/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20899,9 +20904,9 @@
   {
     "id": "8a15dda3-c296-49d9-8a5d-7e96d4bb6e77",
     "title": "Panoramic city and bay",
-    "stream_url": "http://110.3.251.231/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://110.3.251.231/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/690119.jpg",
+    "preview_url": "http://110.3.251.231/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20930,9 +20935,9 @@
   {
     "id": "b28195bb-cdf1-45db-bab8-19a317f1c86a",
     "title": "Town and surrounding mountains",
-    "stream_url": "http://210.237.44.35/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://210.237.44.35/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/689845.jpg",
+    "preview_url": "http://210.237.44.35/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -20961,9 +20966,9 @@
   {
     "id": "dd5460f5-c15c-43b8-b41e-fc5ddab2b6db",
     "title": "Bay Breakwater and Shoreline",
-    "stream_url": "http://180.43.97.69:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://180.43.97.69:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/689681.jpg",
+    "preview_url": "http://180.43.97.69:8080/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -21021,9 +21026,9 @@
   {
     "id": "a7c47cf2-a39b-4f5d-8352-cc21f3e1d916",
     "title": "Multi-Lane Road and Marked Turn Lanes",
-    "stream_url": "http://210.166.46.180/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://210.166.46.180/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/689367.jpg",
+    "preview_url": "http://210.166.46.180/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -21050,9 +21055,9 @@
   {
     "id": "448386a1-e51f-4554-91d5-9208aa1eae64",
     "title": "Rocky coast and seaside buildings",
-    "stream_url": "http://124.155.75.190/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://124.155.75.190/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/689174.jpg",
+    "preview_url": "http://124.155.75.190/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -21110,9 +21115,9 @@
   {
     "id": "41a46516-536e-48ba-b7ee-31919d741249",
     "title": "Waterfront and wooded shoreline",
-    "stream_url": "http://220.157.181.27/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://220.157.181.27/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/689046.jpg",
+    "preview_url": "http://220.157.181.27/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -21140,9 +21145,9 @@
   {
     "id": "1486bb91-b14a-4dd9-a9db-51a62b020a6c",
     "title": "Ski jump and green hillside",
-    "stream_url": "http://153.156.10.95/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://153.156.10.95/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/689014.jpg",
+    "preview_url": "http://153.156.10.95/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -21265,8 +21270,8 @@
   {
     "id": "6d3bec73-53db-49d7-9def-2ce632065969",
     "title": "Town and railway",
-    "stream_url": "http://203.141.146.165/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://203.141.146.165/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://203.141.146.165/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -21325,9 +21330,9 @@
   {
     "id": "acf00d91-0c69-4b49-baaf-7587926b23d1",
     "title": "Mountain Ridges and Autumn Woodland",
-    "stream_url": "http://220.98.7.158/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://220.98.7.158/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/648376.jpg",
+    "preview_url": "http://220.98.7.158/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -21356,9 +21361,9 @@
   {
     "id": "c2728a82-60ab-43b3-aeef-2eb5c3af1066",
     "title": "Rural Road and Roadside Shelter",
-    "stream_url": "http://153.142.207.155/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://153.142.207.155/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/648031.jpg",
+    "preview_url": "http://153.142.207.155/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -21385,9 +21390,9 @@
   {
     "id": "fb2bcc5b-f078-4a85-b7f2-d8f36a8053d4",
     "title": "Temple buildings among wooded hills",
-    "stream_url": "http://27.116.24.154/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://27.116.24.154/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/648029.jpg",
+    "preview_url": "http://27.116.24.154/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -22235,9 +22240,9 @@
   {
     "id": "63284bae-f20a-4c13-aacb-bccdfad370b2",
     "title": "Town rooftops and hills",
-    "stream_url": "http://122.249.156.152:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://122.249.156.152:8081/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/633343.jpg",
+    "preview_url": "http://122.249.156.152:8081/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -22265,9 +22270,9 @@
   {
     "id": "da7e53c7-942d-40b4-9fbe-1a700892af1c",
     "title": "Road intersection",
-    "stream_url": "http://122.249.156.152:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://122.249.156.152:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/633121.jpg",
+    "preview_url": "http://122.249.156.152:8080/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -22295,9 +22300,9 @@
   {
     "id": "aafa06b9-eb1a-481b-87d1-e32fd6397331",
     "title": "Mount Fuji from a Wooded Valley",
-    "stream_url": "http://202.174.60.121/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://202.174.60.121/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/627370.jpg",
+    "preview_url": "http://202.174.60.121/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -22572,8 +22577,8 @@
   {
     "id": "0df7c723-e769-4352-9340-d93de6be8e81",
     "title": "Solar panel array",
-    "stream_url": "http://153.124.168.61:8080/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://153.124.168.61:8080/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://153.124.168.61:8080/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -22601,7 +22606,7 @@
     "title": "Bridge over river",
     "stream_url": "http://109.206.96.58:8080/cam_1.cgi",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/570197.jpg",
+    "preview_url": "http://109.206.96.58:8080/cam_1.jpg",
     "location": {
       "country": "Serbia",
       "country_code": "RS",
@@ -22748,9 +22753,9 @@
   {
     "id": "6f5b3ee6-f025-4802-bf4c-601248f77e61",
     "title": "Rocky Coast and Breaking Waves",
-    "stream_url": "http://124.155.75.190:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1000000000",
+    "stream_url": "http://124.155.75.190:80/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
     "stream_type": "mjpeg",
-    "preview_url": "http://insecam.org/static/thumb/689174.jpg",
+    "preview_url": "http://124.155.75.190:80/-wvhttp-01-/GetOneShot?image_size=640x480",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -22957,8 +22962,8 @@
   {
     "id": "7c96afe3-3d99-4c70-974d-59e39cf51a6c",
     "title": "Garden Lawn and Mature Trees",
-    "stream_url": "http://198.102.147.35/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://198.102.147.35/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://198.102.147.35/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "United States",
@@ -23140,8 +23145,8 @@
   {
     "id": "af5b4fa0-b9f7-4960-ad0a-9a464b27a3d3",
     "title": "Sandy beach and sea",
-    "stream_url": "http://77.89.48.19:8000/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "http://77.89.48.19:8000/video2.mjpg",
+    "stream_type": "mjpeg",
     "preview_url": "http://77.89.48.19:8000/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Italy",
@@ -23473,8 +23478,8 @@
   {
     "id": "6ad845e3-db36-4a8f-889d-b888eb4baa9b",
     "title": "Working harbour",
-    "stream_url": "http://193.214.75.166:8080/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "http://193.214.75.166:8080/video.mjpg",
+    "stream_type": "mjpeg",
     "preview_url": "http://193.214.75.166:8080/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Norway",
@@ -23488,8 +23493,8 @@
       "timezone": "+01:00"
     },
     "resolution": {
-      "width": 800,
-      "height": 600
+      "width": 1280,
+      "height": 960
     },
     "is_enabled": true,
     "is_popular": false,
@@ -23713,8 +23718,8 @@
   {
     "id": "9ae7f6f5-16ba-4648-bab4-68d05233b687",
     "title": "Railway crossing and street",
-    "stream_url": "http://115.179.100.76:8080/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://115.179.100.76:8080/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://115.179.100.76:8080/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -23891,8 +23896,8 @@
   {
     "id": "825e021a-0b32-4b19-8523-5db94655f906",
     "title": "Coastal village panorama",
-    "stream_url": "http://85.187.13.38:8080/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "http://85.187.13.38:8080/video.mjpg",
+    "stream_type": "mjpeg",
     "preview_url": "http://85.187.13.38:8080/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Bulgaria",
@@ -24133,8 +24138,8 @@
   {
     "id": "39a18b9f-3eeb-4143-8dd0-2da988aed76e",
     "title": "Solar panels and equipment",
-    "stream_url": "http://219.121.8.22:50001/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://219.121.8.22:50001/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://219.121.8.22:50001/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -24160,8 +24165,8 @@
   {
     "id": "a10ca029-d294-40b4-9d33-9bf29747233e",
     "title": "Road construction works",
-    "stream_url": "http://203.99.224.22/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://203.99.224.22/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://203.99.224.22/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -24309,8 +24314,8 @@
   {
     "id": "29bb1ffd-1352-45c7-9a46-f0d548b778fd",
     "title": "Water control gates",
-    "stream_url": "http://210.248.127.20/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://210.248.127.20/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://210.248.127.20/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -24396,8 +24401,8 @@
   {
     "id": "58c6e75f-a915-4a89-99d6-090d98285d60",
     "title": "Town road and trees",
-    "stream_url": "http://202.142.10.11/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://202.142.10.11/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://202.142.10.11/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -24426,8 +24431,8 @@
   {
     "id": "9d643363-4341-4daa-b14f-396dbbb62686",
     "title": "Tree-lined paths and railings",
-    "stream_url": "http://220.254.170.10/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.10/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.10/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -24697,9 +24702,9 @@
   {
     "id": "1bc53b76-f2fa-4ffd-b892-6d4b6625e219",
     "title": "Grassy field and trees",
-    "stream_url": "http://220.254.144.230:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/435359.jpg",
+    "stream_url": "http://220.254.144.230:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
+    "preview_url": "http://220.254.144.230:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
       "country_code": "JP",
@@ -24999,7 +25004,7 @@
     "title": "Grassy Lakeshore and Pine Trees",
     "stream_url": "http://99.114.240.169:8080/cam_1.cgi",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/414256.jpg",
+    "preview_url": "http://99.114.240.169:8080/cam_1.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -25117,8 +25122,8 @@
   {
     "id": "2e2f7b60-fe03-4e86-b102-dd4744cf0548",
     "title": "Village rooftops and forest",
-    "stream_url": "http://217.12.54.147:8080/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://217.12.54.147/live.sdp",
+    "stream_type": "rtsp",
     "preview_url": "http://217.12.54.147:8080/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Slovakia",
@@ -25148,8 +25153,8 @@
   {
     "id": "a2674376-7221-4c68-944f-8d087c0ada49",
     "title": "Countryside and wooded hills",
-    "stream_url": "http://219.127.113.142/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://219.127.113.142/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://219.127.113.142/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -25240,8 +25245,8 @@
   {
     "id": "dca9aa26-a9a1-4fbe-9e0e-3f1b44571b53",
     "title": "Countryside and wooded hills",
-    "stream_url": "http://210.161.174.122/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://210.161.174.122/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://210.161.174.122/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -25361,8 +25366,8 @@
   {
     "id": "f7770a36-22d3-4a31-8f43-bf58f6aef45b",
     "title": "Town Main Street and Rows of Buildings",
-    "stream_url": "http://46.23.58.82:8080/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://46.23.58.82/live.sdp",
+    "stream_type": "rtsp",
     "preview_url": "http://46.23.58.82:8080/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Czech Republic",
@@ -25376,8 +25381,8 @@
       "timezone": "+01:00"
     },
     "resolution": {
-      "width": 1600,
-      "height": 1200
+      "width": 800,
+      "height": 600
     },
     "is_enabled": true,
     "is_popular": false,
@@ -25452,9 +25457,9 @@
   {
     "id": "cdbabe6c-141a-4665-a844-29647f1a680e",
     "title": "Harbour and boats",
-    "stream_url": "http://96.237.191.42/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/391138.jpg",
+    "stream_url": "rtsp://96.237.191.42/live.sdp",
+    "stream_type": "rtsp",
+    "preview_url": "http://96.237.191.42/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -25467,8 +25472,8 @@
       "timezone": "-05:00"
     },
     "resolution": {
-      "width": 1920,
-      "height": 1080
+      "width": 1280,
+      "height": 720
     },
     "is_enabled": true,
     "is_popular": false,
@@ -25515,7 +25520,7 @@
     "title": "Airfield apron",
     "stream_url": "http://66.44.215.82:8080/cgi-bin/viewer/video.jpg?r=0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/390085.jpg",
+    "preview_url": "http://66.44.215.82:8080/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -25573,8 +25578,8 @@
   {
     "id": "912a3fa6-566e-4343-ade8-70ef2a0bd520",
     "title": "Town Buildings and Green Sports Field",
-    "stream_url": "http://46.23.58.83/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://46.23.58.83/live.sdp",
+    "stream_type": "rtsp",
     "preview_url": "http://46.23.58.83/cgi-bin/viewer/video.jpg?r=0",
     "location": {
       "country": "Czech Republic",
@@ -25588,8 +25593,8 @@
       "timezone": "+01:00"
     },
     "resolution": {
-      "width": 1600,
-      "height": 1200
+      "width": 800,
+      "height": 600
     },
     "is_enabled": true,
     "is_popular": false,
@@ -25725,8 +25730,8 @@
   {
     "id": "a7a56f19-5290-4b61-9642-ca4bf3315eda",
     "title": "Town square and surrounding hills",
-    "stream_url": "http://222.230.107.76/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://222.230.107.76/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://222.230.107.76/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -25844,8 +25849,8 @@
   {
     "id": "dce4c8b8-f411-4fc2-8566-07b88dba266d",
     "title": "Town roundabout",
-    "stream_url": "http://184.151.45.56/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://184.151.45.56/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://184.151.45.56/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Canada",
@@ -25874,8 +25879,8 @@
   {
     "id": "4c5d80dd-4482-4ffb-95ee-842689c7fd27",
     "title": "Solar panel array",
-    "stream_url": "http://124.219.171.54:10000/snap.jpg?JpegSize=M&JpegCam=1&r=0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://124.219.171.54:10000/rtsp_tunnel",
+    "stream_type": "rtsp",
     "preview_url": "http://124.219.171.54:10000/snap.jpg?JpegSize=M&JpegCam=1&r=0",
     "location": {
       "country": "Japan",
@@ -25889,8 +25894,8 @@
       "timezone": "+09:00"
     },
     "resolution": {
-      "width": 512,
-      "height": 288
+      "width": 1920,
+      "height": 1080
     },
     "is_enabled": true,
     "is_popular": false,
@@ -25930,8 +25935,8 @@
   {
     "id": "97b29f33-a65b-41e3-8c75-014e810b21de",
     "title": "Hilltop Viewpoint and Mountain Valley",
-    "stream_url": "http://118.21.109.43:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.21.109.43:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.21.109.43:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -26344,8 +26349,8 @@
   {
     "id": "ea9c1a15-20f3-4d26-afe0-bf17aa5f6d85",
     "title": "Road and grassy recreation area",
-    "stream_url": "http://202.231.70.120/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://202.231.70.120/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://202.231.70.120/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -26404,8 +26409,8 @@
   {
     "id": "d279cdc8-d854-4d15-aa2c-6394ffc77ab3",
     "title": "Narrow urban waterway",
-    "stream_url": "http://183.77.127.87:8080/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://183.77.127.87:8080/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://183.77.127.87:8080/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -26822,8 +26827,8 @@
   {
     "id": "6547253e-81ac-4951-a7be-a89a37de913f",
     "title": "Residential rooftops",
-    "stream_url": "http://202.229.224.102:83/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://202.229.224.102:83/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://202.229.224.102:83/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -27003,8 +27008,8 @@
   {
     "id": "a71de8c4-db1a-474d-b03c-6d5c42a9407f",
     "title": "Rocky Coastal Cove",
-    "stream_url": "http://153.142.27.168/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://153.142.27.168/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://153.142.27.168/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -27034,8 +27039,8 @@
   {
     "id": "4c8a83bc-f722-42ac-9e57-c8ba18fe0610",
     "title": "Residential Street beyond a Front Yard",
-    "stream_url": "http://166.156.230.198:8000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://166.156.230.198:8000/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://166.156.230.198:8000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "United States",
@@ -27063,8 +27068,8 @@
   {
     "id": "f203aae0-d811-4cbc-b017-dd968addf3c2",
     "title": "Marina walkway",
-    "stream_url": "http://96.93.156.202:50000/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://96.93.156.202:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://96.93.156.202:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "United States",
@@ -27093,8 +27098,8 @@
   {
     "id": "1560a5b3-9765-4248-b86e-ff55b5240713",
     "title": "Rural buildings in mist",
-    "stream_url": "http://220.96.208.216:8082/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.96.208.216:8082/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.96.208.216:8082/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -27273,8 +27278,8 @@
   {
     "id": "9d9fe2c2-8b0b-466f-be2a-c7e28a891a77",
     "title": "Wooded mountains in mist",
-    "stream_url": "http://203.141.205.183/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://203.141.205.183/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://203.141.205.183/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -27304,8 +27309,8 @@
   {
     "id": "7552872e-88e8-4b00-a9c7-1f62251e70af",
     "title": "Wooded mountains in mist",
-    "stream_url": "http://203.141.205.184/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://203.141.205.184/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://203.141.205.184/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -27366,8 +27371,8 @@
   {
     "id": "48244fc5-11ae-47b5-a32b-0822b8dad1a8",
     "title": "Forested hillside",
-    "stream_url": "http://124.247.184.19/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://124.247.184.19/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://124.247.184.19/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
     "location": {
       "country": "Japan",
@@ -27793,8 +27798,8 @@
   {
     "id": "d90c35b7-f46b-409a-83db-fd866d3fc329",
     "title": "Town and wooded hills",
-    "stream_url": "http://219.121.33.21/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://219.121.33.21/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://219.121.33.21/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -27884,8 +27889,8 @@
   {
     "id": "94370332-2ce1-4781-a8fe-dc956f0f39ce",
     "title": "Suspension Bridge across a Wooded Valley",
-    "stream_url": "http://61.211.241.238/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://61.211.241.238/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://61.211.241.238/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -27945,8 +27950,8 @@
   {
     "id": "e0353152-3923-4a74-a6b8-4193d033b738",
     "title": "Water-Level Gauge beside Vegetation",
-    "stream_url": "http://81.136.218.217:60001/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://81.136.218.217:60001/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://81.136.218.217:60001/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "United Kingdom",
@@ -28030,8 +28035,8 @@
   {
     "id": "66c01a1e-3c63-4ff7-964d-fc0f2f3f4b99",
     "title": "Signalised Junction beside a Wooded Slope",
-    "stream_url": "http://118.21.50.204/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.21.50.204/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.21.50.204/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -30163,9 +30168,9 @@
   {
     "id": "afa80746-f2b8-48fa-af86-725e437a0896",
     "title": "Indoor Dog Play Area and Slides",
-    "stream_url": "http://50.244.219.101/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/227438.jpg",
+    "stream_url": "http://50.244.219.101/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
+    "preview_url": "http://50.244.219.101/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -30283,8 +30288,8 @@
   {
     "id": "8bbf426e-3513-4fc2-b282-59c4988075f0",
     "title": "Waterfall in a wooded gorge",
-    "stream_url": "http://118.21.109.46:50000/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.21.109.46:50000/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.21.109.46:50000/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -30372,8 +30377,8 @@
   {
     "id": "3cb78b15-ffb9-4e2b-8751-ead5a1987ce8",
     "title": "Rural buildings and fields",
-    "stream_url": "http://220.254.170.18/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.18/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.18/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -30430,8 +30435,8 @@
   {
     "id": "22a6f4ca-2724-48a2-afc2-8f7907abc904",
     "title": "Coastal car park",
-    "stream_url": "http://118.21.97.251/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.21.97.251/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.21.97.251/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -30491,8 +30496,8 @@
   {
     "id": "0f794e4d-6168-4a07-b8db-239dc1bbd7b0",
     "title": "Fields and hillside greenhouses",
-    "stream_url": "http://220.254.170.7/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.7/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.7/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -30580,8 +30585,8 @@
   {
     "id": "614ddbdb-76e2-4bcf-a7c4-7b6a7c9186ee",
     "title": "Train information display",
-    "stream_url": "http://118.21.101.221:81/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.21.101.221:81/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.21.101.221:81/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -30639,8 +30644,8 @@
   {
     "id": "509ead22-fa87-448f-a382-c65c30a87dfc",
     "title": "Rural grounds and trees",
-    "stream_url": "http://220.254.144.208/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.144.208/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.144.208/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -30669,8 +30674,8 @@
   {
     "id": "d5f950f6-be47-4661-85c0-9d4911c4a2ac",
     "title": "Car park beside wooded hills",
-    "stream_url": "http://110.4.252.203/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://110.4.252.203/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://110.4.252.203/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -31157,8 +31162,8 @@
   {
     "id": "c48ad9b7-3a42-4dc6-beb0-936335913c13",
     "title": "Road Tunnel beside a Wooded Hillside",
-    "stream_url": "http://210.136.200.86/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://210.136.200.86/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://210.136.200.86/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -31307,8 +31312,8 @@
   {
     "id": "c26e8076-324a-4ac2-84ff-c8690cb4f630",
     "title": "Village Rooftops and Wooded Hills",
-    "stream_url": "http://220.254.170.9/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.9/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.9/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -31337,8 +31342,8 @@
   {
     "id": "53b541c5-5701-4ddf-9a14-b88e7b67f283",
     "title": "Rural road and fields",
-    "stream_url": "http://220.254.170.15/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.15/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.15/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -31367,8 +31372,8 @@
   {
     "id": "37ba5396-e085-4454-b1f0-576b34e31a4f",
     "title": "Fields and rural buildings",
-    "stream_url": "http://220.254.170.14/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.14/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.14/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -31888,7 +31893,7 @@
     "title": "Mountain woodland",
     "stream_url": "http://75.148.116.206/jpg/image.jpg?0",
     "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/166930.jpg",
+    "preview_url": "http://75.148.116.206/jpg/image.jpg?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -31917,8 +31922,8 @@
   {
     "id": "04dd245f-3859-4c9a-a0d0-5d1ebffbfa42",
     "title": "Tree-lined street",
-    "stream_url": "http://220.254.170.16/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.16/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.16/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -31947,8 +31952,8 @@
   {
     "id": "89974d13-59f0-4044-af52-9ccd8f948f64",
     "title": "Riverbank and Mountain Slopes",
-    "stream_url": "http://220.254.170.8/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.8/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.8/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -32008,8 +32013,8 @@
   {
     "id": "c01a283f-2e52-4cdf-9fa8-e5b4b2075500",
     "title": "Street and Sidewalk beneath an Overhang",
-    "stream_url": "http://210.167.76.204/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://210.167.76.204/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://210.167.76.204/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -32038,8 +32043,8 @@
   {
     "id": "bcb01928-b74e-4d19-b558-e4cd2bf97653",
     "title": "River and green valley",
-    "stream_url": "http://220.254.170.11/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.11/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.11/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -32068,8 +32073,8 @@
   {
     "id": "c9107f39-7cf6-4cab-b834-e319ac0df8a4",
     "title": "Railway and rural road",
-    "stream_url": "http://220.254.170.3/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.3/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.3/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -32127,8 +32132,8 @@
   {
     "id": "b49c41d8-9910-428a-bd50-21cb12619739",
     "title": "Forest road",
-    "stream_url": "http://220.254.170.13/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://220.254.170.13/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://220.254.170.13/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -32187,8 +32192,8 @@
   {
     "id": "82ae36dd-8d55-483e-9449-18fd38a32513",
     "title": "City intersection and pedestrian crossings",
-    "stream_url": "http://59.146.77.13/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://59.146.77.13/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://59.146.77.13/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -32218,8 +32223,8 @@
   {
     "id": "1a087ee8-6f18-4861-8242-f345810f006f",
     "title": "Temple courtyard",
-    "stream_url": "http://60.33.230.11/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://60.33.230.11/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://60.33.230.11/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -32248,8 +32253,8 @@
   {
     "id": "09631356-6ad0-4658-8e8d-cf0a911e5c55",
     "title": "Coastal neighbourhood",
-    "stream_url": "http://91.143.192.75/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://91.143.192.75/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://91.143.192.75/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Italy",
@@ -32278,8 +32283,8 @@
   {
     "id": "1ee94014-6516-4fa1-b181-93cd6340a87a",
     "title": "Mountain garden landscape",
-    "stream_url": "http://118.21.116.47/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://118.21.116.47/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://118.21.116.47/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -32370,8 +32375,8 @@
   {
     "id": "1bd57c81-b18e-4243-bd0c-b716b1b89b08",
     "title": "Town and mountain panorama",
-    "stream_url": "http://203.135.192.190:8080/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://203.135.192.190:8080/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
+    "stream_type": "mjpeg",
     "preview_url": "http://203.135.192.190:8080/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
@@ -32401,8 +32406,8 @@
   {
     "id": "0a312841-65ea-46f1-b850-05e789293fef",
     "title": "Empty bird nest box",
-    "stream_url": "http://202.245.13.80/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
-    "stream_type": "snapshot",
+    "stream_url": "http://202.245.13.80/cgi-bin/mjpeg?resolution=640&framerate=5",
+    "stream_type": "mjpeg",
     "preview_url": "http://202.245.13.80/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
     "location": {
       "country": "Japan",
