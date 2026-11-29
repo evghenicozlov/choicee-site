@@ -218,7 +218,7 @@
       "width": 736,
       "height": 544
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "city views",
@@ -11476,9 +11476,9 @@
   {
     "id": "97ea580c-2146-4068-9a54-bc7a7b54f45b",
     "title": "Danube Bridge and Riverside Docks in Linz",
-    "stream_url": "http://80.66.36.54:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.66.36.54:80/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://80.66.36.54/record/current.jpg",
+    "preview_url": "http://80.66.36.54:80/record/current.jpg",
     "location": {
       "country": "Austria",
       "country_code": "AT",
@@ -11591,7 +11591,7 @@
   {
     "id": "6d57997b-bab2-42c9-991e-506a7235396c",
     "title": "Bari Beach View",
-    "stream_url": "http://77.89.39.134:1024/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.89.39.134:1024/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.89.39.134:1024/record/current.jpg",
     "location": {
@@ -11995,7 +11995,7 @@
     "title": "Grocery Store Aisles and Counter",
     "stream_url": "http://5.140.165.117:80/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://5.140.165.117/GetImage.cgi?CH=0",
+    "preview_url": "http://5.140.165.117:80/GetImage.cgi?CH=1",
     "location": {
       "country": "Russia",
       "country_code": "RU",
@@ -12192,9 +12192,9 @@
   {
     "id": "827dba91-b5ee-4534-92f1-f13ad75af556",
     "title": "Roundabout and Road Approaches",
-    "stream_url": "http://86.127.212.219:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://86.127.212.219:80/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://86.127.212.219/record/current.jpg",
+    "preview_url": "http://86.127.212.219:80/record/current.jpg",
     "location": {
       "country": "Romania",
       "country_code": "RO",
@@ -13146,9 +13146,9 @@
   {
     "id": "c98c1f38-74bd-4ec6-8164-ee089a8b763b",
     "title": "Street and Building Entrances in Split View",
-    "stream_url": "http://31.13.201.184:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://31.13.201.184:80/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://31.13.201.184/record/current.jpg",
+    "preview_url": "http://31.13.201.184:80/record/current.jpg",
     "location": {
       "country": "Bulgaria",
       "country_code": "BG",
@@ -13237,9 +13237,9 @@
   {
     "id": "f755964e-3af7-4765-a51b-90ec4835fc8a",
     "title": "Equipment Yard and Storage Units",
-    "stream_url": "http://92.198.46.170:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://92.198.46.170:80/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://92.198.46.170/record/current.jpg",
+    "preview_url": "http://92.198.46.170:80/record/current.jpg",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -13460,9 +13460,9 @@
   {
     "id": "4aa6584c-3d59-427e-bbf0-a43c63f882f2",
     "title": "Paved Town Square and Surrounding Buildings",
-    "stream_url": "http://79.8.16.194:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://79.8.16.194:80/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://79.8.16.194/record/current.jpg",
+    "preview_url": "http://79.8.16.194:80/record/current.jpg",
     "location": {
       "country": "Italy",
       "country_code": "IT",
@@ -13546,9 +13546,9 @@
   {
     "id": "37c9bfee-65b9-41a4-b2ad-8040addcb7ab",
     "title": "Town Lights across a Mountain Valley",
-    "stream_url": "http://217.91.0.13:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.91.0.13:80/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://217.91.0.13/record/current.jpg",
+    "preview_url": "http://217.91.0.13:80/record/current.jpg",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -13748,9 +13748,9 @@
   {
     "id": "ab165b4b-eb99-419f-9e68-278600341ca9",
     "title": "Beach and Sheltered Bay",
-    "stream_url": "http://91.214.60.211:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://91.214.60.211:80/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://91.214.60.211/record/current.jpg",
+    "preview_url": "http://91.214.60.211:80/record/current.jpg",
     "location": {
       "country": "Italy",
       "country_code": "IT",
@@ -14258,9 +14258,9 @@
   {
     "id": "0a82a495-821e-429f-b814-d5e452a1ff4b",
     "title": "Urban Road and Pedestrian Crossing",
-    "stream_url": "http://86.121.159.16:80/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://86.121.159.16:80/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://86.121.159.16/record/current.jpg",
+    "preview_url": "http://86.121.159.16:80/record/current.jpg",
     "location": {
       "country": "Romania",
       "country_code": "RO",
@@ -16814,7 +16814,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "architecture",
@@ -18654,7 +18654,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "harbours",
@@ -19848,7 +19848,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "ski resorts",
@@ -23211,7 +23211,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "city views",
@@ -23706,7 +23706,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "harbours",
@@ -23764,7 +23764,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "roads",
@@ -24368,7 +24368,7 @@
       "width": 320,
       "height": 240
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "lakes",
@@ -24428,7 +24428,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "nature",
@@ -24896,7 +24896,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -25415,7 +25415,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "forests",
@@ -27984,7 +27984,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets"
@@ -29138,7 +29138,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "sport"
@@ -29282,7 +29282,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "boats",
@@ -29431,7 +29431,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "sport"
@@ -29517,7 +29517,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -30123,7 +30123,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -30296,7 +30296,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets"
@@ -30877,7 +30877,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -30969,7 +30969,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -31315,7 +31315,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -31521,7 +31521,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -32133,7 +32133,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -32281,7 +32281,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -32893,7 +32893,7 @@
       "width": 800,
       "height": 448
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -33099,7 +33099,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -33390,7 +33390,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -35042,7 +35042,7 @@
       "width": 800,
       "height": 600
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -35362,7 +35362,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "parking"
@@ -35768,7 +35768,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -36299,7 +36299,7 @@
       "width": 1280,
       "height": 800
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "sea views",
@@ -38872,7 +38872,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-14T04:58:43.937Z",
@@ -40467,7 +40467,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "swimming pools",
@@ -40760,7 +40760,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-12T06:58:43.937Z",
@@ -40935,7 +40935,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "ports",
@@ -41256,7 +41256,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -41407,7 +41407,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -41702,7 +41702,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "highways",
@@ -42729,7 +42729,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "squares",
@@ -43584,7 +43584,7 @@
       "width": 352,
       "height": 288
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "historic sites",
@@ -43904,7 +43904,7 @@
       "width": 704,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "parking"
@@ -45373,7 +45373,7 @@
       "width": 768,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "mountains",
@@ -45790,7 +45790,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -45935,7 +45935,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "mountains",
@@ -46299,7 +46299,7 @@
   {
     "id": "598601af-fbdc-4bcd-9b7d-0d0b8039c710",
     "title": "Terrace with potted plants",
-    "stream_url": "http://91.247.175.46:8001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://91.247.175.46:8001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://91.247.175.46:8001/record/current.jpg",
     "location": {
@@ -46346,7 +46346,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "lakes",
@@ -46389,9 +46389,9 @@
   {
     "id": "e41a57de-965e-4c24-b0e3-3862286c5252",
     "title": "Obscured camera image",
-    "stream_url": "http://81.67.25.88:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://81.67.25.88:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/1007750.jpg",
+    "preview_url": "http://81.67.25.88:8080/record/current.jpg",
     "location": {
       "country": "France",
       "country_code": "FR",
@@ -46818,7 +46818,7 @@
   {
     "id": "e6de1ccf-1413-4726-af47-8b28a91a1744",
     "title": "Paved courtyard and lawn",
-    "stream_url": "http://185.121.102.155:84/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.121.102.155:84/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.121.102.155:84/record/current.jpg",
     "location": {
@@ -46935,7 +46935,7 @@
   {
     "id": "f80034e4-4075-43f6-b309-9e7c0c4c7db5",
     "title": "Beach umbrellas and sea",
-    "stream_url": "http://185.94.82.113/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.94.82.113/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.94.82.113/record/current.jpg",
     "location": {
@@ -47025,7 +47025,7 @@
   {
     "id": "fc09ac30-a2a1-473b-a3e4-6d51530234ca",
     "title": "Restaurant Counter and Dining Area",
-    "stream_url": "http://71.249.87.61/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://71.249.87.61/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://71.249.87.61/record/current.jpg",
     "location": {
@@ -47072,7 +47072,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-05T18:58:43.937Z",
@@ -47688,7 +47688,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "waterfront",
@@ -47877,7 +47877,7 @@
   {
     "id": "3804fbd1-2f15-4fad-a129-4c93af418fcf",
     "title": "Bay and coastal headland",
-    "stream_url": "http://185.97.122.32:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.97.122.32:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.97.122.32:8080/record/current.jpg",
     "location": {
@@ -47908,7 +47908,7 @@
   {
     "id": "7b13b2f3-caca-476c-a9e3-d358dcd2ad46",
     "title": "Wooded Hills beneath Cloudy Skies",
-    "stream_url": "http://217.91.0.13/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.91.0.13/cgi-bin/faststream.jpg?stream=full&fps=5",
     "stream_type": "mjpeg",
     "preview_url": "http://217.91.0.13/record/current.jpg",
     "location": {
@@ -48192,7 +48192,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-04T15:58:43.937Z",
@@ -48433,7 +48433,7 @@
   {
     "id": "3293d515-2e88-4cd9-9a0a-d184c18553aa",
     "title": "Beach and breaking waves",
-    "stream_url": "http://153.142.220.112/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://153.142.220.112/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://153.142.220.112/record/current.jpg",
     "location": {
@@ -48694,7 +48694,7 @@
   {
     "id": "74f0c2f5-378a-4c59-9d36-09fdf2e3b850",
     "title": "River and city bridges",
-    "stream_url": "http://80.66.36.54/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.66.36.54/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.66.36.54/record/current.jpg",
     "location": {
@@ -48930,7 +48930,7 @@
   {
     "id": "e53981a3-2f8e-4578-a021-77aa1d5ac70a",
     "title": "Patio seating and lawn",
-    "stream_url": "http://185.121.102.155:83/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.121.102.155:83/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.121.102.155:83/record/current.jpg",
     "location": {
@@ -48960,7 +48960,7 @@
   {
     "id": "c02d8777-8b5e-4b05-9734-8a45057291a5",
     "title": "Wooden building and patio",
-    "stream_url": "http://185.121.102.155:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.121.102.155:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.121.102.155:81/record/current.jpg",
     "location": {
@@ -49019,7 +49019,7 @@
   {
     "id": "bc0c1ccf-d001-4cf7-bfb7-04441a1b6bd4",
     "title": "Paved courtyard",
-    "stream_url": "http://185.121.102.155:82/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.121.102.155:82/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.121.102.155:82/record/current.jpg",
     "location": {
@@ -50348,7 +50348,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "nature",
@@ -50422,7 +50422,7 @@
     "title": "Picnic table beside a wooded lawn",
     "stream_url": "http://5.186.57.183:83/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/982085.jpg",
+    "preview_url": "http://5.186.57.183:83/GetImage.cgi?CH=1",
     "location": {
       "country": "Denmark",
       "country_code": "DK",
@@ -50481,7 +50481,7 @@
     "title": "Track along a wooded lawn",
     "stream_url": "http://5.186.57.183:81/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/982084.jpg",
+    "preview_url": "http://5.186.57.183:81/GetImage.cgi?CH=1",
     "location": {
       "country": "Denmark",
       "country_code": "DK",
@@ -51204,7 +51204,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "traffic",
@@ -52325,7 +52325,7 @@
       "width": 1296,
       "height": 960
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "landscape",
@@ -52805,7 +52805,7 @@
   {
     "id": "5a8d63d0-6791-40b8-9af6-6397e788af25",
     "title": "Hillside Church and Autumn Woodland",
-    "stream_url": "http://91.112.119.34:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://91.112.119.34:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://91.112.119.34:8080/record/current.jpg",
     "location": {
@@ -53137,7 +53137,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "forests",
@@ -53327,8 +53327,8 @@
   {
     "id": "b0eb9a05-9399-4d35-9c44-3bc73cc41209",
     "title": "Advertising display",
-    "stream_url": "http://162.191.146.123:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.146.123:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.146.123:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -53533,8 +53533,8 @@
   {
     "id": "d7659298-4c68-450f-835f-c8486be63a07",
     "title": "Advertising display",
-    "stream_url": "http://162.191.109.192:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.109.192:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.109.192:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -53587,9 +53587,9 @@
   {
     "id": "20894889-eb7f-4fd7-875c-3cf7686b5a99",
     "title": "Country lane and fields",
-    "stream_url": "http://80.147.147.157:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/965625.jpg",
+    "stream_url": "http://80.147.147.157:50001/record/current.jpg",
+    "stream_type": "snapshot",
+    "preview_url": "http://80.147.147.157:50001/record/current.jpg",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -53854,7 +53854,7 @@
   {
     "id": "50e55157-a90e-458f-b56b-42e302ff55cc",
     "title": "Sports field",
-    "stream_url": "http://80.245.224.153/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.245.224.153/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.245.224.153/record/current.jpg",
     "location": {
@@ -54184,8 +54184,8 @@
   {
     "id": "bf4a6eca-9878-42f4-a24a-302466836e7b",
     "title": "Advertising display",
-    "stream_url": "http://162.191.105.29:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.105.29:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.105.29:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -54391,8 +54391,8 @@
   {
     "id": "56ed6451-53e1-41c7-9515-1bec2dc6723d",
     "title": "Advertising display",
-    "stream_url": "http://162.191.224.159:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.224.159:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.224.159:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -54555,7 +54555,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "mountains",
@@ -54720,7 +54720,7 @@
   {
     "id": "cf6855b5-0421-4139-be60-8c7ecb066b78",
     "title": "Road traffic split view",
-    "stream_url": "http://86.121.159.12/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://86.121.159.12/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://86.121.159.12/record/current.jpg",
     "location": {
@@ -54750,7 +54750,7 @@
   {
     "id": "5f360670-fa12-46fb-9e06-8d8fbcd1bf2d",
     "title": "Sandy beach and sea",
-    "stream_url": "http://87.26.188.210:3000/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://87.26.188.210:3000/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://87.26.188.210:3000/record/current.jpg",
     "location": {
@@ -54830,7 +54830,7 @@
       "width": 1024,
       "height": 384
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "beaches",
@@ -54860,7 +54860,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "marinas",
@@ -55169,8 +55169,8 @@
   {
     "id": "ca1a01d1-038d-4c3c-8500-913b964d28ed",
     "title": "Advertising display",
-    "stream_url": "http://166.146.177.148:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://166.146.177.148:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://166.146.177.148:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -55256,7 +55256,7 @@
   {
     "id": "55d76678-0467-41ca-b102-aa427e101e88",
     "title": "Parking area beside buildings",
-    "stream_url": "http://119.12.32.112:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://119.12.32.112:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://119.12.32.112:8081/record/current.jpg",
     "location": {
@@ -55341,7 +55341,7 @@
   {
     "id": "dedc69d2-1b28-44f4-82e6-15b2feb8993e",
     "title": "House entrance and paved path",
-    "stream_url": "http://80.153.205.89:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.153.205.89:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.153.205.89:81/record/current.jpg",
     "location": {
@@ -55572,8 +55572,8 @@
   {
     "id": "2327fd52-0565-4f60-848f-046c669475ff",
     "title": "Advertising display",
-    "stream_url": "http://162.191.205.206:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.205.206:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.205.206:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -55686,7 +55686,7 @@
   {
     "id": "b0432ba1-7c44-443c-945e-fea77d7aca26",
     "title": "Rooftop and Bird Nest",
-    "stream_url": "http://217.86.173.126/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.86.173.126/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://217.86.173.126/record/current.jpg",
     "location": {
@@ -55820,7 +55820,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "mountains",
@@ -56002,8 +56002,8 @@
   {
     "id": "dbb06e65-71ca-4c25-9741-633d7978a600",
     "title": "Advertising display",
-    "stream_url": "http://162.191.105.153:82/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.105.153:82/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.105.153:82/record/current.jpg",
     "location": {
       "country": "United States",
@@ -56115,7 +56115,7 @@
   {
     "id": "50047a40-c393-4209-bbe5-47fb9c28abba",
     "title": "Garden trees",
-    "stream_url": "http://87.128.61.124:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://87.128.61.124:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://87.128.61.124:8081/record/current.jpg",
     "location": {
@@ -56173,7 +56173,7 @@
   {
     "id": "97a10163-c1c2-426a-996e-c26ace40a8e1",
     "title": "Gravel courtyard and hedge",
-    "stream_url": "http://87.128.61.124:8084/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://87.128.61.124:8084/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://87.128.61.124:8084/record/current.jpg",
     "location": {
@@ -56261,8 +56261,8 @@
   {
     "id": "190fd130-b2b0-4683-9955-327f02906413",
     "title": "Advertising display",
-    "stream_url": "http://162.191.222.121:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.222.121:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.222.121:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -56317,7 +56317,7 @@
   {
     "id": "58c18aba-798a-43e7-9b04-6de7a1ceec19",
     "title": "Waterfront and church",
-    "stream_url": "http://94.81.229.117:82/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://94.81.229.117:82/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://94.81.229.117:82/record/current.jpg",
     "location": {
@@ -56495,7 +56495,7 @@
   {
     "id": "0484c8d6-0cbf-4d9b-8697-5167d867389a",
     "title": "Twin-towered church and trees",
-    "stream_url": "http://5.100.32.48:8001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://5.100.32.48:8001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://5.100.32.48:8001/record/current.jpg",
     "location": {
@@ -56813,9 +56813,9 @@
   {
     "id": "b6ade1e2-3de6-4431-aa8f-0da62130722e",
     "title": "Advertising display",
-    "stream_url": "http://162.191.148.104:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/933692.jpg",
+    "stream_url": "http://162.191.148.104:81/record/current.jpg",
+    "stream_type": "snapshot",
+    "preview_url": "http://162.191.148.104:81/record/current.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -57100,7 +57100,7 @@
     "title": "Bicycle Storage and Utility Door",
     "stream_url": "http://213.108.163.244:802/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/932106.jpg",
+    "preview_url": "http://213.108.163.244:802/GetImage.cgi?CH=1",
     "location": {
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -57125,7 +57125,7 @@
   {
     "id": "faa1d5b7-89ed-4911-9542-4690381e7817",
     "title": "City Intersection and Roadside Buildings",
-    "stream_url": "http://86.121.159.16/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://86.121.159.16/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://86.121.159.16/record/current.jpg",
     "location": {
@@ -57303,8 +57303,8 @@
   {
     "id": "bdde6a97-ffe0-40f7-be0f-c6ad48d15f17",
     "title": "Construction site",
-    "stream_url": "http://62.133.72.183/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://62.133.72.183/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://62.133.72.183/record/current.jpg",
     "location": {
       "country": "Netherlands",
@@ -57350,7 +57350,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "lakes",
@@ -57438,7 +57438,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "birds"
@@ -57698,7 +57698,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "waterfront",
@@ -58033,7 +58033,7 @@
   {
     "id": "af1069e9-9f21-4b33-b174-9fb8a09cfe2d",
     "title": "Road and building views",
-    "stream_url": "http://188.27.232.88:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://188.27.232.88:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://188.27.232.88:8080/record/current.jpg",
     "location": {
@@ -58149,8 +58149,8 @@
   {
     "id": "a29de8f3-8255-4184-a9a9-73c2744391d8",
     "title": "Advertising display",
-    "stream_url": "http://162.191.160.62:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.160.62:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.160.62:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -58403,7 +58403,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "beaches",
@@ -59162,8 +59162,8 @@
   {
     "id": "ee18a73e-e8f0-4699-945b-715aaa91f9c6",
     "title": "Advertising display",
-    "stream_url": "http://162.191.10.116:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.10.116:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.10.116:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -59331,7 +59331,7 @@
   {
     "id": "6e66231f-7134-4782-8735-ad49d6dc347a",
     "title": "Town Square with Planted Walkways",
-    "stream_url": "http://193.178.137.50/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://193.178.137.50/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://193.178.137.50/record/current.jpg",
     "location": {
@@ -59379,7 +59379,7 @@
       "width": 1280,
       "height": 800
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "sea views",
@@ -59421,7 +59421,7 @@
   {
     "id": "24346154-862f-4c2d-afa0-98054645cf10",
     "title": "Work yard and equipment",
-    "stream_url": "http://2.35.32.6:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://2.35.32.6:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://2.35.32.6:81/record/current.jpg",
     "location": {
@@ -59652,7 +59652,7 @@
   {
     "id": "f845871e-5f54-447a-8f68-718a76aa5683",
     "title": "Outdoor metal stairway",
-    "stream_url": "http://87.140.50.57:82/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://87.140.50.57:82/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://87.140.50.57:82/record/current.jpg",
     "location": {
@@ -59769,7 +59769,7 @@
   {
     "id": "e2ba9278-89b9-4f1f-bf22-e4af4dcefa1b",
     "title": "Paved Driveway and Metal Gate",
-    "stream_url": "http://37.24.101.118/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://37.24.101.118/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://37.24.101.118/record/current.jpg",
     "location": {
@@ -60060,8 +60060,8 @@
   {
     "id": "2a675982-25a4-45a5-996e-dc7e0685b178",
     "title": "Advertising display",
-    "stream_url": "http://162.191.157.177:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.157.177:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.157.177:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -60087,7 +60087,7 @@
   {
     "id": "6da7ee1d-d19c-4cfd-ba13-03d5f11c41fd",
     "title": "Town square and streets",
-    "stream_url": "http://79.8.16.194/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://79.8.16.194/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://79.8.16.194/record/current.jpg",
     "location": {
@@ -60294,7 +60294,7 @@
   {
     "id": "20060d93-cf77-4cad-93a0-ab3aa67b4dd3",
     "title": "Advertising display",
-    "stream_url": "http://24.35.236.132/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://24.35.236.132/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://24.35.236.132/record/current.jpg",
     "location": {
@@ -60351,9 +60351,9 @@
   {
     "id": "bc3ac48c-2853-4966-a366-656a581ca006",
     "title": "No usable camera image",
-    "stream_url": "http://89.26.16.109/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://89.26.16.109/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/905809.jpg",
+    "preview_url": "http://89.26.16.109/record/current.jpg",
     "location": {
       "country": "Austria",
       "country_code": "AT",
@@ -60407,8 +60407,8 @@
   {
     "id": "2d7dcd86-5a6b-4285-82ad-4df20211db79",
     "title": "Advertising display",
-    "stream_url": "http://162.191.21.62:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.21.62:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.21.62:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -60464,8 +60464,8 @@
   {
     "id": "f53851ae-5a5e-40ca-bb16-c08a69ccefa9",
     "title": "Advertising display",
-    "stream_url": "http://162.191.21.62:82/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.21.62:82/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.21.62:82/record/current.jpg",
     "location": {
       "country": "United States",
@@ -60491,8 +60491,8 @@
   {
     "id": "3826bf7d-abbf-446b-b180-965561491a69",
     "title": "Advertising display",
-    "stream_url": "http://162.191.33.81:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.33.81:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.33.81:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -60805,7 +60805,7 @@
   {
     "id": "463c9de9-0ff8-40de-9dae-ab326aa7fa77",
     "title": "Water channel and weir",
-    "stream_url": "http://88.34.237.193:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://88.34.237.193:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://88.34.237.193:81/record/current.jpg",
     "location": {
@@ -60865,7 +60865,7 @@
   {
     "id": "61dac45f-ea9a-4f85-aca1-5f428ec1919b",
     "title": "Industrial street",
-    "stream_url": "http://2.115.69.178:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://2.115.69.178:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://2.115.69.178:8081/record/current.jpg",
     "location": {
@@ -60895,7 +60895,7 @@
   {
     "id": "9e76a340-c926-4c43-bff4-a8202a3833b3",
     "title": "Road beside Trees",
-    "stream_url": "http://2.115.69.178:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://2.115.69.178:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://2.115.69.178:8080/record/current.jpg",
     "location": {
@@ -60924,7 +60924,7 @@
   {
     "id": "fc0e42c0-d53e-4250-bec9-22d5646416e0",
     "title": "Two Vans in a Paved Service Yard",
-    "stream_url": "http://87.66.9.180:3000/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://87.66.9.180:3000/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://87.66.9.180:3000/record/current.jpg",
     "location": {
@@ -60983,8 +60983,8 @@
   {
     "id": "b5ae8946-6603-4ede-b0d4-c6b3fcaa8f22",
     "title": "Street with speed bump",
-    "stream_url": "http://185.139.50.106:8080/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://185.139.50.106:8080/image1",
+    "stream_type": "unknown",
     "preview_url": "http://185.139.50.106:8080/oneshotimage1?0",
     "location": {
       "country": "Italy",
@@ -61032,7 +61032,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "sport"
@@ -61099,8 +61099,8 @@
   {
     "id": "0c98a6fc-3b50-4913-86e7-3a5f2e3bb73d",
     "title": "Advertising display",
-    "stream_url": "http://162.191.207.103:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.207.103:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.207.103:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -61126,9 +61126,9 @@
   {
     "id": "5bf93f96-5fec-49b8-a078-9d88d15b2fb1",
     "title": "Obscured camera image",
-    "stream_url": "http://212.213.163.114:6001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://212.213.163.114:6001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/898931.jpg",
+    "preview_url": "http://212.213.163.114:6001/record/current.jpg",
     "location": {
       "country": "Finland",
       "country_code": "FI",
@@ -61213,7 +61213,7 @@
   {
     "id": "996e7a1e-16fe-4b70-a9b6-e73f64aec564",
     "title": "Advertising display",
-    "stream_url": "http://208.107.246.94/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://208.107.246.94/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://208.107.246.94/record/current.jpg",
     "location": {
@@ -62028,7 +62028,7 @@
   {
     "id": "fb44733d-4503-4907-ba10-47484acd56f5",
     "title": "Outdoor Yard Seen through a Wide-Angle Lens",
-    "stream_url": "http://174.90.162.206/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://174.90.162.206/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://174.90.162.206/record/current.jpg",
     "location": {
@@ -62055,7 +62055,7 @@
   {
     "id": "c175cc84-151b-45e5-a951-2d29761befa5",
     "title": "Coastal bay and village",
-    "stream_url": "http://91.214.60.211/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://91.214.60.211/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://91.214.60.211/record/current.jpg",
     "location": {
@@ -62115,7 +62115,7 @@
   {
     "id": "712c210f-23d9-46fd-bc24-50f85f28da2f",
     "title": "Stone Garden Steps and Terraced Planting",
-    "stream_url": "http://23.123.91.202:50000/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://23.123.91.202:50000/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://23.123.91.202:50000/record/current.jpg",
     "location": {
@@ -62162,7 +62162,7 @@
       "width": 1280,
       "height": 960
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "beaches",
@@ -62260,7 +62260,7 @@
   {
     "id": "64218d89-a766-4dc4-85f2-41f16fc8a45a",
     "title": "Advertising display",
-    "stream_url": "http://162.191.93.186:82/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://162.191.93.186:82/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://162.191.93.186:82/record/current.jpg",
     "location": {
@@ -62287,8 +62287,8 @@
   {
     "id": "cc6e27bf-7240-46ee-a285-faff2b3cfa1d",
     "title": "Advertising display",
-    "stream_url": "http://162.191.93.186:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.93.186:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.93.186:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -62346,8 +62346,8 @@
   {
     "id": "2435a6a0-207d-4349-9037-b9afccffc22b",
     "title": "Construction site",
-    "stream_url": "http://62.133.72.173/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://62.133.72.173/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://62.133.72.173/record/current.jpg",
     "location": {
       "country": "Netherlands",
@@ -62433,8 +62433,8 @@
   {
     "id": "9b9ff949-e885-4dad-8bb6-561f8ddf99ba",
     "title": "Advertising display",
-    "stream_url": "http://162.191.117.154:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.117.154:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.117.154:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -62460,8 +62460,8 @@
   {
     "id": "530be504-83af-4ec0-a073-f69a2ed61359",
     "title": "Advertising display",
-    "stream_url": "http://162.191.117.154:82/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.117.154:82/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.117.154:82/record/current.jpg",
     "location": {
       "country": "United States",
@@ -62487,7 +62487,7 @@
   {
     "id": "02968cfd-d586-4e6a-b72c-83a491f4c4a4",
     "title": "Forested hillside and ski run",
-    "stream_url": "http://80.151.137.153/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.151.137.153/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.151.137.153/record/current.jpg",
     "location": {
@@ -62548,7 +62548,7 @@
   {
     "id": "3b805462-ac60-4d15-9572-2d36ed040862",
     "title": "Beach umbrellas and sea",
-    "stream_url": "http://79.10.24.158/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://79.10.24.158/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://79.10.24.158/record/current.jpg",
     "location": {
@@ -62634,7 +62634,7 @@
   {
     "id": "f71dbed8-6480-4a5c-a17a-fd119372699f",
     "title": "Water channel and metal grating",
-    "stream_url": "http://80.152.149.140:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.152.149.140:50001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.152.149.140:50001/record/current.jpg",
     "location": {
@@ -62806,7 +62806,7 @@
   {
     "id": "a5c90bf2-27e1-4843-9d4a-89d5b3c7052d",
     "title": "La Verna Sanctuary Terrace",
-    "stream_url": "http://185.37.205.121/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.37.205.121/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.37.205.121/record/current.jpg",
     "location": {
@@ -62867,8 +62867,8 @@
   {
     "id": "4ac77e35-9908-44f3-81b9-85175012b726",
     "title": "Advertising display",
-    "stream_url": "http://166.141.236.121:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://166.141.236.121:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://166.141.236.121:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -63382,7 +63382,7 @@
   {
     "id": "4c00be46-b8b6-48bf-90bd-b39381b13f6f",
     "title": "Town Buildings beneath Mountains",
-    "stream_url": "http://106.157.4.56/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://106.157.4.56/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://106.157.4.56/record/current.jpg",
     "location": {
@@ -63523,7 +63523,7 @@
   {
     "id": "22d8cadf-9faf-4620-88a3-2664f18201ba",
     "title": "Mountain peaks and valley",
-    "stream_url": "http://185.51.139.42:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.51.139.42:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.51.139.42:8080/record/current.jpg",
     "location": {
@@ -63618,7 +63618,7 @@
     "title": "Tiled terrace and garden",
     "stream_url": "http://82.64.77.27:8080/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/887421.jpg",
+    "preview_url": "http://82.64.77.27:8080/GetImage.cgi?CH=1",
     "location": {
       "country": "France",
       "country_code": "FR",
@@ -63754,7 +63754,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "beaches",
@@ -63825,9 +63825,9 @@
   {
     "id": "98493dc0-cdcd-46cd-a4fb-0c1304cd1ab4",
     "title": "Advertising display",
-    "stream_url": "http://166.252.227.219:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/886915.jpg",
+    "stream_url": "http://166.252.227.219:81/record/current.jpg",
+    "stream_type": "snapshot",
+    "preview_url": "http://166.252.227.219:81/record/current.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -63884,7 +63884,7 @@
   {
     "id": "f9923df6-e927-4dac-8754-1d2290077c68",
     "title": "Historic town street",
-    "stream_url": "http://82.77.203.219:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://82.77.203.219:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://82.77.203.219:8080/record/current.jpg",
     "location": {
@@ -64444,7 +64444,7 @@
   {
     "id": "f4b3430d-de79-4543-8a84-75e51a1e94b2",
     "title": "Coastal hillside town",
-    "stream_url": "http://188.11.35.193/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://188.11.35.193/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://188.11.35.193/record/current.jpg",
     "location": {
@@ -64475,8 +64475,8 @@
   {
     "id": "5c1e835f-0a2f-4479-9ae7-91257e1fa079",
     "title": "Pavement close-up",
-    "stream_url": "http://88.212.33.173:8001/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://88.212.33.173:8001/image1",
+    "stream_type": "unknown",
     "preview_url": "http://88.212.33.173:8001/oneshotimage1?0",
     "location": {
       "country": "Slovakia",
@@ -64561,7 +64561,7 @@
   {
     "id": "8b0be7d0-7386-4bc2-8c12-7157fd2879e7",
     "title": "Water channel split view",
-    "stream_url": "http://93.241.243.144:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://93.241.243.144:50001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://93.241.243.144:50001/record/current.jpg",
     "location": {
@@ -64590,7 +64590,7 @@
   {
     "id": "7ae870bb-8be7-40f0-af94-a4ab96bf6799",
     "title": "Park steps and paths",
-    "stream_url": "http://82.76.133.139/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://82.76.133.139/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://82.76.133.139/record/current.jpg",
     "location": {
@@ -64680,7 +64680,7 @@
     "title": "Shop Shelves and Packaged Merchandise",
     "stream_url": "http://5.140.165.117/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/883821.jpg",
+    "preview_url": "http://5.140.165.117/GetImage.cgi?CH=1",
     "location": {
       "country": "Russian Federation",
       "country_code": "RU",
@@ -64846,7 +64846,7 @@
   {
     "id": "5bf68e24-975a-47b6-ba29-e9f3ef4380fd",
     "title": "Grassy Clearing and Wooded Hills",
-    "stream_url": "http://80.83.62.89/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.83.62.89/cgi-bin/faststream.jpg?stream=full&fps=5",
     "stream_type": "mjpeg",
     "preview_url": "http://80.83.62.89/record/current.jpg",
     "location": {
@@ -64877,7 +64877,7 @@
   {
     "id": "78752739-fc2b-4225-871d-12f787e4498f",
     "title": "Mountain and forest panorama",
-    "stream_url": "http://185.196.176.86:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.196.176.86:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.196.176.86:8080/record/current.jpg",
     "location": {
@@ -65141,7 +65141,7 @@
   {
     "id": "8a61eca6-e692-49db-a58e-aada1d76878e",
     "title": "Autumn woodland and distant town panorama",
-    "stream_url": "http://217.73.149.58/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.73.149.58/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://217.73.149.58/record/current.jpg",
     "location": {
@@ -65199,7 +65199,7 @@
   {
     "id": "36b53858-dfd2-4b72-98f2-7628233d1d1f",
     "title": "River and footbridge",
-    "stream_url": "http://87.140.50.57:83/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://87.140.50.57:83/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://87.140.50.57:83/record/current.jpg",
     "location": {
@@ -65306,7 +65306,7 @@
       "width": 800,
       "height": 450
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "architecture",
@@ -65717,7 +65717,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "sea views",
@@ -65729,8 +65729,8 @@
   {
     "id": "bc3cff3f-ed5d-4d20-bd42-946c6a508720",
     "title": "Mountain village buildings",
-    "stream_url": "http://213.221.146.11:8080/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://213.221.146.11:8080/image1",
+    "stream_type": "unknown",
     "preview_url": "http://213.221.146.11:8080/oneshotimage1?0",
     "location": {
       "country": "Switzerland",
@@ -65846,7 +65846,7 @@
   {
     "id": "3dd3961e-1361-4c3a-a0be-df5f18e5eb9b",
     "title": "Garden with mature trees",
-    "stream_url": "http://217.91.112.4:90/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.91.112.4:90/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://217.91.112.4:90/record/current.jpg",
     "location": {
@@ -66046,8 +66046,8 @@
   {
     "id": "213a69db-52c2-43ac-b4fb-4dc65c93f950",
     "title": "Advertising display",
-    "stream_url": "http://162.191.93.192:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://162.191.93.192:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://162.191.93.192:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -66132,7 +66132,7 @@
   {
     "id": "b05d6239-df50-4e78-ac21-ae4b7f7944d2",
     "title": "Outdoor equipment beside grass",
-    "stream_url": "http://93.241.210.173:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://93.241.210.173:50001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://93.241.210.173:50001/record/current.jpg",
     "location": {
@@ -66247,7 +66247,7 @@
   {
     "id": "aa766dc3-513b-4529-a397-14da7e133a7c",
     "title": "Airport apron",
-    "stream_url": "http://109.90.107.157/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://109.90.107.157/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://109.90.107.157/record/current.jpg",
     "location": {
@@ -66420,7 +66420,7 @@
   {
     "id": "002263e8-bd38-4583-b166-27f882a36486",
     "title": "Open Grassy Field",
-    "stream_url": "http://122.252.152.146/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://122.252.152.146/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://122.252.152.146/record/current.jpg",
     "location": {
@@ -66854,8 +66854,8 @@
   {
     "id": "f20a10ad-c41a-4932-b310-3af1408e7a09",
     "title": "Two Views of Ground and Vegetation",
-    "stream_url": "http://93.240.95.111:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://93.240.95.111:50001/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://93.240.95.111:50001/record/current.jpg",
     "location": {
       "country": "Germany",
@@ -67174,8 +67174,8 @@
   {
     "id": "3fa95e97-f30e-49f0-a2cf-3c0fa2669d93",
     "title": "Covered walkway with potted plants",
-    "stream_url": "http://92.154.0.63:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://92.154.0.63:1024/image1",
+    "stream_type": "unknown",
     "preview_url": "http://92.154.0.63:1024/oneshotimage1?0",
     "location": {
       "country": "France",
@@ -67442,7 +67442,7 @@
   {
     "id": "b26d9b06-9201-45e7-8e4c-4e29fec190f5",
     "title": "Rocky stream and footbridge",
-    "stream_url": "http://2.35.32.6:82/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://2.35.32.6:82/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://2.35.32.6:82/record/current.jpg",
     "location": {
@@ -67565,7 +67565,7 @@
   {
     "id": "572458ef-0413-4a43-8d5c-128b3ec5d35f",
     "title": "Split Views of a Road and Building Entrance",
-    "stream_url": "http://174.90.160.212/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://174.90.160.212/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://174.90.160.212/record/current.jpg",
     "location": {
@@ -67681,7 +67681,7 @@
   {
     "id": "33a9dee0-714a-49e1-acfd-2183bef93b9f",
     "title": "Indoor Material Piles in Visible and Thermal Views",
-    "stream_url": "http://194.243.131.194:8001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://194.243.131.194:8001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://194.243.131.194:8001/record/current.jpg",
     "location": {
@@ -67769,7 +67769,7 @@
   {
     "id": "dec47205-65e4-4004-a3b8-f1b247edeb17",
     "title": "Advertising display",
-    "stream_url": "http://72.24.198.170/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://72.24.198.170/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://72.24.198.170/record/current.jpg",
     "location": {
@@ -67884,7 +67884,7 @@
   {
     "id": "ab671cee-4904-43f5-84c9-9b6c2feeb211",
     "title": "Two Views of a Garden and Cultivated Plots",
-    "stream_url": "http://180.62.168.143:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://180.62.168.143:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://180.62.168.143:8081/record/current.jpg",
     "location": {
@@ -67913,7 +67913,7 @@
   {
     "id": "950aac2f-5c2e-495d-a6db-778cb83859eb",
     "title": "Terrace beside a lawn",
-    "stream_url": "http://188.12.181.140:82/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://188.12.181.140:82/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://188.12.181.140:82/record/current.jpg",
     "location": {
@@ -67974,7 +67974,7 @@
   {
     "id": "9e88ef9c-885e-4660-a610-d44c68f38de6",
     "title": "Building and garden trees",
-    "stream_url": "http://188.12.181.140:88/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://188.12.181.140:88/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://188.12.181.140:88/record/current.jpg",
     "location": {
@@ -68004,8 +68004,8 @@
   {
     "id": "37d387ce-1280-40ec-84d1-1f05e6ee561d",
     "title": "Advertising display",
-    "stream_url": "http://166.141.236.127:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://166.141.236.127:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://166.141.236.127:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -68031,7 +68031,7 @@
   {
     "id": "e13baa34-8058-40e1-9620-09db28962d2a",
     "title": "Garden paths and lawn",
-    "stream_url": "http://87.128.61.124:8082/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://87.128.61.124:8082/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://87.128.61.124:8082/record/current.jpg",
     "location": {
@@ -68091,7 +68091,7 @@
   {
     "id": "d566ee2c-ffd1-4e6d-b823-b389896f89fa",
     "title": "Outdoor equipment and rocky hillside",
-    "stream_url": "http://185.211.73.105:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.211.73.105:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.211.73.105:81/record/current.jpg",
     "location": {
@@ -68211,7 +68211,7 @@
   {
     "id": "893edc52-3aea-41a6-8bfb-8f7a83fe08db",
     "title": "Advertising display",
-    "stream_url": "http://166.141.236.88:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://166.141.236.88:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://166.141.236.88:81/record/current.jpg",
     "location": {
@@ -68238,7 +68238,7 @@
   {
     "id": "7cb0582e-d9cd-4032-adff-58700051f6b9",
     "title": "Four Views of a Paved Roadside Area",
-    "stream_url": "http://173.46.2.93/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://173.46.2.93/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://173.46.2.93/record/current.jpg",
     "location": {
@@ -68298,9 +68298,9 @@
   {
     "id": "f6647ee0-a415-4497-8101-12ecf1155407",
     "title": "Paved Footpath through Woodland",
-    "stream_url": "http://125.227.216.86/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/857774.jpg",
+    "stream_url": "http://125.227.216.86/record/current.jpg",
+    "stream_type": "snapshot",
+    "preview_url": "http://125.227.216.86/record/current.jpg",
     "location": {
       "country": "Taiwan, Province Of",
       "country_code": "TW",
@@ -68328,7 +68328,7 @@
   {
     "id": "b226156b-97b4-41b9-bc90-f65bb5193e87",
     "title": "Harbour and pier",
-    "stream_url": "http://217.7.227.83:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.7.227.83:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://217.7.227.83:8080/record/current.jpg",
     "location": {
@@ -68739,7 +68739,7 @@
   {
     "id": "92fb85d9-7656-48ff-a9a5-2ae2509f4ca0",
     "title": "Forested hills and distant countryside",
-    "stream_url": "http://217.61.233.16:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.61.233.16:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://217.61.233.16:81/record/current.jpg",
     "location": {
@@ -68980,8 +68980,8 @@
   {
     "id": "6ce030fd-25ee-486b-a311-da471d363bb6",
     "title": "Advertising display",
-    "stream_url": "http://166.169.175.193:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://166.169.175.193:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://166.169.175.193:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -69036,7 +69036,7 @@
   {
     "id": "7e18393d-1641-4a67-90cf-819ea3e59ac4",
     "title": "Building entrance and paved courtyard",
-    "stream_url": "http://213.142.173.187/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://213.142.173.187/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://213.142.173.187/record/current.jpg",
     "location": {
@@ -69181,7 +69181,7 @@
   {
     "id": "87c4e5c4-ede4-4292-af09-72eea2a41955",
     "title": "Outdoor sports pitch",
-    "stream_url": "http://92.221.251.178/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://92.221.251.178/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://92.221.251.178/record/current.jpg",
     "location": {
@@ -69363,7 +69363,7 @@
   {
     "id": "a01c1da7-152c-42d9-8e76-cb08b47abb69",
     "title": "Water Channel beside a Grassy Field",
-    "stream_url": "http://213.3.20.173:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://213.3.20.173:50001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://213.3.20.173:50001/record/current.jpg",
     "location": {
@@ -69512,7 +69512,7 @@
   {
     "id": "54348e8b-92e8-44b6-a3d7-776d09a8ff96",
     "title": "Mountain resort terrace",
-    "stream_url": "http://217.76.163.150/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.76.163.150/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://217.76.163.150/record/current.jpg",
     "location": {
@@ -69829,8 +69829,8 @@
   {
     "id": "49ffd004-4fc3-4e2c-84f1-7f4540f65588",
     "title": "Advertising display",
-    "stream_url": "http://166.141.236.119:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://166.141.236.119:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://166.141.236.119:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -69961,7 +69961,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "rivers",
@@ -70022,7 +70022,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "mountains",
@@ -70331,7 +70331,7 @@
   {
     "id": "27a58fdc-2f0f-4529-b940-45a7f8ef41d5",
     "title": "Town Square and Surrounding Buildings",
-    "stream_url": "http://80.152.178.57:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.152.178.57:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.152.178.57:8080/record/current.jpg",
     "location": {
@@ -70446,7 +70446,7 @@
   {
     "id": "de20c4af-629d-4ad4-a0ac-f834b807a7b1",
     "title": "Paved Driveway and Entrance Gate",
-    "stream_url": "http://77.108.0.46:8083/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.108.0.46:8083/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.108.0.46:8083/record/current.jpg",
     "location": {
@@ -70725,7 +70725,7 @@
       "width": 3840,
       "height": 2160
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "city views",
@@ -70934,8 +70934,8 @@
   {
     "id": "c8a6ae32-efbe-48ab-9cbc-7670068551fe",
     "title": "Marina with Rows of Moored Motorboats",
-    "stream_url": "http://50.251.97.18/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://50.251.97.18/image1",
+    "stream_type": "mjpeg",
     "preview_url": "http://50.251.97.18/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -70992,7 +70992,7 @@
   {
     "id": "81ce9d0a-9b94-4c6f-89ea-58fcc4242a52",
     "title": "Hillside village and fields",
-    "stream_url": "http://5.206.203.6/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://5.206.203.6/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://5.206.203.6/record/current.jpg",
     "location": {
@@ -71078,7 +71078,7 @@
   {
     "id": "73b4f986-e0f6-4890-9901-6b69d241434d",
     "title": "Seafront terrace with stacked chairs",
-    "stream_url": "http://77.89.48.16:8888/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.89.48.16:8888/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.89.48.16:8888/record/current.jpg",
     "location": {
@@ -71477,8 +71477,8 @@
   {
     "id": "81e204c1-2ae4-4730-8109-f28b7c5df23b",
     "title": "Rural road and hillside",
-    "stream_url": "http://93.240.63.105:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://93.240.63.105:50001/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://93.240.63.105:50001/record/current.jpg",
     "location": {
       "country": "Germany",
@@ -71937,7 +71937,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "rivers",
@@ -72240,9 +72240,9 @@
   {
     "id": "ba5120e7-3677-4c12-9dad-7a6b3ededc5c",
     "title": "Village trees and church tower",
-    "stream_url": "http://90.152.194.58:89/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://90.152.194.58:89/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/811472.jpg",
+    "preview_url": "http://90.152.194.58:89/record/current.jpg",
     "location": {
       "country": "Austria",
       "country_code": "AT",
@@ -72328,7 +72328,7 @@
   {
     "id": "13ec350f-ca34-4c25-85e7-54e5dc9fb835",
     "title": "Mountain hillside and road",
-    "stream_url": "http://88.149.251.51:8082/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://88.149.251.51:8082/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://88.149.251.51:8082/record/current.jpg",
     "location": {
@@ -72389,8 +72389,8 @@
   {
     "id": "8f3c9a1a-354b-4290-978f-ff8194615da7",
     "title": "Building",
-    "stream_url": "http://107.241.236.48:8082/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://107.241.236.48:8082/image1",
+    "stream_type": "mjpeg",
     "preview_url": "http://107.241.236.48:8082/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -72647,8 +72647,8 @@
   {
     "id": "be9ce163-59f0-4815-bb50-d91e707cc34b",
     "title": "Advertising display",
-    "stream_url": "http://166.166.74.19:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://166.166.74.19:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://166.166.74.19:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -72704,8 +72704,8 @@
   {
     "id": "91151522-9840-418c-ac21-8802f07d4745",
     "title": "Advertising display",
-    "stream_url": "http://173.247.26.11:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://173.247.26.11:81/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://173.247.26.11:81/record/current.jpg",
     "location": {
       "country": "United States",
@@ -72731,7 +72731,7 @@
   {
     "id": "24c642b3-ec65-4efe-86e3-c6bf575bbbc3",
     "title": "Utility building beside a field",
-    "stream_url": "http://87.138.88.10:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://87.138.88.10:50001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://87.138.88.10:50001/record/current.jpg",
     "location": {
@@ -72965,7 +72965,7 @@
   {
     "id": "e44e496e-1c50-4528-b3b4-6ebc6244272c",
     "title": "Urban intersection",
-    "stream_url": "http://82.76.145.217/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://82.76.145.217/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://82.76.145.217/record/current.jpg",
     "location": {
@@ -73146,8 +73146,8 @@
   {
     "id": "c8de3db5-e69e-4efb-871a-6299185a9d1c",
     "title": "Water channel control structure",
-    "stream_url": "http://93.240.17.189:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://93.240.17.189:50001/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://93.240.17.189:50001/record/current.jpg",
     "location": {
       "country": "Germany",
@@ -73390,7 +73390,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "pedestrian areas"
@@ -73486,7 +73486,7 @@
   {
     "id": "f08ace96-253d-4de8-9946-47d380b25805",
     "title": "Garden entrance gate",
-    "stream_url": "http://188.21.16.1:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://188.21.16.1:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://188.21.16.1:81/record/current.jpg",
     "location": {
@@ -73592,7 +73592,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "city views",
@@ -73744,7 +73744,7 @@
   {
     "id": "02ea4588-7dfc-465f-8174-e0e569105da9",
     "title": "Town Buildings and Tree-Lined Street",
-    "stream_url": "http://46.44.199.162/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://46.44.199.162/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://46.44.199.162/record/current.jpg",
     "location": {
@@ -74003,9 +74003,9 @@
   {
     "id": "f26cbb78-7e5a-4229-ab47-519a1601c0be",
     "title": "Divided Highway and Exit Lanes",
-    "stream_url": "http://24.35.236.131/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://24.35.236.131/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/799280.jpg",
+    "preview_url": "http://24.35.236.131/record/current.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -74108,7 +74108,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "forests",
@@ -74151,7 +74151,7 @@
   {
     "id": "3c494811-8788-4b16-85d8-e7bab7a0f804",
     "title": "Advertising display",
-    "stream_url": "http://166.141.236.122:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://166.141.236.122:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://166.141.236.122:81/record/current.jpg",
     "location": {
@@ -74495,7 +74495,7 @@
   {
     "id": "5ecac4f8-12a5-4bf8-a975-2cc95cd3cf36",
     "title": "Grassy grounds and trees",
-    "stream_url": "http://193.2.255.19:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://193.2.255.19:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://193.2.255.19:8081/record/current.jpg",
     "location": {
@@ -74586,7 +74586,7 @@
     "title": "Rural fields and gardens",
     "stream_url": "http://213.108.163.244:800/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/790781.jpg",
+    "preview_url": "http://213.108.163.244:800/GetImage.cgi?CH=1",
     "location": {
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -74616,7 +74616,7 @@
     "title": "Rural fields and gardens",
     "stream_url": "http://213.108.163.244:801/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/790780.jpg",
+    "preview_url": "http://213.108.163.244:801/GetImage.cgi?CH=1",
     "location": {
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -74703,7 +74703,7 @@
   {
     "id": "f579c9ef-b304-49c7-9c97-f8dfda3d5cac",
     "title": "Lake and mountain peaks",
-    "stream_url": "http://213.3.5.199/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://213.3.5.199/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://213.3.5.199/record/current.jpg",
     "location": {
@@ -75260,7 +75260,7 @@
   {
     "id": "e593c0b7-fd56-4fe7-a0f5-b2e373889dc0",
     "title": "Sailboats and Floating Piers in a Marina",
-    "stream_url": "http://114.156.129.154/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://114.156.129.154/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://114.156.129.154/record/current.jpg",
     "location": {
@@ -75544,7 +75544,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "city views",
@@ -75613,9 +75613,9 @@
   {
     "id": "0a4d7548-af23-4cf0-bdb5-426dae06da09",
     "title": "Divided Highway and Frontage Road",
-    "stream_url": "http://50.246.145.122/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://50.246.145.122/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/757737.jpg",
+    "preview_url": "http://50.246.145.122/record/current.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -75675,7 +75675,7 @@
   {
     "id": "c5f6d70d-2769-4de2-955a-8b41a746c2a5",
     "title": "Field Paths and Open Countryside",
-    "stream_url": "http://80.151.177.103:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.151.177.103:50001/cgi-bin/faststream.jpg?stream=full&fps=5",
     "stream_type": "mjpeg",
     "preview_url": "http://80.151.177.103:50001/record/current.jpg",
     "location": {
@@ -76063,7 +76063,7 @@
   {
     "id": "e48496ee-f317-4e5c-a0e8-6d69c5dc0bce",
     "title": "Multiple views of a water channel",
-    "stream_url": "http://85.206.177.87:8083/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://85.206.177.87:8083/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://85.206.177.87:8083/record/current.jpg",
     "location": {
@@ -76474,7 +76474,7 @@
   {
     "id": "59a68320-0308-4763-af1d-614c1e9962ae",
     "title": "Garage entrance and yard",
-    "stream_url": "http://77.108.0.46:8082/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.108.0.46:8082/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.108.0.46:8082/record/current.jpg",
     "location": {
@@ -76503,7 +76503,7 @@
   {
     "id": "2ce80bd5-2f59-4a46-a1f9-daff22e49576",
     "title": "Workshop exterior and paved yard",
-    "stream_url": "http://77.108.0.46:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.108.0.46:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.108.0.46:8081/record/current.jpg",
     "location": {
@@ -76550,7 +76550,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "resorts",
@@ -77041,7 +77041,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "airports",
@@ -77538,7 +77538,7 @@
       "width": 1280,
       "height": 960
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "marinas",
@@ -78399,7 +78399,7 @@
   {
     "id": "3cd90188-e21a-496e-a5f5-2060896fa8b8",
     "title": "Highway view with image artifacts",
-    "stream_url": "http://72.24.198.173/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://72.24.198.173/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://72.24.198.173/record/current.jpg",
     "location": {
@@ -78518,7 +78518,7 @@
     "title": "Ski slope in summer",
     "stream_url": "http://213.226.239.152/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/699512.jpg",
+    "preview_url": "http://213.226.239.152/GetImage.cgi?CH=1",
     "location": {
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -78579,7 +78579,7 @@
     "title": "Coastal car park and palm trees",
     "stream_url": "http://60.248.31.214/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/699115.jpg",
+    "preview_url": "http://60.248.31.214/GetImage.cgi?CH=1",
     "location": {
       "country": "Taiwan, Province Of ",
       "country_code": "TW",
@@ -78888,7 +78888,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "beaches",
@@ -79035,7 +79035,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "bays",
@@ -79892,7 +79892,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "rivers",
@@ -80070,7 +80070,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "roads",
@@ -80100,7 +80100,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "trains",
@@ -81315,7 +81315,7 @@
   {
     "id": "2a330257-83bd-497a-ae32-a1f23a68383f",
     "title": "Sailboat Masts and Marina Lights",
-    "stream_url": "http://62.214.4.36/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://62.214.4.36/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://62.214.4.36/record/current.jpg",
     "location": {
@@ -81346,7 +81346,7 @@
   {
     "id": "cfdf41d9-c902-4cb1-92cd-07b5b334611f",
     "title": "Marina pontoons",
-    "stream_url": "http://81.228.44.82:5000/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://81.228.44.82:5000/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://81.228.44.82:5000/record/current.jpg",
     "location": {
@@ -81466,7 +81466,7 @@
   {
     "id": "28cf671a-e89f-496e-b126-a4b5b2daf82f",
     "title": "City rooftops",
-    "stream_url": "http://31.47.87.165/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://31.47.87.165/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://31.47.87.165/record/current.jpg",
     "location": {
@@ -81788,7 +81788,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "historic sites",
@@ -81861,7 +81861,7 @@
   {
     "id": "4201dbec-9557-4ae2-8888-1fc062f5f2e2",
     "title": "Mountain village road",
-    "stream_url": "http://80.123.207.90/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.123.207.90/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.123.207.90/record/current.jpg",
     "location": {
@@ -81892,7 +81892,7 @@
   {
     "id": "3f30e6fe-696e-4f07-9933-bd8ae298697e",
     "title": "Village square and church",
-    "stream_url": "http://153.92.113.67:8888/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://153.92.113.67:8888/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://153.92.113.67:8888/record/current.jpg",
     "location": {
@@ -81923,7 +81923,7 @@
   {
     "id": "4671e3f1-f5fe-4322-89c7-0fc558de6aa7",
     "title": "Outdoor race track",
-    "stream_url": "http://213.154.234.197/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://213.154.234.197/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://213.154.234.197/record/current.jpg",
     "location": {
@@ -81981,7 +81981,7 @@
   {
     "id": "f579bfbb-8741-49b8-9c19-5cc45bc8df0d",
     "title": "Water channel grating",
-    "stream_url": "http://80.147.119.158:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.147.119.158:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.147.119.158:81/record/current.jpg",
     "location": {
@@ -82008,7 +82008,7 @@
   {
     "id": "496347cb-4dae-471e-915e-540300c44d7f",
     "title": "Mountain pass above a cloud-filled valley",
-    "stream_url": "http://88.149.251.51/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://88.149.251.51/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://88.149.251.51/record/current.jpg",
     "location": {
@@ -82069,7 +82069,7 @@
   {
     "id": "67f11880-817f-404d-b42f-bc9816223d41",
     "title": "Autumn Trees and Rolling Countryside",
-    "stream_url": "http://62.146.131.236/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://62.146.131.236/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://62.146.131.236/record/current.jpg",
     "location": {
@@ -82100,7 +82100,7 @@
   {
     "id": "824463d4-5c9e-448e-b1ea-241b2ea8ae5b",
     "title": "Commercial building exterior",
-    "stream_url": "http://82.78.92.4/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://82.78.92.4/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://82.78.92.4/record/current.jpg",
     "location": {
@@ -82129,7 +82129,7 @@
   {
     "id": "dfd84637-0820-4713-bef3-ac7f11d5152e",
     "title": "City skyline",
-    "stream_url": "http://128.176.148.162/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://128.176.148.162/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://128.176.148.162/record/current.jpg",
     "location": {
@@ -82216,7 +82216,7 @@
   {
     "id": "9292b164-b1ca-4ec2-a959-d3c18fe8a1d9",
     "title": "Water control gates and machinery",
-    "stream_url": "http://77.242.135.139:8082/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.242.135.139:8082/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.242.135.139:8082/record/current.jpg",
     "location": {
@@ -82243,7 +82243,7 @@
   {
     "id": "37f31a5c-bc4e-435d-a9aa-1de55c8532c0",
     "title": "Water control equipment",
-    "stream_url": "http://77.242.135.139:8084/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.242.135.139:8084/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.242.135.139:8084/record/current.jpg",
     "location": {
@@ -82327,7 +82327,7 @@
   {
     "id": "002d6c68-adb6-4431-9856-ae162549fd9a",
     "title": "Highway Median and Distant Overpass",
-    "stream_url": "http://50.246.145.124/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://50.246.145.124/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://50.246.145.124/record/current.jpg",
     "location": {
@@ -82389,7 +82389,7 @@
   {
     "id": "17759102-3279-4584-8258-2a9b82ec8a9c",
     "title": "Town Street and Pedestrian Crossing",
-    "stream_url": "http://82.78.93.16/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://82.78.93.16/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://82.78.93.16/record/current.jpg",
     "location": {
@@ -82418,7 +82418,7 @@
   {
     "id": "6c36365d-5320-41b4-9241-b59e5b91dbb9",
     "title": "Park grounds and paths",
-    "stream_url": "http://62.2.92.234/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://62.2.92.234/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://62.2.92.234/record/current.jpg",
     "location": {
@@ -82448,7 +82448,7 @@
   {
     "id": "e6ddc500-9175-4858-be65-7655070fd074",
     "title": "Village rooftops and church",
-    "stream_url": "http://188.21.130.123/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://188.21.130.123/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://188.21.130.123/record/current.jpg",
     "location": {
@@ -82509,7 +82509,7 @@
   {
     "id": "49ef87d6-156d-42ac-93dd-7284a7f510b6",
     "title": "Multiple Views of Parked Vehicles",
-    "stream_url": "http://216.115.192.5/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://216.115.192.5/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://216.115.192.5/record/current.jpg",
     "location": {
@@ -82538,9 +82538,9 @@
   {
     "id": "cfff628f-ea0e-40a7-a193-4e4a2def1d1b",
     "title": "No video signal",
-    "stream_url": "http://95.97.10.38:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/635958.jpg",
+    "stream_url": "http://95.97.10.38:8080/record/current.jpg",
+    "stream_type": "snapshot",
+    "preview_url": "http://95.97.10.38:8080/record/current.jpg",
     "location": {
       "country": "Netherlands",
       "country_code": "NL",
@@ -82622,7 +82622,7 @@
   {
     "id": "641c0a67-d62c-45d8-a09b-24baa8198921",
     "title": "Urban roundabout",
-    "stream_url": "http://86.127.212.219/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://86.127.212.219/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://86.127.212.219/record/current.jpg",
     "location": {
@@ -82709,7 +82709,7 @@
   {
     "id": "f3c9226f-c10c-4a09-8730-4021ff22bc20",
     "title": "City square and church",
-    "stream_url": "http://86.127.212.113/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://86.127.212.113/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://86.127.212.113/record/current.jpg",
     "location": {
@@ -82740,7 +82740,7 @@
   {
     "id": "f2709ec4-ea2a-415c-a8f6-5eab06d5e495",
     "title": "Mountain lake and campsite",
-    "stream_url": "http://213.193.106.62:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://213.193.106.62:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://213.193.106.62:8080/record/current.jpg",
     "location": {
@@ -82771,9 +82771,9 @@
   {
     "id": "0fe6f1a5-3c54-4693-8426-0f4566bbe8c8",
     "title": "Indistinct monochrome camera views",
-    "stream_url": "http://185.152.148.132:8084/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.152.148.132:8084/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/635294.jpg",
+    "preview_url": "http://185.152.148.132:8084/record/current.jpg",
     "location": {
       "country": "Italy",
       "country_code": "IT",
@@ -82829,7 +82829,7 @@
   {
     "id": "847ef53a-5da3-4593-8a06-2e4a6597cde2",
     "title": "Building wall and trees",
-    "stream_url": "http://80.11.104.64:90/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.11.104.64:90/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.11.104.64:90/record/current.jpg",
     "location": {
@@ -82914,7 +82914,7 @@
   {
     "id": "2bb3c2ac-8843-4654-b340-06f3a03d2ba3",
     "title": "Water channel and control structure",
-    "stream_url": "http://185.152.148.132:8082/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.152.148.132:8082/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.152.148.132:8082/record/current.jpg",
     "location": {
@@ -82941,7 +82941,7 @@
   {
     "id": "461a8da3-9a8a-47b4-9ccf-574e83f21a74",
     "title": "Beach and seafront",
-    "stream_url": "http://31.3.189.179:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://31.3.189.179:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://31.3.189.179:8081/record/current.jpg",
     "location": {
@@ -82971,7 +82971,7 @@
   {
     "id": "a95b98f1-9fda-4965-b571-6f6369501bee",
     "title": "Vehicle workshop interior",
-    "stream_url": "http://2.234.120.231:91/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://2.234.120.231:91/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://2.234.120.231:91/record/current.jpg",
     "location": {
@@ -83029,7 +83029,7 @@
   {
     "id": "f041143c-30d6-4471-85ae-aea2b1b2ba42",
     "title": "Building wall and hedge",
-    "stream_url": "http://185.5.196.54:90/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.5.196.54:90/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.5.196.54:90/record/current.jpg",
     "location": {
@@ -83058,7 +83058,7 @@
   {
     "id": "1d709dac-682e-4a68-b1d8-83b5abad5724",
     "title": "Water channel",
-    "stream_url": "http://217.86.134.122:91/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.86.134.122:91/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://217.86.134.122:91/record/current.jpg",
     "location": {
@@ -83103,7 +83103,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "boats",
@@ -83117,9 +83117,9 @@
   {
     "id": "0cdb2af4-d352-43f9-83c7-a9591c1d3448",
     "title": "Village buildings and hills",
-    "stream_url": "http://188.20.58.67/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://188.20.58.67/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/634396.jpg",
+    "preview_url": "http://188.20.58.67/record/current.jpg",
     "location": {
       "country": "Austria",
       "country_code": "AT",
@@ -83147,7 +83147,7 @@
   {
     "id": "08b3b947-7617-4065-95f5-bb2b48deef4c",
     "title": "Driveway and building entrance",
-    "stream_url": "http://193.253.238.50:8001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://193.253.238.50:8001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://193.253.238.50:8001/record/current.jpg",
     "location": {
@@ -83176,7 +83176,7 @@
   {
     "id": "a21b5bb6-5b20-4e98-92c8-5ca54acc2ce9",
     "title": "Industrial equipment views",
-    "stream_url": "http://77.242.135.139:8083/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.242.135.139:8083/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.242.135.139:8083/record/current.jpg",
     "location": {
@@ -83259,7 +83259,7 @@
   {
     "id": "f800501f-77f8-409a-bbbc-5a4d6cdc74d7",
     "title": "Fisheye view of a road and roadside buildings",
-    "stream_url": "http://216.115.192.4/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://216.115.192.4/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://216.115.192.4/record/current.jpg",
     "location": {
@@ -83289,7 +83289,7 @@
   {
     "id": "64d54945-dfb5-410f-b999-10388b6ebd63",
     "title": "City harbour and suspension bridge",
-    "stream_url": "http://194.94.76.131/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://194.94.76.131/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://194.94.76.131/record/current.jpg",
     "location": {
@@ -83350,7 +83350,7 @@
   {
     "id": "c3bd82f5-2cf7-4b63-b675-ffc10dbdc556",
     "title": "Railway Tracks through Woodland",
-    "stream_url": "http://86.127.101.19/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://86.127.101.19/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://86.127.101.19/record/current.jpg",
     "location": {
@@ -83380,7 +83380,7 @@
   {
     "id": "1b1f2fe5-e38e-4819-baf5-50b818347059",
     "title": "Circular industrial machinery",
-    "stream_url": "http://83.216.184.236:84/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://83.216.184.236:84/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://83.216.184.236:84/record/current.jpg",
     "location": {
@@ -83464,7 +83464,7 @@
   {
     "id": "a4564c14-572e-47b6-98c5-be8ad13927c9",
     "title": "Rooftop solar panels",
-    "stream_url": "http://195.191.253.193/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://195.191.253.193/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://195.191.253.193/record/current.jpg",
     "location": {
@@ -83491,7 +83491,7 @@
   {
     "id": "90e8c903-9c01-4ffa-9d19-b85a3dbf14fd",
     "title": "Highway and Service Road",
-    "stream_url": "http://24.35.236.133/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://24.35.236.133/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://24.35.236.133/record/current.jpg",
     "location": {
@@ -83673,7 +83673,7 @@
     "title": "Rooftop solar panels",
     "stream_url": "http://185.243.126.148/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/632598.jpg",
+    "preview_url": "http://185.243.126.148/GetImage.cgi?CH=1",
     "location": {
       "country": "Czechia",
       "country_code": "CZ",
@@ -83844,7 +83844,7 @@
   {
     "id": "b6161634-c6c3-4292-8d01-17fae0bea42d",
     "title": "Solar panel array",
-    "stream_url": "http://180.62.168.143:8082/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://180.62.168.143:8082/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://180.62.168.143:8082/record/current.jpg",
     "location": {
@@ -84239,7 +84239,7 @@
       "width": 1024,
       "height": 768
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "airports",
@@ -84354,7 +84354,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "beaches",
@@ -84827,7 +84827,7 @@
   {
     "id": "1e523a99-37e0-4a5c-943e-67114ced9710",
     "title": "Ski lift construction site",
-    "stream_url": "http://82.79.74.61:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://82.79.74.61:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://82.79.74.61:8080/record/current.jpg",
     "location": {
@@ -85436,7 +85436,7 @@
   {
     "id": "1ce69ea8-66f3-4184-935b-d1d27bf01f59",
     "title": "Yard with parked delivery vehicles",
-    "stream_url": "http://92.198.46.170/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://92.198.46.170/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://92.198.46.170/record/current.jpg",
     "location": {
@@ -85552,7 +85552,7 @@
   {
     "id": "9c592ed8-2122-466b-abe3-aafebd844dd0",
     "title": "Fields and countryside",
-    "stream_url": "http://188.210.45.124/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://188.210.45.124/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://188.210.45.124/record/current.jpg",
     "location": {
@@ -85582,8 +85582,8 @@
   {
     "id": "ce822e52-1fcf-4ea6-8f87-2c3ba0b1deb4",
     "title": "Truck Access Road and Marked Lanes",
-    "stream_url": "http://142.59.220.119/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://142.59.220.119/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://142.59.220.119/record/current.jpg",
     "location": {
       "country": "Canada",
@@ -85660,7 +85660,7 @@
       "width": 480,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "streets",
@@ -85729,7 +85729,7 @@
   {
     "id": "0a8f9907-5d0a-426e-8403-d10530b8cb38",
     "title": "All-sky weather view",
-    "stream_url": "http://134.93.182.99/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://134.93.182.99/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://134.93.182.99/record/current.jpg",
     "location": {
@@ -85776,7 +85776,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "landscape",
@@ -85806,7 +85806,7 @@
       "width": 1280,
       "height": 960
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "sea views"
@@ -85959,7 +85959,7 @@
   {
     "id": "55ba16da-5035-4a72-8bba-a933e12da399",
     "title": "Fenced Garden Vegetation",
-    "stream_url": "http://210.226.45.57:8082/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://210.226.45.57:8082/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://210.226.45.57:8082/record/current.jpg",
     "location": {
@@ -86068,7 +86068,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "rivers",
@@ -86138,7 +86138,7 @@
   {
     "id": "19ebed3b-53b5-457c-8035-70d82d0ed2d8",
     "title": "Water channel and control gate",
-    "stream_url": "http://80.153.222.47:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.153.222.47:50001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.153.222.47:50001/record/current.jpg",
     "location": {
@@ -86165,9 +86165,9 @@
   {
     "id": "6f84b8fa-332d-4b3e-b78a-db923ec09962",
     "title": "Obscured camera image",
-    "stream_url": "http://217.92.51.38:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.92.51.38:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/512558.jpg",
+    "preview_url": "http://217.92.51.38:8080/record/current.jpg",
     "location": {
       "country": "Germany",
       "country_code": "DE",
@@ -86252,7 +86252,7 @@
   {
     "id": "bdde8483-8385-4027-9d85-4dddc63fe35c",
     "title": "Mountain road",
-    "stream_url": "http://77.242.135.33:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.242.135.33:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.242.135.33:81/record/current.jpg",
     "location": {
@@ -86315,7 +86315,7 @@
   {
     "id": "ad8cfc5a-91bb-4f13-9367-f3967b7bd326",
     "title": "Sandy beach and sea",
-    "stream_url": "http://77.89.48.24:89/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://77.89.48.24:89/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://77.89.48.24:89/record/current.jpg",
     "location": {
@@ -86405,7 +86405,7 @@
   {
     "id": "dd654c2c-74d8-4400-8347-f6d4fdaf43e9",
     "title": "Autumn woodland",
-    "stream_url": "http://193.10.98.18/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://193.10.98.18/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://193.10.98.18/record/current.jpg",
     "location": {
@@ -86465,7 +86465,7 @@
   {
     "id": "3b5dcabd-48b6-4be7-8779-697565b53043",
     "title": "Mountain Valley Filled with Low Cloud",
-    "stream_url": "http://109.199.165.12/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://109.199.165.12/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://109.199.165.12/record/current.jpg",
     "location": {
@@ -86523,8 +86523,8 @@
   {
     "id": "395a092e-3b74-468b-87a4-163c3ff97237",
     "title": "Pedestrian Street and Shops",
-    "stream_url": "http://85.8.92.1/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://85.8.92.1/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://85.8.92.1/record/current.jpg",
     "location": {
       "country": "Germany",
@@ -86602,7 +86602,7 @@
       "width": 3840,
       "height": 2160
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "roads",
@@ -86700,8 +86700,8 @@
   {
     "id": "b4bc2852-664d-4558-9a52-d50e2c5c961e",
     "title": "Water control basin",
-    "stream_url": "http://210.146.59.240:50000/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://210.146.59.240:50000/image1",
+    "stream_type": "unknown",
     "preview_url": "http://210.146.59.240:50000/oneshotimage1?0",
     "location": {
       "country": "Japan",
@@ -86785,7 +86785,7 @@
   {
     "id": "126ab697-2793-4c2a-a7e0-5f3be7a45c83",
     "title": "Cached View of a Fence and Garden Vegetation",
-    "stream_url": "http://203.112.62.227:8082/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://203.112.62.227:8082/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://203.112.62.227:8082/record/current.jpg",
     "location": {
@@ -86814,7 +86814,7 @@
   {
     "id": "d5cf67f0-c825-417e-89db-fc2b24251c38",
     "title": "Blurred waterway",
-    "stream_url": "http://203.112.62.227:8083/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://203.112.62.227:8083/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://203.112.62.227:8083/record/current.jpg",
     "location": {
@@ -86841,7 +86841,7 @@
   {
     "id": "1b762641-1974-491b-be94-57012189a5d7",
     "title": "Cached View of Solar Panels and a Fence",
-    "stream_url": "http://203.112.62.227:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://203.112.62.227:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://203.112.62.227:8081/record/current.jpg",
     "location": {
@@ -86927,7 +86927,7 @@
   {
     "id": "2578be67-226b-4232-bf49-6c3b820f9be2",
     "title": "Empty Bird Nest Box Interior",
-    "stream_url": "http://46.14.234.221:81/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://46.14.234.221:81/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://46.14.234.221:81/record/current.jpg",
     "location": {
@@ -86987,9 +86987,9 @@
   {
     "id": "2262cb33-1fba-4142-8ea5-c5eaea8ca28f",
     "title": "Industrial machinery outdoors",
-    "stream_url": "http://61.216.189.211/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/495631.jpg",
+    "stream_url": "rtsp://61.216.189.211/video1",
+    "stream_type": "rtsp",
+    "preview_url": "http://61.216.189.211/oneshotimage1?0",
     "location": {
       "country": "Taiwan, Province Of ",
       "country_code": "TW",
@@ -87014,7 +87014,7 @@
   {
     "id": "87f230f3-9d10-4e93-b77a-a6fd6a39d10d",
     "title": "Mountain Peaks and Autumn Woodland",
-    "stream_url": "http://93.83.91.210:86/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://93.83.91.210:86/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://93.83.91.210:86/record/current.jpg",
     "location": {
@@ -87151,7 +87151,7 @@
       "width": 2560,
       "height": 1920
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "sport"
@@ -87297,7 +87297,7 @@
       "width": 2560,
       "height": 1440
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "sea views"
@@ -87308,7 +87308,7 @@
   {
     "id": "5248c515-43e2-4ad8-9126-22c320cba3d6",
     "title": "Park path and information boards",
-    "stream_url": "http://80.153.57.150:50001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.153.57.150:50001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.153.57.150:50001/record/current.jpg",
     "location": {
@@ -87660,7 +87660,7 @@
   {
     "id": "5d3a0475-38d0-4c10-aa06-628efdad1498",
     "title": "Hill country panorama",
-    "stream_url": "http://185.33.59.71/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.33.59.71/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.33.59.71/record/current.jpg",
     "location": {
@@ -87720,7 +87720,7 @@
   {
     "id": "f1a069ee-65d1-4a9b-a52f-bb012d5a81db",
     "title": "Cached View of a Solar Farm and Grassland",
-    "stream_url": "http://210.226.45.57:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://210.226.45.57:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://210.226.45.57:8081/record/current.jpg",
     "location": {
@@ -87767,7 +87767,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "bays",
@@ -87798,7 +87798,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [],
     "created_at": "2026-07-25T21:58:43.937Z",
@@ -87840,9 +87840,9 @@
   {
     "id": "17baef55-3f53-458e-a8e6-d1996b44b519",
     "title": "Obscured camera image",
-    "stream_url": "http://62.101.231.44/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://62.101.231.44/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/457755.jpg",
+    "preview_url": "http://62.101.231.44/record/current.jpg",
     "location": {
       "country": "Norway",
       "country_code": "NO",
@@ -87969,7 +87969,7 @@
       "width": 720,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "nature",
@@ -88042,8 +88042,8 @@
   {
     "id": "993ecf4c-e5cc-4536-9de6-57272209e175",
     "title": "Vehicle workshop yard",
-    "stream_url": "http://46.14.251.37:2000/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://46.14.251.37:2000/image1",
+    "stream_type": "unknown",
     "preview_url": "http://46.14.251.37:2000/oneshotimage1?0",
     "location": {
       "country": "Switzerland",
@@ -88089,7 +88089,7 @@
       "width": 1280,
       "height": 800
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "marinas",
@@ -88293,7 +88293,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "lakes",
@@ -88382,7 +88382,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "astronomy",
@@ -88412,7 +88412,7 @@
       "width": 1280,
       "height": 800
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "nature"
@@ -88453,8 +88453,8 @@
   {
     "id": "07dee9e6-d5ac-4952-9f06-cb5a2827ffee",
     "title": "Lake and wooded shoreline",
-    "stream_url": "http://103.37.205.23:8000/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://103.37.205.23:8000/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://103.37.205.23:8000/record/current.jpg",
     "location": {
       "country": "New Zealand",
@@ -88511,8 +88511,8 @@
   {
     "id": "7c74f411-24a4-4c6d-969d-b7260def21e1",
     "title": "Lake and Distant Shoreline through Haze",
-    "stream_url": "http://128.208.103.23/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://128.208.103.23/image1",
+    "stream_type": "mjpeg",
     "preview_url": "http://128.208.103.23/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -88734,7 +88734,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "squares",
@@ -88765,7 +88765,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "beaches"
@@ -89124,7 +89124,7 @@
   {
     "id": "3ee04cd1-2719-4b7f-a234-20b5ac1c8b0b",
     "title": "Bird nest with panoramic background",
-    "stream_url": "http://85.220.149.7/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://85.220.149.7/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://85.220.149.7/record/current.jpg",
     "location": {
@@ -89239,9 +89239,9 @@
   {
     "id": "33df43e3-1e6f-4fac-ae32-c044e37998ae",
     "title": "Obscured camera image",
-    "stream_url": "http://213.5.145.4/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://213.5.145.4/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/444542.jpg",
+    "preview_url": "http://213.5.145.4/record/current.jpg",
     "location": {
       "country": "Poland",
       "country_code": "PL",
@@ -89296,8 +89296,8 @@
   {
     "id": "78b8db89-ce9b-41fd-b446-9c905b4313a3",
     "title": "Town and surrounding hills",
-    "stream_url": "http://62.68.197.5/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://62.68.197.5/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://62.68.197.5/record/current.jpg",
     "location": {
       "country": "Austria",
@@ -89326,7 +89326,7 @@
   {
     "id": "cd770326-9fdb-4607-afd6-4af135b1b2c8",
     "title": "Observatory telescopes",
-    "stream_url": "http://196.21.94.4/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://196.21.94.4/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://196.21.94.4/record/current.jpg",
     "location": {
@@ -89444,7 +89444,7 @@
   {
     "id": "b00e7c8b-2184-4b0e-b1e8-914041b9646f",
     "title": "Coastal bay panorama",
-    "stream_url": "http://80.32.125.254:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.32.125.254:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.32.125.254:8080/record/current.jpg",
     "location": {
@@ -89645,7 +89645,7 @@
   {
     "id": "c85c0d56-d1ea-4a12-a9d0-49ae16b73862",
     "title": "Trees through Haze",
-    "stream_url": "http://80.149.125.229:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.149.125.229:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.149.125.229:8080/record/current.jpg",
     "location": {
@@ -89967,7 +89967,7 @@
     "title": "Vegetation close-up",
     "stream_url": "http://220.128.115.31:8080/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/429340.jpg",
+    "preview_url": "http://220.128.115.31:8080/GetImage.cgi?CH=1",
     "location": {
       "country": "Taiwan, Province Of ",
       "country_code": "TW",
@@ -90260,7 +90260,7 @@
   {
     "id": "1d5478ba-9e6c-4004-87e1-07ee5babc01e",
     "title": "Terrace",
-    "stream_url": "http://78.134.4.205/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://78.134.4.205/cgi-bin/faststream.jpg?stream=full&fps=5",
     "stream_type": "mjpeg",
     "preview_url": "http://78.134.4.205/record/current.jpg",
     "location": {
@@ -90343,7 +90343,7 @@
   {
     "id": "47f21e9a-9d17-47a8-ba3a-4cfd1ff96891",
     "title": "Building entrance beside a street",
-    "stream_url": "http://78.108.108.184:8001/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://78.108.108.184:8001/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://78.108.108.184:8001/record/current.jpg",
     "location": {
@@ -90373,7 +90373,7 @@
   {
     "id": "40ca2ac3-41a3-4c20-b3b4-56a9e8a785b3",
     "title": "Beach and breaking waves",
-    "stream_url": "http://221.189.0.181/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://221.189.0.181/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://221.189.0.181/record/current.jpg",
     "location": {
@@ -90403,7 +90403,7 @@
   {
     "id": "9f9bafda-cb38-47f2-b5db-ceb5c4574af8",
     "title": "Town Rooftops and Distant Countryside",
-    "stream_url": "http://194.25.112.176:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://194.25.112.176:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://194.25.112.176:8080/record/current.jpg",
     "location": {
@@ -90463,7 +90463,7 @@
   {
     "id": "db7a91c8-dc42-4600-8726-37170f3550d9",
     "title": "Town Square and Snow-Covered Rooftops",
-    "stream_url": "http://85.255.155.178/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://85.255.155.178/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://85.255.155.178/record/current.jpg",
     "location": {
@@ -90493,7 +90493,7 @@
   {
     "id": "9769d6ef-61a2-4a63-98e9-3ed6a036cd76",
     "title": "Riverfront town",
-    "stream_url": "http://85.255.155.179/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://85.255.155.179/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://85.255.155.179/record/current.jpg",
     "location": {
@@ -90610,7 +90610,7 @@
   {
     "id": "592970c0-eb6d-4865-b696-d43bd9cec687",
     "title": "Mountain valley panorama",
-    "stream_url": "http://82.218.207.163:8000/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://82.218.207.163:8000/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://82.218.207.163:8000/record/current.jpg",
     "location": {
@@ -90687,7 +90687,7 @@
       "width": 1280,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "landscape"
@@ -90879,7 +90879,7 @@
   {
     "id": "80070ca2-b029-4385-963a-893c6bd3bed2",
     "title": "Lake and mountain pasture",
-    "stream_url": "http://46.14.203.136:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://46.14.203.136:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://46.14.203.136:8080/record/current.jpg",
     "location": {
@@ -90939,9 +90939,9 @@
   {
     "id": "24b90a1e-321e-4f1c-8c7c-cc8621c45ef0",
     "title": "Obscured camera image",
-    "stream_url": "http://166.166.33.122:5000/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/402218.jpg",
+    "stream_url": "http://166.166.33.122:5000/record/current.jpg",
+    "stream_type": "snapshot",
+    "preview_url": "http://166.166.33.122:5000/record/current.jpg",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -91331,7 +91331,7 @@
       "width": 640,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "squares",
@@ -91572,7 +91572,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "nature"
@@ -91614,7 +91614,7 @@
     "title": "Instrument or equipment display",
     "stream_url": "http://220.128.115.31:8083/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/389568.jpg",
+    "preview_url": "http://220.128.115.31:8083/GetImage.cgi?CH=1",
     "location": {
       "country": "Taiwan, Province Of ",
       "country_code": "TW",
@@ -91641,7 +91641,7 @@
     "title": "Water channel and walkway",
     "stream_url": "http://220.128.115.31:8084/GetData.cgi?CH=1",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/389565.jpg",
+    "preview_url": "http://220.128.115.31:8084/GetImage.cgi?Size=640x480",
     "location": {
       "country": "Taiwan, Province Of ",
       "country_code": "TW",
@@ -91727,7 +91727,7 @@
   {
     "id": "fec43007-d1ed-423a-a139-5bbe4c2f0041",
     "title": "Lakeside town",
-    "stream_url": "http://185.11.84.94/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://185.11.84.94/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://185.11.84.94/record/current.jpg",
     "location": {
@@ -91758,7 +91758,7 @@
   {
     "id": "ac6d98e3-6630-4b58-8702-d592617f4cd5",
     "title": "Harbour dock and vessel",
-    "stream_url": "http://80.147.215.93/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.147.215.93/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.147.215.93/record/current.jpg",
     "location": {
@@ -92463,7 +92463,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [],
     "created_at": "2026-07-21T02:58:43.937Z",
@@ -92755,8 +92755,8 @@
   {
     "id": "0792ece1-6075-49a4-918a-985a426214bd",
     "title": "Rónafalu Village and Wooded Hills",
-    "stream_url": "http://87.229.33.30/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
+    "stream_url": "http://87.229.33.30/record/current.jpg",
+    "stream_type": "snapshot",
     "preview_url": "http://87.229.33.30/record/current.jpg",
     "location": {
       "country": "Hungary",
@@ -92844,7 +92844,7 @@
   {
     "id": "49a799de-f079-4984-8478-d1684f032301",
     "title": "Coastal town panorama",
-    "stream_url": "http://195.62.173.154/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://195.62.173.154/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://195.62.173.154/record/current.jpg",
     "location": {
@@ -92903,9 +92903,9 @@
   {
     "id": "76a751d7-9e64-45ef-b8cb-e9396dca1fc5",
     "title": "Beach and sea",
-    "stream_url": "http://217.63.79.153:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://217.63.79.153:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/368532.jpg",
+    "preview_url": "http://217.63.79.153:8081/record/current.jpg",
     "location": {
       "country": "Netherlands",
       "country_code": "NL",
@@ -93115,7 +93115,7 @@
   {
     "id": "7dbebdce-4687-4b59-b447-ce82d407bd5d",
     "title": "Village Houses and Surrounding Hills",
-    "stream_url": "http://62.68.202.130/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://62.68.202.130/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://62.68.202.130/record/current.jpg",
     "location": {
@@ -93175,8 +93175,8 @@
   {
     "id": "e4a53619-8042-453b-88d1-c3febbe1733b",
     "title": "Flat Rooftop and Distant Countryside",
-    "stream_url": "http://66.94.163.131/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://66.94.163.131/image1",
+    "stream_type": "mjpeg",
     "preview_url": "http://66.94.163.131/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -93231,9 +93231,9 @@
   {
     "id": "866da743-b7dc-4626-847b-f424dd10a107",
     "title": "Mountain rooftops panorama",
-    "stream_url": "http://94.101.60.90/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
-    "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/360991.jpg",
+    "stream_url": "http://94.101.60.90/record/current.jpg",
+    "stream_type": "snapshot",
+    "preview_url": "http://94.101.60.90/record/current.jpg",
     "location": {
       "country": "Italy",
       "country_code": "IT",
@@ -93380,7 +93380,7 @@
   {
     "id": "27acc5fb-f7a2-435d-aa12-7a3ca05137c9",
     "title": "Village church and hillside",
-    "stream_url": "http://193.105.204.121:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://193.105.204.121:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://193.105.204.121:8080/record/current.jpg",
     "location": {
@@ -93411,7 +93411,7 @@
   {
     "id": "9dfe025a-bdc8-45e1-aaa7-da87a52266b4",
     "title": "Marked Parking Bays through a Hazy Lens",
-    "stream_url": "http://80.120.244.114/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
+    "stream_url": "http://80.120.244.114/cgi-bin/faststream.jpg?stream=half&fps=15",
     "stream_type": "mjpeg",
     "preview_url": "http://80.120.244.114/record/current.jpg",
     "location": {
@@ -93587,8 +93587,8 @@
   {
     "id": "ba9b3f3f-a106-47e2-ba9c-8014e2686cba",
     "title": "Harbour entrance",
-    "stream_url": "http://195.77.185.114:8081/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://195.77.185.114:8081/image1",
+    "stream_type": "unknown",
     "preview_url": "http://195.77.185.114:8081/oneshotimage1?0",
     "location": {
       "country": "Spain",
@@ -94108,9 +94108,9 @@
   {
     "id": "fd209929-0eeb-4d01-8911-4351713d1f73",
     "title": "Road Junction and Autumn Trees",
-    "stream_url": "http://47.23.136.226:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/300484.jpg",
+    "stream_url": "http://47.23.136.226:1024/image1",
+    "stream_type": "unknown",
+    "preview_url": "http://47.23.136.226:1024/oneshotimage1?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -94450,7 +94450,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "city views",
@@ -94757,9 +94757,9 @@
   {
     "id": "5f7c9a67-065d-4dba-8242-8cc23cb6df2c",
     "title": "Outdoor sports field and flags",
-    "stream_url": "http://204.14.14.68/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/269743.jpg",
+    "stream_url": "http://204.14.14.68/image1",
+    "stream_type": "mjpeg",
+    "preview_url": "http://204.14.14.68/oneshotimage1?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -96280,7 +96280,7 @@
       "width": 800,
       "height": 600
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "churches",
@@ -97211,9 +97211,9 @@
   {
     "id": "18b78b94-61ed-452f-86c4-5012d96c0f83",
     "title": "Airfield Equipment and American Flag",
-    "stream_url": "http://216.226.126.213/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/251265.jpg",
+    "stream_url": "http://216.226.126.213/image1",
+    "stream_type": "mjpeg",
+    "preview_url": "http://216.226.126.213/oneshotimage1?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -97384,8 +97384,8 @@
   {
     "id": "f972982d-7607-49e4-9001-08648eedd92c",
     "title": "Water Channel and Control Gate",
-    "stream_url": "http://210.146.59.233:50000/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://210.146.59.233:50000/image1",
+    "stream_type": "unknown",
     "preview_url": "http://210.146.59.233:50000/oneshotimage1?0",
     "location": {
       "country": "Japan",
@@ -97495,8 +97495,8 @@
   {
     "id": "cec744d2-d60c-4ab6-9bd6-69f4ca5bfdd9",
     "title": "Autumn Forest Canopy and Distant Horizon",
-    "stream_url": "http://62.141.70.118/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://62.141.70.118/video1",
+    "stream_type": "rtsp",
     "preview_url": "http://62.141.70.118/oneshotimage1?0",
     "location": {
       "country": "Russian Federation",
@@ -97777,7 +97777,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "boats",
@@ -98422,7 +98422,7 @@
       "width": 480,
       "height": 360
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "birds",
@@ -98464,10 +98464,10 @@
   },
   {
     "id": "fd7ad7d6-04ee-4c64-a8c9-8eb366a7a288",
-    "title": "No video signal",
-    "stream_url": "http://insecam.org/static/no.jpg",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/242631.jpg",
+    "title": "Container Terminal Quarantine Checkpoint",
+    "stream_url": "http://200.46.196.243:80/mjpg/video.mjpg",
+    "stream_type": "mjpeg",
+    "preview_url": "http://200.46.196.243:80/jpg/image.jpg",
     "location": {
       "country": "Panama",
       "country_code": "PA",
@@ -98480,12 +98480,14 @@
       "timezone": "-05:00"
     },
     "resolution": {
-      "width": 640,
-      "height": 480
+      "width": 1280,
+      "height": 720
     },
     "is_enabled": false,
     "is_popular": false,
-    "categories": [],
+    "categories": [
+      "ports"
+    ],
     "created_at": "2026-07-14T20:58:43.937Z",
     "modified_at": "2026-07-14T20:58:43.937Z"
   },
@@ -98596,7 +98598,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "mountains",
@@ -100138,7 +100140,7 @@
       "width": 1024,
       "height": 768
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "sport"
@@ -100617,7 +100619,7 @@
       "width": 704,
       "height": 576
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "marinas",
@@ -100630,8 +100632,8 @@
   {
     "id": "c46c5337-1642-43db-901e-fa2e20717946",
     "title": "Town Buildings and Autumn Woodland",
-    "stream_url": "http://89.39.108.179:8080/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://89.39.108.179:8080/image1",
+    "stream_type": "unknown",
     "preview_url": "http://89.39.108.179:8080/oneshotimage1?0",
     "location": {
       "country": "Romania",
@@ -101014,8 +101016,8 @@
   {
     "id": "9097dc8e-106b-4871-b8ba-bec125e71dff",
     "title": "Street and trees beside a building",
-    "stream_url": "http://47.21.225.42:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://47.21.225.42:1024/image1",
+    "stream_type": "unknown",
     "preview_url": "http://47.21.225.42:1024/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -101267,7 +101269,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "islands",
@@ -101369,9 +101371,9 @@
   {
     "id": "cfba2dea-0104-4514-9221-9e0ad42f8cf7",
     "title": "Distant Landscape through Haze",
-    "stream_url": "http://217.76.38.237/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/208759.jpg",
+    "stream_url": "http://217.76.38.237/image1",
+    "stream_type": "unknown",
+    "preview_url": "http://217.76.38.237/oneshotimage1?0",
     "location": {
       "country": "Russian Federation",
       "country_code": "RU",
@@ -101398,9 +101400,9 @@
   {
     "id": "12991cf7-873d-46f3-a3de-9ccb734bde6b",
     "title": "Residential street",
-    "stream_url": "http://96.56.77.226:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/208741.jpg",
+    "stream_url": "rtsp://96.56.77.226/video1",
+    "stream_type": "rtsp",
+    "preview_url": "http://96.56.77.226:1024/oneshotimage1?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -101487,8 +101489,8 @@
   {
     "id": "d89dd0b2-7715-48bd-b25c-49ac1fb2485b",
     "title": "Camera image with tampering message",
-    "stream_url": "http://173.13.122.229:2000/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://173.13.122.229:2000/image1",
+    "stream_type": "unknown",
     "preview_url": "http://173.13.122.229:2000/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -101896,8 +101898,8 @@
   {
     "id": "cf49007c-144e-44b9-b02c-8bc4007aff01",
     "title": "Garden Lawn and Paved Footpath",
-    "stream_url": "http://142.54.98.170:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://142.54.98.170/video1",
+    "stream_type": "rtsp",
     "preview_url": "http://142.54.98.170:1024/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -101943,7 +101945,7 @@
       "width": 1280,
       "height": 720
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "city views",
@@ -102196,8 +102198,8 @@
   {
     "id": "8ca5a0a8-6522-4e39-8240-60980cb64e84",
     "title": "Town Rooftops and Main Street",
-    "stream_url": "http://108.48.124.102/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://108.48.124.102/image1",
+    "stream_type": "mjpeg",
     "preview_url": "http://108.48.124.102/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -102226,8 +102228,8 @@
   {
     "id": "c424ec93-7727-4d40-8545-5e2b7fd48a21",
     "title": "City buildings in rain",
-    "stream_url": "http://68.195.211.106:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "rtsp://68.195.211.106/video1",
+    "stream_type": "rtsp",
     "preview_url": "http://68.195.211.106:1024/oneshotimage1?0",
     "location": {
       "country": "United States",
@@ -102287,8 +102289,8 @@
   {
     "id": "70822cd9-666e-4276-8b6f-1c1c95b993e1",
     "title": "Golf Course Greens and Tree-Lined Paths",
-    "stream_url": "http://194.184.218.106/oneshotimage1?0",
-    "stream_type": "snapshot",
+    "stream_url": "http://194.184.218.106/image1",
+    "stream_type": "unknown",
     "preview_url": "http://194.184.218.106/oneshotimage1?0",
     "location": {
       "country": "Italy",
@@ -102317,9 +102319,9 @@
   {
     "id": "421a0abf-88c1-4ea8-99b8-a5170f199706",
     "title": "Parked Car beside a Pedestrian Crossing",
-    "stream_url": "http://47.23.137.138:1024/oneshotimage1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/194412.jpg",
+    "stream_url": "http://47.23.137.138:1024/image1",
+    "stream_type": "unknown",
+    "preview_url": "http://47.23.137.138:1024/oneshotimage1?0",
     "location": {
       "country": "United States",
       "country_code": "US",
@@ -102481,7 +102483,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "boats",
@@ -102511,7 +102513,7 @@
       "width": 800,
       "height": 600
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "rivers",
@@ -102715,7 +102717,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "city views",
@@ -103127,7 +103129,7 @@
       "width": 1920,
       "height": 1080
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "beaches",
@@ -103905,7 +103907,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": true,
     "categories": [
       "landscape",
@@ -104672,7 +104674,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "forests",
@@ -105325,7 +105327,7 @@
       "width": 640,
       "height": 480
     },
-    "is_enabled": true,
+    "is_enabled": false,
     "is_popular": false,
     "categories": [
       "waterfront",
