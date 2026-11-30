@@ -1195,36 +1195,6 @@
     "modified_at": "2026-11-28T22:43:06Z"
   },
   {
-    "id": "7d9f97fa-f390-5fc9-a170-acb2f95060fd",
-    "title": "Rain-Obscured Street View",
-    "stream_url": "http://166.142.132.234:8080/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://166.142.132.234:8080/-wvhttp-01-/GetOneShot?image_size=640x480",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Michigan",
-      "city": "Detroit",
-      "coordinate": {
-        "latitude": 42.33143,
-        "longitude": -83.04575
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 480,
-      "height": 270
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "streets",
-      "weather"
-    ],
-    "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-26T13:38:56Z"
-  },
-  {
     "id": "3164464a-4fc2-5c7b-9d90-8b0d3fe2ab9b",
     "title": "Office Desks and Bookshelves",
     "stream_url": "http://183.77.171.245/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
@@ -8487,35 +8457,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "f5f7483e-de58-5da1-9e2c-9e069ff42911",
-    "title": "Race Circuit Bend and Wooded Hills",
-    "stream_url": "http://157.101.144.121:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
-    "stream_type": "mjpeg",
-    "preview_url": "http://157.101.144.121:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Hiroshima",
-      "city": "Hiroshima",
-      "coordinate": {
-        "latitude": 34.38528,
-        "longitude": 132.45528
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "sport"
-    ],
-    "created_at": "2026-11-26T13:38:56Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "0c61a9c0-ea53-5951-9a89-7c0daeee436e",
     "title": "Factory Floor and Machinery",
     "stream_url": "http://202.73.221.28:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
@@ -11344,36 +11285,6 @@
     "modified_at": "2026-10-11T11:58:43.937Z"
   },
   {
-    "id": "c298e1e4-403c-45d5-ae0b-4a2496f622a0",
-    "title": "Fields and Distant Hills",
-    "stream_url": "http://153.238.145.141:9696/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
-    "stream_type": "mjpeg",
-    "preview_url": "http://153.238.145.141:9696/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Tokyo",
-      "city": "Tokyo",
-      "coordinate": {
-        "latitude": 35.689506,
-        "longitude": 139.6917
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "nature"
-    ],
-    "created_at": "2026-10-11T10:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "e82e78b6-3a70-4128-90b5-a680e02ca0ab",
     "title": "Covered Scooter Parking",
     "stream_url": "http://133.175.178.61:9170/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
@@ -13799,33 +13710,6 @@
     ],
     "created_at": "2026-10-08T08:58:43.937Z",
     "modified_at": "2026-10-08T08:58:43.937Z"
-  },
-  {
-    "id": "8b08e9d3-e90d-4c9e-b1af-165493bd0c9b",
-    "title": "Office Room and Seating",
-    "stream_url": "http://208.76.31.155:8806/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
-    "stream_type": "mjpeg",
-    "preview_url": "http://208.76.31.155:8806/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "California",
-      "city": "Berkeley",
-      "coordinate": {
-        "latitude": 37.868479,
-        "longitude": -122.298324
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [],
-    "created_at": "2026-10-08T07:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "5cb28f1f-9baf-4d0b-9bc8-c5f9c150acd1",
@@ -17184,35 +17068,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "b5fbf6f0-183a-4794-95c8-80ae272c996c",
-    "title": "Narita Airport",
-    "stream_url": "https://www.youtube-nocookie.com/embed/Z4FUrz2jHes?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/Z4FUrz2jHes/hqdefault.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Chiba",
-      "city": "Narita",
-      "coordinate": {
-        "latitude": 35.60472,
-        "longitude": 140.12333
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "airports"
-    ],
-    "created_at": "2026-10-03T17:28:43.937Z",
-    "modified_at": "2026-10-03T17:28:43.937Z"
-  },
-  {
     "id": "79f8a273-7e0d-4a15-a959-19401231a3a5",
     "title": "Cattle Pen",
     "stream_url": "http://124.102.44.170/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
@@ -17469,38 +17324,6 @@
     "modified_at": "2026-10-03T09:58:43.937Z"
   },
   {
-    "id": "25edb1b7-7f63-438d-a726-4b5b2969fac5",
-    "title": "High Cliff Marina, Sherwood",
-    "stream_url": "https://www.youtube-nocookie.com/embed/2-atLqwL-vc?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/2-atLqwL-vc/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Wisconsin",
-      "city": "Sherwood",
-      "coordinate": {
-        "latitude": 34.81509,
-        "longitude": -92.22432
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "marinas",
-      "boats",
-      "nature"
-    ],
-    "created_at": "2026-10-03T09:28:43.937Z",
-    "modified_at": "2026-10-03T09:28:43.937Z"
-  },
-  {
     "id": "000cab95-9b9a-4142-9f2e-25944d4e39f7",
     "title": "Solar Panel Rows",
     "stream_url": "http://116.193.100.249/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
@@ -17702,36 +17525,6 @@
     "modified_at": "2026-10-11T12:42:09.210Z"
   },
   {
-    "id": "722d3978-1e66-402e-9a18-4620a15a3f4f",
-    "title": "River beside Hillside",
-    "stream_url": "http://220.157.129.134:50080/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
-    "stream_type": "snapshot",
-    "preview_url": "http://220.157.129.134:50080/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Tochigi",
-      "city": "Utsunomiya",
-      "coordinate": {
-        "latitude": 36.55,
-        "longitude": 139.883
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "rivers",
-      "nature"
-    ],
-    "created_at": "2026-10-03T03:58:43.937Z",
-    "modified_at": "2026-10-03T03:58:43.937Z"
-  },
-  {
     "id": "c19cec93-f274-4e9d-bb76-e511b263ae76",
     "title": "Building Entrance and Corridor",
     "stream_url": "http://189.147.87.156:84/SnapshotJPEG?Resolution=640x480&amp;Quality=Clarity&amp;0",
@@ -17895,36 +17688,6 @@
       "roads"
     ],
     "created_at": "2026-10-02T21:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "aba769fe-3155-4322-b278-006662800800",
-    "title": "Street Intersection",
-    "stream_url": "http://223.217.47.238:50003/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
-    "stream_type": "mjpeg",
-    "preview_url": "http://223.217.47.238:50003/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Kanagawa",
-      "city": "Yokohama",
-      "coordinate": {
-        "latitude": 35.44417,
-        "longitude": 139.63806
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "streets",
-      "roads"
-    ],
-    "created_at": "2026-10-02T20:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
@@ -18496,35 +18259,6 @@
     ],
     "created_at": "2026-10-02T03:58:43.937Z",
     "modified_at": "2026-10-02T03:58:43.937Z"
-  },
-  {
-    "id": "c6a0362c-c497-43ce-9845-8052a71715eb",
-    "title": "Garden Trees and Open Lawn",
-    "stream_url": "http://111.233.140.164/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
-    "stream_type": "mjpeg",
-    "preview_url": "http://111.233.140.164/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Tokyo",
-      "city": "Tokyo",
-      "coordinate": {
-        "latitude": 35.689506,
-        "longitude": 139.6917
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature"
-    ],
-    "created_at": "2026-10-02T02:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "627ded82-7f0d-4914-b2b7-1bacc4fec8dc",
@@ -19145,37 +18879,6 @@
     "categories": [],
     "created_at": "2026-10-01T05:58:43.937Z",
     "modified_at": "2026-11-10T16:20:27.964Z"
-  },
-  {
-    "id": "e6c0ba15-22da-4d16-9fa8-7576adaf48cb",
-    "title": "Jimmy's Crows Nest",
-    "stream_url": "https://www.youtube-nocookie.com/embed/-73LpcdSuSw?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/-73LpcdSuSw/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Florida",
-      "city": "Clearwater",
-      "coordinate": {
-        "latitude": 30.635719,
-        "longitude": -81.599149
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "bars & restaurants",
-      "sea views"
-    ],
-    "created_at": "2026-10-01T05:28:43.937Z",
-    "modified_at": "2026-10-30T18:53:01.223Z"
   },
   {
     "id": "b8b20d2b-e432-4fbd-ad01-2636d69090cb",
@@ -23089,35 +22792,6 @@
     "modified_at": "2026-10-19T21:25:34.483Z"
   },
   {
-    "id": "ee6f2719-3242-4626-bb40-83e78f6e4484",
-    "title": "Sheep Barn, Watkins Glen",
-    "stream_url": "https://www.youtube-nocookie.com/embed/SnHke968zAA?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/SnHke968zAA/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New York",
-      "city": "Watkins Glen",
-      "coordinate": {
-        "latitude": 42.38063,
-        "longitude": -76.87329
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "animals"
-    ],
-    "created_at": "2026-09-26T09:28:43.937Z",
-    "modified_at": "2026-10-08T03:12:09.210Z"
-  },
-  {
     "id": "6247df44-1a65-4b64-b4f8-6fc5c9146e57",
     "title": "Dental Treatment Room",
     "stream_url": "http://78.189.188.177/cgi-bin/snapshot.cgi?COUNTER",
@@ -24215,39 +23889,6 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-09-24T23:58:43.937Z",
-    "modified_at": "2026-10-19T21:25:34.483Z"
-  },
-  {
-    "id": "1bee59a4-53c9-4456-b626-d7adcceb5659",
-    "title": "Hale Pau Hana Surf",
-    "stream_url": "https://www.youtube-nocookie.com/embed/hPvl6IACa2k?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/hPvl6IACa2k/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Hawaii",
-      "city": "Kīhei",
-      "coordinate": {
-        "latitude": 20.24682,
-        "longitude": -155.829369
-      },
-      "timezone": "-10:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "hotels",
-      "sea views",
-      "islands",
-      "surfing"
-    ],
-    "created_at": "2026-09-24T23:28:43.937Z",
     "modified_at": "2026-10-19T21:25:34.483Z"
   },
   {
@@ -28550,36 +28191,6 @@
     "modified_at": "2026-10-20T08:08:24.362Z"
   },
   {
-    "id": "77d05b98-ecb5-405c-b837-af431c55f759",
-    "title": "Caiobá, Matinhos",
-    "stream_url": "https://www.youtube-nocookie.com/embed/HKOmh5Jomks?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/HKOmh5Jomks/hqdefault.jpg",
-    "location": {
-      "country": "Brazil",
-      "country_code": "BR",
-      "region": "Paraná",
-      "city": "Matinhos",
-      "coordinate": {
-        "latitude": -25.8473,
-        "longitude": -48.5458
-      },
-      "timezone": "-03:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views"
-    ],
-    "created_at": "2026-09-19T06:28:43.937Z",
-    "modified_at": "2026-10-20T02:46:59.422Z"
-  },
-  {
     "id": "dd566baf-fe15-41f9-9791-1fb3db8421a8",
     "title": "Covered Driveway and Parked Car",
     "stream_url": "http://152.250.163.36:8082/cgi-bin/snapshot.cgi?COUNTER",
@@ -28836,37 +28447,6 @@
     "categories": [],
     "created_at": "2026-09-18T22:58:43.937Z",
     "modified_at": "2026-10-20T08:08:24.362Z"
-  },
-  {
-    "id": "18535a1a-085b-4d3b-aacd-470cc4ac8477",
-    "title": "Bald Head Island",
-    "stream_url": "https://www.youtube-nocookie.com/embed/lcANlrXCR0Q?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/lcANlrXCR0Q/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "North Carolina",
-      "city": "Southport",
-      "coordinate": {
-        "latitude": 33.8599,
-        "longitude": -77.98943
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views",
-      "sights"
-    ],
-    "created_at": "2026-09-18T22:28:43.937Z",
-    "modified_at": "2026-10-20T02:46:59.422Z"
   },
   {
     "id": "411da803-26ff-4c04-a19e-c42f466edc73",
@@ -31614,36 +31194,6 @@
     "modified_at": "2026-11-28T22:43:06Z"
   },
   {
-    "id": "50a53ba6-f56d-4b03-9afd-c71d0f8af7a6",
-    "title": "Residential street and driveway",
-    "stream_url": "http://166.156.10.201:6005/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://166.156.10.201:6005/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Illinois",
-      "city": "Chicago",
-      "coordinate": {
-        "latitude": 41.85003,
-        "longitude": -87.65005
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "parking",
-      "streets"
-    ],
-    "created_at": "2026-09-14T06:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "43d55f32-8212-491b-9e93-8ab3859bbed2",
     "title": "Entrance interior",
     "stream_url": "http://31.27.205.125:9000/mjpg/video.mjpg",
@@ -31959,35 +31509,6 @@
     "modified_at": "2026-09-13T12:58:43.937Z"
   },
   {
-    "id": "ff6206e7-79a6-45af-8ece-c799a80c8742",
-    "title": "Blessed Sacrament Chapel",
-    "stream_url": "https://www.youtube-nocookie.com/embed/6GKQTGz_NHk?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/6GKQTGz_NHk/hqdefault.jpg",
-    "location": {
-      "country": "Brazil",
-      "country_code": "BR",
-      "region": "São Paulo",
-      "city": "Aparecida",
-      "coordinate": {
-        "latitude": -10,
-        "longitude": -55
-      },
-      "timezone": "-03:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "churches"
-    ],
-    "created_at": "2026-09-13T12:28:43.937Z",
-    "modified_at": "2026-09-13T12:28:43.937Z"
-  },
-  {
     "id": "61ebc830-9aef-4625-9752-40e26819261e",
     "title": "Victoria Harbour",
     "stream_url": "https://www.youtube-nocookie.com/embed/ZvqDwjNoN7Y?autoplay=0&amp;state=1",
@@ -32212,36 +31733,6 @@
     "modified_at": "2026-09-13T02:58:43.937Z"
   },
   {
-    "id": "3051fe73-e8b0-4c33-b469-7d0aeee647ef",
-    "title": "The Village Plaza at Mammoth Lakes",
-    "stream_url": "https://www.youtube-nocookie.com/embed/MwHWDokyUhw?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/MwHWDokyUhw/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "California",
-      "city": "Mammoth Lakes",
-      "coordinate": {
-        "latitude": 32.72257,
-        "longitude": -110.64065
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "ski resorts",
-      "squares"
-    ],
-    "created_at": "2026-09-13T02:28:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
     "id": "022e3fca-6cf0-41a6-9ae8-9298d2c86e2a",
     "title": "No video signal",
     "stream_url": "http://174.180.33.136:8888/mjpg/video.mjpg",
@@ -32386,65 +31877,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "a1700a5f-80cc-43a8-b93f-cabcdb7d3f30",
-    "title": "Garden Swimming Pool and Rock Waterfall",
-    "stream_url": "http://67.49.38.233:84/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://67.49.38.233:84/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "California",
-      "city": "Indio",
-      "coordinate": {
-        "latitude": 33.72058,
-        "longitude": -116.21556
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 800,
-      "height": 600
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "swimming pools"
-    ],
-    "created_at": "2026-09-12T18:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "07f21c43-605f-4abe-8958-97b631ea93df",
-    "title": "Menemsha Harbor",
-    "stream_url": "https://www.youtube-nocookie.com/embed/MAuXQgZsq3Y?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/MAuXQgZsq3Y/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Massachusetts",
-      "city": "Vineyard Haven",
-      "coordinate": {
-        "latitude": 41.546232,
-        "longitude": -70.596627
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "boats",
-      "harbours"
-    ],
-    "created_at": "2026-09-12T18:28:43.937Z",
-    "modified_at": "2026-10-01T07:42:09.210Z"
-  },
-  {
     "id": "c8e12dfd-63c1-4b96-919b-fe05c3dbdf9e",
     "title": "Paved driveway and gate",
     "stream_url": "http://188.210.48.106:10082/mjpg/video.mjpg",
@@ -32472,37 +31904,6 @@
     ],
     "created_at": "2026-09-12T17:58:43.937Z",
     "modified_at": "2026-09-12T17:58:43.937Z"
-  },
-  {
-    "id": "a813f996-af3c-4674-84a1-6559a1fec6be",
-    "title": "Flat Creek",
-    "stream_url": "https://www.youtube-nocookie.com/embed/L6vwrxDc3TA?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/L6vwrxDc3TA/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Wyoming",
-      "city": "Jackson",
-      "coordinate": {
-        "latitude": 41.15657,
-        "longitude": -105.048935
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "nature",
-      "rivers"
-    ],
-    "created_at": "2026-09-12T16:28:43.937Z",
-    "modified_at": "2026-10-01T06:42:09.210Z"
   },
   {
     "id": "ab0f9712-2bb4-42e6-b6ab-dae999017b08",
@@ -32533,35 +31934,6 @@
     ],
     "created_at": "2026-09-12T13:58:43.937Z",
     "modified_at": "2026-09-12T13:58:43.937Z"
-  },
-  {
-    "id": "eb1250fa-824b-4dcf-a860-cac4671e0d0c",
-    "title": "Watertown International Airport",
-    "stream_url": "https://www.youtube-nocookie.com/embed/L3bYhofjjRU?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/L3bYhofjjRU/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New York",
-      "city": "Watertown",
-      "coordinate": {
-        "latitude": 43.940549,
-        "longitude": -75.919406
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 854,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "airports"
-    ],
-    "created_at": "2026-09-12T13:28:43.937Z",
-    "modified_at": "2026-09-12T13:28:43.937Z"
   },
   {
     "id": "9f785815-e97a-4cec-9d2a-30d24d554a50",
@@ -32676,36 +32048,6 @@
     "categories": [],
     "created_at": "2026-09-12T09:58:43.937Z",
     "modified_at": "2026-09-12T09:58:43.937Z"
-  },
-  {
-    "id": "1b6b78ab-5f64-4406-93c5-c16d96a352bb",
-    "title": "Pond and Trees beyond Vegetation",
-    "stream_url": "http://173.245.145.39:5080/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://173.245.145.39:5080/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New York",
-      "city": "Saranac Lake",
-      "coordinate": {
-        "latitude": 44.3295,
-        "longitude": -74.13127
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature",
-      "landscape"
-    ],
-    "created_at": "2026-09-12T08:58:43.937Z",
-    "modified_at": "2026-10-19T21:25:34.483Z"
   },
   {
     "id": "7208ff01-3420-4d65-90dc-45cb4943bc27",
@@ -32972,37 +32314,6 @@
     "modified_at": "2026-09-12T00:58:43.937Z"
   },
   {
-    "id": "20accfd2-9b87-42b5-bf6e-7342d54f6d28",
-    "title": "Courtyard South Padre Island",
-    "stream_url": "https://www.youtube-nocookie.com/embed/dzylsC0KcOE?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/dzylsC0KcOE/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Texas",
-      "city": "South Padre Island",
-      "coordinate": {
-        "latitude": 26.10369,
-        "longitude": -97.16469
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "hotels",
-      "swimming pools"
-    ],
-    "created_at": "2026-09-12T00:28:43.937Z",
-    "modified_at": "2026-09-12T00:28:43.937Z"
-  },
-  {
     "id": "d858d02f-d7ed-4a0b-ae04-0ba31a62e5b6",
     "title": "No video signal",
     "stream_url": "http://73.205.96.224:1193/mjpg/video.mjpg",
@@ -33028,37 +32339,6 @@
     "categories": [],
     "created_at": "2026-09-11T22:58:43.937Z",
     "modified_at": "2026-09-11T22:58:43.937Z"
-  },
-  {
-    "id": "a3fe4bbe-018f-46b7-a9a5-52c4263e6026",
-    "title": "D'Iberville Mississippi",
-    "stream_url": "https://www.youtube-nocookie.com/embed/fYsEy6RFskY?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/fYsEy6RFskY/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Mississippi",
-      "city": "D'Iberville",
-      "coordinate": {
-        "latitude": 30.436819,
-        "longitude": -88.893041
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "bridges",
-      "rivers"
-    ],
-    "created_at": "2026-09-11T22:28:43.937Z",
-    "modified_at": "2026-09-11T22:28:43.937Z"
   },
   {
     "id": "4075eb20-0eeb-4eb7-8ba6-d89b5cebafcf",
@@ -33115,36 +32395,6 @@
     "modified_at": "2026-09-11T20:58:43.937Z"
   },
   {
-    "id": "6657ef10-edbb-48f3-979b-20efa4895b00",
-    "title": "Milwaukee River",
-    "stream_url": "https://www.youtube-nocookie.com/embed/JATo2lPJcaE?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/JATo2lPJcaE/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Wisconsin",
-      "city": "Milwaukee",
-      "coordinate": {
-        "latitude": 43.02557,
-        "longitude": -87.90286
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "rivers",
-      "bridges"
-    ],
-    "created_at": "2026-09-11T19:28:43.937Z",
-    "modified_at": "2026-09-30T20:12:09.210Z"
-  },
-  {
     "id": "fb8d087d-75c3-4a8e-8973-cba266a0703f",
     "title": "Street view",
     "stream_url": "http://217.83.47.180:82/mjpg/video.mjpg",
@@ -33173,36 +32423,6 @@
     ],
     "created_at": "2026-09-11T18:58:43.937Z",
     "modified_at": "2026-09-11T18:58:43.937Z"
-  },
-  {
-    "id": "0976dd47-c02b-46a5-a12e-2840f3c9f208",
-    "title": "ECHO",
-    "stream_url": "https://www.youtube-nocookie.com/embed/JIE0vE51OKU?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/JIE0vE51OKU/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Vermont",
-      "city": "Burlington",
-      "coordinate": {
-        "latitude": 44.57162,
-        "longitude": -73.314
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "landscape"
-    ],
-    "created_at": "2026-09-11T16:28:43.937Z",
-    "modified_at": "2026-10-20T02:46:59.422Z"
   },
   {
     "id": "176b50b2-47e0-484c-b647-1651bf715142",
@@ -33352,37 +32572,6 @@
     "modified_at": "2026-09-11T11:58:43.937Z"
   },
   {
-    "id": "63d08b0e-5537-4fa4-878f-a28054857cdf",
-    "title": "Bimini Bay",
-    "stream_url": "https://www.youtube-nocookie.com/embed/a5T6Igp7TvI?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/a5T6Igp7TvI/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Florida",
-      "city": "Anna Maria",
-      "coordinate": {
-        "latitude": 27.52476,
-        "longitude": -82.7201
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "boats",
-      "sea views",
-      "bays"
-    ],
-    "created_at": "2026-09-11T11:28:43.937Z",
-    "modified_at": "2026-10-11T14:09:35.950Z"
-  },
-  {
     "id": "c2b20df4-5d70-40d7-8c7c-d9189f6d135a",
     "title": "Parking spaces through a hazy lens",
     "stream_url": "http://71.62.78.124:8082/mjpg/video.mjpg",
@@ -33410,37 +32599,6 @@
     ],
     "created_at": "2026-09-11T10:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "8d964b5b-0cbb-4757-814c-e161618c85a2",
-    "title": "Queen Isabella Causeway",
-    "stream_url": "https://www.youtube-nocookie.com/embed/bvL_3W7F4Fk?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/bvL_3W7F4Fk/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Texas",
-      "city": "South Padre Island",
-      "coordinate": {
-        "latitude": 32.379222,
-        "longitude": -97.327294
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "bridges",
-      "hotels",
-      "traffic"
-    ],
-    "created_at": "2026-09-11T09:28:43.937Z",
-    "modified_at": "2026-09-11T09:28:43.937Z"
   },
   {
     "id": "250c4d7b-023c-44e7-9f14-62548665f62e",
@@ -33498,36 +32656,6 @@
     ],
     "created_at": "2026-09-11T07:58:43.937Z",
     "modified_at": "2026-09-11T07:58:43.937Z"
-  },
-  {
-    "id": "66aae506-a929-499b-9a8f-9073e401fc28",
-    "title": "Old Central School, Grand Rapids",
-    "stream_url": "https://www.youtube-nocookie.com/embed/b7lsZ-0KiJw?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/b7lsZ-0KiJw/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Minnesota",
-      "city": "Grand Rapids",
-      "coordinate": {
-        "latitude": 42.96336,
-        "longitude": -85.66809
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "city views"
-    ],
-    "created_at": "2026-09-11T06:28:43.937Z",
-    "modified_at": "2026-09-11T06:28:43.937Z"
   },
   {
     "id": "d58f6982-9364-43fe-8e00-8a59daba5356",
@@ -33646,38 +32774,6 @@
     "modified_at": "2026-09-11T01:58:43.937Z"
   },
   {
-    "id": "ce561979-6a53-4fb8-836c-b3851f3e0ff1",
-    "title": "Grand Panama Beach",
-    "stream_url": "https://www.youtube-nocookie.com/embed/dQDu9qTUNn8?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/dQDu9qTUNn8/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Florida",
-      "city": "Panama City",
-      "coordinate": {
-        "latitude": 30.415844,
-        "longitude": -81.759233
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "hotels",
-      "swimming pools",
-      "sea views"
-    ],
-    "created_at": "2026-09-11T01:28:43.937Z",
-    "modified_at": "2026-09-11T01:28:43.937Z"
-  },
-  {
     "id": "57c40564-cae7-406c-93c5-71a8b8698b50",
     "title": "Lakeside deck",
     "stream_url": "http://71.167.21.193:12280/mjpg/video.mjpg",
@@ -33737,36 +32833,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "e62b41a4-9060-49b4-b6e7-b388054d1ba2",
-    "title": "Huntington Beach Pier",
-    "stream_url": "https://www.youtube-nocookie.com/embed/mhQjsLBfOoY?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/mhQjsLBfOoY/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "California",
-      "city": "Huntington Beach",
-      "coordinate": {
-        "latitude": 33.65474,
-        "longitude": -118.0045
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "sea views",
-      "sights"
-    ],
-    "created_at": "2026-09-10T22:28:43.937Z",
-    "modified_at": "2026-09-30T15:03:34.149Z"
-  },
-  {
     "id": "048f2c17-531c-49e4-bfaa-cbb610065534",
     "title": "Entrance interior",
     "stream_url": "http://47.53.77.199:5555/mjpg/video.mjpg",
@@ -33822,36 +32888,6 @@
     ],
     "created_at": "2026-09-10T20:58:43.937Z",
     "modified_at": "2026-09-10T20:58:43.937Z"
-  },
-  {
-    "id": "3fedfbc5-d89d-42bf-9703-7d40ed71a4a3",
-    "title": "Ocean Creek Resort",
-    "stream_url": "https://www.youtube-nocookie.com/embed/lsD46RnvUiw?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/lsD46RnvUiw/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "South Carolina",
-      "city": "Myrtle Beach",
-      "coordinate": {
-        "latitude": 33.682701,
-        "longitude": -78.904236
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views"
-    ],
-    "created_at": "2026-09-10T20:28:43.937Z",
-    "modified_at": "2026-09-10T20:28:43.937Z"
   },
   {
     "id": "69579a43-1f2a-4e86-9e03-745fbd860f92",
@@ -34684,36 +33720,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "dce858a7-4d6b-43b4-bd01-04c41ad45bdc",
-    "title": "SpaceX Starbase Starship Launch Complex",
-    "stream_url": "https://www.youtube-nocookie.com/embed/tS2PHJmvJzo?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/tS2PHJmvJzo/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Texas",
-      "city": "Starbase",
-      "coordinate": {
-        "latitude": 31.25044,
-        "longitude": -99.25061
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "islands",
-      "astronomy"
-    ],
-    "created_at": "2026-09-09T15:28:43.937Z",
-    "modified_at": "2026-10-19T21:25:34.483Z"
-  },
-  {
     "id": "b6743893-ef2c-462a-b78a-905629755208",
     "title": "Covered Industrial Service Passage",
     "stream_url": "http://149.99.19.242:2090/mjpg/video.mjpg",
@@ -34970,36 +33976,6 @@
     "modified_at": "2026-09-29T14:42:09.210Z"
   },
   {
-    "id": "71d1ea29-58a8-4ac5-ba5c-7a5379e595d5",
-    "title": "Beachfront Buildings and Breaking Waves",
-    "stream_url": "http://66.23.208.60:1025/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://66.23.208.60:1025/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "California",
-      "city": "San Ysidro",
-      "coordinate": {
-        "latitude": 32.56013,
-        "longitude": -116.97436
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views"
-    ],
-    "created_at": "2026-09-09T06:58:43.937Z",
-    "modified_at": "2026-10-19T21:25:34.483Z"
-  },
-  {
     "id": "23c69ce6-4b04-4de7-bccc-61d73432ceca",
     "title": "Monitoring graph",
     "stream_url": "http://87.191.24.236:51001/mjpg/video.mjpg",
@@ -35140,35 +34116,6 @@
     "modified_at": "2026-09-09T02:58:43.937Z"
   },
   {
-    "id": "e7775eba-9c1d-4c2f-a824-a61efaca0600",
-    "title": "Hummingbird feed",
-    "stream_url": "https://www.youtube-nocookie.com/embed/pXe8MpU7uzk?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/pXe8MpU7uzk/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "California",
-      "city": "Thousand Oaks",
-      "coordinate": {
-        "latitude": 35.125624,
-        "longitude": -118.021353
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "animals"
-    ],
-    "created_at": "2026-09-09T02:28:43.937Z",
-    "modified_at": "2026-09-29T17:33:34.149Z"
-  },
-  {
     "id": "27092fc6-d3e5-4ed7-879f-f54d1326ddd8",
     "title": "Outdoor Utility Area and Stored Containers",
     "stream_url": "http://185.160.20.147:9998/mjpg/video.mjpg",
@@ -35226,36 +34173,6 @@
     ],
     "created_at": "2026-09-09T00:58:43.937Z",
     "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
-    "id": "48a87c22-149c-4233-b19d-a0430b68b252",
-    "title": "Lake Hood Seaplane Base",
-    "stream_url": "https://www.youtube-nocookie.com/embed/GPfYRwPkQ08?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/GPfYRwPkQ08/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Alaska",
-      "city": "Anchorage",
-      "coordinate": {
-        "latitude": 61.18,
-        "longitude": -149.97167
-      },
-      "timezone": "-09:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "airports"
-    ],
-    "created_at": "2026-09-09T00:28:43.937Z",
-    "modified_at": "2026-09-09T00:28:43.937Z"
   },
   {
     "id": "6a4e3911-6fe5-4f92-9a26-239e74d25aaa",
@@ -35402,37 +34319,6 @@
     "modified_at": "2026-09-08T18:58:43.937Z"
   },
   {
-    "id": "17855b54-c33b-4ca9-bcb2-c8766ea9d371",
-    "title": "Woods Hole Harbor and Ferry Dock",
-    "stream_url": "https://www.youtube-nocookie.com/embed/TE6N2eDrsR0?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/TE6N2eDrsR0/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Massachusetts",
-      "city": "Falmouth",
-      "coordinate": {
-        "latitude": 41.546232,
-        "longitude": -70.596627
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "harbours",
-      "boats",
-      "waterfront"
-    ],
-    "created_at": "2026-09-08T18:28:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
     "id": "59eff528-0ea8-4427-9cfd-94f3e50c463d",
     "title": "Unverified camera",
     "stream_url": "http://82.59.186.197/mjpg/video.mjpg",
@@ -35458,35 +34344,6 @@
     "categories": [],
     "created_at": "2026-09-08T16:58:43.937Z",
     "modified_at": "2026-09-08T16:58:43.937Z"
-  },
-  {
-    "id": "629b95a7-f99c-4a26-81d4-47266d874281",
-    "title": "Flynn",
-    "stream_url": "https://www.youtube-nocookie.com/embed/T8_7hmOsIJI?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/T8_7hmOsIJI/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Vermont",
-      "city": "Burlington",
-      "coordinate": {
-        "latitude": 44.47588,
-        "longitude": -73.21207
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "shops"
-    ],
-    "created_at": "2026-09-08T16:28:43.937Z",
-    "modified_at": "2026-09-08T16:28:43.937Z"
   },
   {
     "id": "b913b942-0ddc-40cd-96fe-d8cbb75f9819",
@@ -35543,37 +34400,6 @@
     ],
     "created_at": "2026-09-08T14:58:43.937Z",
     "modified_at": "2026-10-20T08:08:24.362Z"
-  },
-  {
-    "id": "f246fde5-e6b8-4f89-98a1-36d441cf054f",
-    "title": "Road junction and roadside parking",
-    "stream_url": "http://100.42.92.26/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://100.42.92.26/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Iowa",
-      "city": "Primghar",
-      "coordinate": {
-        "latitude": 43.08692,
-        "longitude": -95.62723
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "roads",
-      "traffic",
-      "parking"
-    ],
-    "created_at": "2026-09-08T13:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "0db9d902-87c2-47cb-9f23-efbf86f62f0d",
@@ -35866,36 +34692,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "090d4e02-bfbb-4ac3-82f4-23ea049f4248",
-    "title": "Grand Targhee",
-    "stream_url": "https://www.youtube-nocookie.com/embed/qi6QKB-sJRI?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/qi6QKB-sJRI/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Idaho",
-      "city": "Driggs",
-      "coordinate": {
-        "latitude": 41.309925,
-        "longitude": -105.574818
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "nature"
-    ],
-    "created_at": "2026-09-08T03:28:43.937Z",
-    "modified_at": "2026-09-08T03:28:43.937Z"
-  },
-  {
     "id": "bc33226b-79ec-4d21-b700-44226ff5892b",
     "title": "Shop Shelves and Glass Display Cases",
     "stream_url": "http://216.107.197.101:8086/mjpg/video.mjpg",
@@ -36038,36 +34834,6 @@
     "categories": [],
     "created_at": "2026-09-07T19:58:43.937Z",
     "modified_at": "2026-09-07T19:58:43.937Z"
-  },
-  {
-    "id": "b166953a-56ca-4df8-99a8-8add89c25079",
-    "title": "Point Park, Old Forge",
-    "stream_url": "https://www.youtube-nocookie.com/embed/kGMOVb0IABs?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/kGMOVb0IABs/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New York",
-      "city": "Old Forge",
-      "coordinate": {
-        "latitude": 41.37119,
-        "longitude": -75.73491
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "squares"
-    ],
-    "created_at": "2026-09-07T19:28:43.937Z",
-    "modified_at": "2026-09-07T19:28:43.937Z"
   },
   {
     "id": "e2963f97-f3bf-40ec-8487-45cfd9c128f2",
@@ -36921,67 +35687,6 @@
     "modified_at": "2026-09-06T16:58:43.937Z"
   },
   {
-    "id": "3a3cd827-90c0-4795-8580-07f12216eba2",
-    "title": "Ocean Isle Marina & Yacht Club",
-    "stream_url": "https://www.youtube-nocookie.com/embed/nVUI6lDy0Bc?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/nVUI6lDy0Bc/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "North Carolina",
-      "city": "Ocean Isle Beach",
-      "coordinate": {
-        "latitude": 44.58116,
-        "longitude": 11.50476
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "boats",
-      "fishing",
-      "bays",
-      "marinas"
-    ],
-    "created_at": "2026-09-06T15:28:43.937Z",
-    "modified_at": "2026-09-28T06:12:09.210Z"
-  },
-  {
-    "id": "598601af-fbdc-4bcd-9b7d-0d0b8039c710",
-    "title": "Terrace with potted plants",
-    "stream_url": "http://91.247.175.46:8001/cgi-bin/faststream.jpg?stream=half&fps=15",
-    "stream_type": "mjpeg",
-    "preview_url": "http://91.247.175.46:8001/record/current.jpg",
-    "location": {
-      "country": "Spain",
-      "country_code": "ES",
-      "region": "Comunitat Valenciana",
-      "city": "Valencia",
-      "coordinate": {
-        "latitude": 39.4739094,
-        "longitude": -0.3796647
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature"
-    ],
-    "created_at": "2026-09-06T13:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "12ff585c-75ae-42ed-b135-d839aa931724",
     "title": "Mountain lake panorama",
     "stream_url": "http://212.39.117.154:8888/mjpg/video.mjpg",
@@ -37094,36 +35799,6 @@
     ],
     "created_at": "2026-09-06T09:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "6cfec439-967d-42be-8701-34d586e93af8",
-    "title": "Range Dubois Town",
-    "stream_url": "https://www.youtube-nocookie.com/embed/cavcN9tRJzE?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/cavcN9tRJzE/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Wyoming",
-      "city": "Dubois",
-      "coordinate": {
-        "latitude": 41.15657,
-        "longitude": -105.048935
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "landscape"
-    ],
-    "created_at": "2026-09-06T09:28:43.937Z",
-    "modified_at": "2026-09-06T09:28:43.937Z"
   },
   {
     "id": "1acdedf3-04fe-40ae-b723-4f0522a5344e",
@@ -37441,38 +36116,6 @@
     "modified_at": "2026-10-20T08:08:24.362Z"
   },
   {
-    "id": "474d68d4-b9c7-47b8-be34-103e3caf7efa",
-    "title": "Morro Bay Yacht Club",
-    "stream_url": "https://www.youtube-nocookie.com/embed/jpTWh9bKULw?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/jpTWh9bKULw/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "California",
-      "city": "Morro Bay",
-      "coordinate": {
-        "latitude": 44.58116,
-        "longitude": 11.50476
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "boats",
-      "sea views",
-      "harbours",
-      "marinas"
-    ],
-    "created_at": "2026-09-05T23:28:43.937Z",
-    "modified_at": "2026-10-20T02:46:59.422Z"
-  },
-  {
     "id": "dee447a5-cfe1-4a41-88d9-548c4670533e",
     "title": "Brick-Paved Courtyard",
     "stream_url": "http://80.11.95.43/mjpg/video.mjpg",
@@ -37614,36 +36257,6 @@
     "categories": [],
     "created_at": "2026-09-05T18:58:43.937Z",
     "modified_at": "2026-09-05T18:58:43.937Z"
-  },
-  {
-    "id": "5f4d6d33-08fe-4140-9aa5-2c00c630aad1",
-    "title": "Carolina Beach Surf at Hamlet Avenue",
-    "stream_url": "https://www.youtube-nocookie.com/embed/cVRG4zYdUP0?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/cVRG4zYdUP0/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "North Carolina",
-      "city": "Carolina Beach",
-      "coordinate": {
-        "latitude": 34.03517,
-        "longitude": -77.8936
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 854,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views"
-    ],
-    "created_at": "2026-09-05T18:28:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "e522fdd5-eae2-4cef-9557-4ca182bacbc7",
@@ -37793,66 +36406,6 @@
     "modified_at": "2026-09-05T14:58:43.937Z"
   },
   {
-    "id": "85d88486-82c4-4a28-9452-b53845151a2c",
-    "title": "NSF Fleetcam",
-    "stream_url": "https://www.youtube-nocookie.com/embed/cOmmvhDQ2HM?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/cOmmvhDQ2HM/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Florida",
-      "city": "Cape Canaveral",
-      "coordinate": {
-        "latitude": 28.41611,
-        "longitude": -80.60783
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "boats",
-      "harbours"
-    ],
-    "created_at": "2026-09-05T13:28:43.937Z",
-    "modified_at": "2026-09-27T23:03:34.149Z"
-  },
-  {
-    "id": "6eb90bee-9a30-4fe5-b576-fe24e6aaa9ab",
-    "title": "Market Square, Newburyport",
-    "stream_url": "https://www.youtube-nocookie.com/embed/VsuSbXPN93o?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/VsuSbXPN93o/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Massachusetts",
-      "city": "Newburyport",
-      "coordinate": {
-        "latitude": 42.81259,
-        "longitude": -70.87728
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "squares"
-    ],
-    "created_at": "2026-09-05T10:28:43.937Z",
-    "modified_at": "2026-09-05T10:28:43.937Z"
-  },
-  {
     "id": "27c107d1-b333-47b3-b7f8-b8835d7bad61",
     "title": "Construction site and access road",
     "stream_url": "http://182.52.50.152:82/webcapture.jpg?command=snap&channel=1?0",
@@ -37880,36 +36433,6 @@
     ],
     "created_at": "2026-09-05T09:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "e6090dd6-fde0-48f3-a1e1-95393526979f",
-    "title": "Downtown Tucson",
-    "stream_url": "https://www.youtube-nocookie.com/embed/T1xu3QXxlDY?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/T1xu3QXxlDY/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Arizona",
-      "city": "Tucson",
-      "coordinate": {
-        "latitude": 31.408533,
-        "longitude": -109.879335
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 3840,
-      "height": 2160
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "city views"
-    ],
-    "created_at": "2026-09-05T08:28:43.937Z",
-    "modified_at": "2026-09-05T08:28:43.937Z"
   },
   {
     "id": "59b9ebed-f9f1-432e-a226-f84e3bb652dc",
@@ -38053,37 +36576,6 @@
     ],
     "created_at": "2026-09-05T03:58:43.937Z",
     "modified_at": "2026-11-27T09:48:36.914091Z"
-  },
-  {
-    "id": "dfdd6f17-7c44-4739-9ddc-de9441867601",
-    "title": "NY 17 Eastbound at Exit 106",
-    "stream_url": "http://63.40.250.5/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://63.40.250.5/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Pennsylvania",
-      "city": "Philadelphia",
-      "coordinate": {
-        "latitude": 39.95234,
-        "longitude": -75.16379
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 320,
-      "height": 180
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "highways",
-      "roads",
-      "traffic"
-    ],
-    "created_at": "2026-09-05T02:58:43.937Z",
-    "modified_at": "2026-11-29T09:18:42Z"
   },
   {
     "id": "595a1445-1914-4a91-bf67-2ec225172ec5",
@@ -38832,35 +37324,6 @@
     "modified_at": "2026-10-13T15:35:13.000Z"
   },
   {
-    "id": "971234ff-b40b-4abf-a0c4-5528cf68f6df",
-    "title": "Cadiz street",
-    "stream_url": "https://www.youtube-nocookie.com/embed/nNK_Ks6XAfU?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/nNK_Ks6XAfU/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Kentucky",
-      "city": "Cadiz",
-      "coordinate": {
-        "latitude": 36.886202,
-        "longitude": -87.975876
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic"
-    ],
-    "created_at": "2026-09-03T22:28:43.937Z",
-    "modified_at": "2026-10-16T18:30:23.741Z"
-  },
-  {
     "id": "76b3d4ab-4b1c-4e95-8b44-c74d588be80d",
     "title": "Residential Sidewalk and Street",
     "stream_url": "http://66.103.160.160/mjpg/video.mjpg",
@@ -38947,36 +37410,6 @@
     ],
     "created_at": "2026-09-03T19:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "4e5cdd5d-07d3-4a59-8089-67d374aad83e",
-    "title": "Cornell Lab Feeder",
-    "stream_url": "https://www.youtube-nocookie.com/embed/x10vL6_47Dw?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/x10vL6_47Dw/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New York",
-      "city": "Ithaca",
-      "coordinate": {
-        "latitude": 40.731774,
-        "longitude": -74.001167
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 3840,
-      "height": 2160
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature",
-      "animals"
-    ],
-    "created_at": "2026-09-03T19:28:43.937Z",
-    "modified_at": "2026-10-07T18:09:35.950Z"
   },
   {
     "id": "bc0c1ccf-d001-4cf7-bfb7-04441a1b6bd4",
@@ -39125,35 +37558,6 @@
     ],
     "created_at": "2026-09-03T14:58:43.937Z",
     "modified_at": "2026-11-29T08:50:52Z"
-  },
-  {
-    "id": "75448d99-59ca-422a-837b-3a0fc62f6b47",
-    "title": "Paved Forecourt and Road Edge",
-    "stream_url": "http://67.53.204.42:8001/webcapture.jpg?command=snap&channel=1?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://67.53.204.42:8001/webcapture.jpg?command=snap&channel=1?0",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "California",
-      "city": "Los Angeles",
-      "coordinate": {
-        "latitude": 34.05223,
-        "longitude": -118.24368
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "roads"
-    ],
-    "created_at": "2026-09-03T13:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "a782f557-7be2-4d7c-ae27-82ae35465b19",
@@ -39901,36 +38305,6 @@
     "modified_at": "2026-09-02T12:58:43.937Z"
   },
   {
-    "id": "bbce080a-fa2d-4433-b7f4-518f24947170",
-    "title": "Silver Bay Marina",
-    "stream_url": "https://www.youtube-nocookie.com/embed/zTVWJ3Mc0Ag?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/zTVWJ3Mc0Ag/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Wisconsin",
-      "city": "Superior",
-      "coordinate": {
-        "latitude": 44.00851,
-        "longitude": -92.441239
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "marinas",
-      "boats"
-    ],
-    "created_at": "2026-09-02T12:28:43.937Z",
-    "modified_at": "2026-09-02T12:28:43.937Z"
-  },
-  {
     "id": "1349d9d0-0259-4dcc-9f7a-7c4ddb6e0487",
     "title": "Lindisfarne Castle",
     "stream_url": "https://s148.ipcamlive.com/streams/94prpvfx0f1x9il3l/stream.m3u8",
@@ -40198,35 +38572,6 @@
     "modified_at": "2026-10-20T08:08:24.362Z"
   },
   {
-    "id": "54d79577-65ff-4572-b3ee-9f7507b34871",
-    "title": "Auburn Municipal Airport",
-    "stream_url": "https://www.youtube-nocookie.com/embed/t0J6D3XAVh8?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/t0J6D3XAVh8/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "California",
-      "city": "Auburn",
-      "coordinate": {
-        "latitude": 38.897894,
-        "longitude": -121.069
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "airports"
-    ],
-    "created_at": "2026-09-01T21:28:43.937Z",
-    "modified_at": "2026-10-19T21:25:34.483Z"
-  },
-  {
     "id": "a559a399-591d-46b2-b87f-86264e93a0ea",
     "title": "Interior Stairwell and Landing",
     "stream_url": "http://180.65.35.170:8000/webcapture.jpg?command=snap&channel=1?0",
@@ -40286,33 +38631,6 @@
     "modified_at": "2026-09-01T18:58:43.937Z"
   },
   {
-    "id": "1a89d16f-a234-4c57-956c-908b147d1bd5",
-    "title": "Unverified camera",
-    "stream_url": "http://168.215.226.11/nph-mjpeg.cgi?0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://168.215.226.11/nph-jpeg.cgi?0",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Hawaii",
-      "city": "Honolulu",
-      "coordinate": {
-        "latitude": 21.331943,
-        "longitude": -157.857013
-      },
-      "timezone": "-10:00"
-    },
-    "resolution": {
-      "width": 2560,
-      "height": 1944
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [],
-    "created_at": "2026-09-01T17:58:43.937Z",
-    "modified_at": "2026-09-01T17:58:43.937Z"
-  },
-  {
     "id": "e881f49b-3486-437c-98a8-ca92ec33aa49",
     "title": "Vegetation research monitoring",
     "stream_url": "http://205.149.147.162/nph-jpeg.cgi?0",
@@ -40370,33 +38688,6 @@
     ],
     "created_at": "2026-09-01T16:28:43.937Z",
     "modified_at": "2026-09-01T16:28:43.937Z"
-  },
-  {
-    "id": "8c619eac-b61d-4d40-b146-ebbed975fc09",
-    "title": "Unverified camera",
-    "stream_url": "http://152.10.6.217/nph-jpeg.cgi?0",
-    "stream_type": "snapshot",
-    "preview_url": "http://www.insecam.org/static/thumb/976600.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "North Carolina",
-      "city": "Boone",
-      "coordinate": {
-        "latitude": 36.209499,
-        "longitude": -81.669862
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1296,
-      "height": 960
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [],
-    "created_at": "2026-09-01T15:58:43.937Z",
-    "modified_at": "2026-11-29T08:50:52Z"
   },
   {
     "id": "0665eeba-99a6-4986-8e9a-9e81ed011339",
@@ -40660,36 +38951,6 @@
     "modified_at": "2026-09-01T08:58:43.937Z"
   },
   {
-    "id": "9e0e03e0-e3cc-4735-8ce4-eeeffbcac87d",
-    "title": "Town Rooftops and Distant Countryside",
-    "stream_url": "http://168.215.226.12/nph-mjpeg.cgi?0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://168.215.226.12/nph-jpeg.cgi?0",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Hawaii",
-      "city": "Honolulu",
-      "coordinate": {
-        "latitude": 21.331943,
-        "longitude": -157.857013
-      },
-      "timezone": "-10:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "city views",
-      "landscape"
-    ],
-    "created_at": "2026-09-01T07:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "9bc8c8f3-f094-4450-96ca-3b54a63b27e1",
     "title": "Vegetation research monitoring",
     "stream_url": "http://205.149.147.147/nph-jpeg.cgi?0",
@@ -40746,37 +39007,6 @@
     ],
     "created_at": "2026-09-01T05:58:43.937Z",
     "modified_at": "2026-09-01T05:58:43.937Z"
-  },
-  {
-    "id": "34d60535-a66c-497a-bdc7-196f5932e5fd",
-    "title": "Forest canopy",
-    "stream_url": "http://129.89.78.91/nph-mjpeg.cgi?0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://129.89.78.91/nph-jpeg.cgi?0",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Wisconsin",
-      "city": "Milwaukee",
-      "coordinate": {
-        "latitude": 43.03428,
-        "longitude": -87.91512
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1296,
-      "height": 960
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "forests",
-      "nature",
-      "landscape"
-    ],
-    "created_at": "2026-09-01T04:58:43.937Z",
-    "modified_at": "2026-09-01T04:58:43.937Z"
   },
   {
     "id": "ef5e99bd-392d-48c8-9e08-4c2cc834d8ab",
@@ -41421,36 +39651,6 @@
     "modified_at": "2026-08-31T08:28:43.937Z"
   },
   {
-    "id": "e45f8e68-ee58-4d9c-96d9-9e17bfb5ee35",
-    "title": "Garden feeder among trees",
-    "stream_url": "http://35.8.156.153/nph-mjpeg.cgi?0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://35.8.156.153/nph-jpeg.cgi?0",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Michigan",
-      "city": "East Lansing",
-      "coordinate": {
-        "latitude": 42.651242,
-        "longitude": -84.492142
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1024,
-      "height": 768
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "birds",
-      "nature"
-    ],
-    "created_at": "2026-08-31T07:58:43.937Z",
-    "modified_at": "2026-08-31T07:58:43.937Z"
-  },
-  {
     "id": "bdd04636-8874-48f4-b2d3-ea5d27396cbd",
     "title": "Vegetation research monitoring",
     "stream_url": "http://205.149.147.145/nph-jpeg.cgi?0",
@@ -41478,36 +39678,6 @@
     ],
     "created_at": "2026-08-31T06:58:43.937Z",
     "modified_at": "2026-08-31T06:58:43.937Z"
-  },
-  {
-    "id": "0cb38dd9-cd58-4fe3-b330-92affbd43b80",
-    "title": "Track Side Trail",
-    "stream_url": "https://www.youtube-nocookie.com/embed/d1KPGm1aWWE?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/d1KPGm1aWWE/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Wisconsin",
-      "city": "Eagle River",
-      "coordinate": {
-        "latitude": 44.392485,
-        "longitude": -89.816896
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "parking"
-    ],
-    "created_at": "2026-08-31T06:28:43.937Z",
-    "modified_at": "2026-08-31T06:28:43.937Z"
   },
   {
     "id": "43e6cab7-f3ac-4366-beaa-9578da17e6ba",
@@ -42195,35 +40365,6 @@
     "is_popular": false,
     "categories": [],
     "created_at": "2026-08-30T08:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "3f495580-433d-4c7b-91eb-a178d88741ca",
-    "title": "Blurred Town Panorama",
-    "stream_url": "http://68.170.125.44:50000/cgi-bin/mjpeg?resolution=640&framerate=5",
-    "stream_type": "mjpeg",
-    "preview_url": "http://68.170.125.44:50000/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Minnesota",
-      "city": "Brainerd",
-      "coordinate": {
-        "latitude": 46.34172,
-        "longitude": -94.14228
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "city views"
-    ],
-    "created_at": "2026-08-30T05:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
@@ -43156,35 +41297,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "55d76678-0467-41ca-b102-aa427e101e88",
-    "title": "Parking area beside buildings",
-    "stream_url": "http://119.12.32.112:8081/cgi-bin/faststream.jpg?stream=half&fps=15",
-    "stream_type": "mjpeg",
-    "preview_url": "http://119.12.32.112:8081/record/current.jpg",
-    "location": {
-      "country": "Australia",
-      "country_code": "AU",
-      "region": "Queensland",
-      "city": "Currajong",
-      "coordinate": {
-        "latitude": -19.27566,
-        "longitude": 146.77918
-      },
-      "timezone": "+10:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "parking"
-    ],
-    "created_at": "2026-08-28T09:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "f328c951-859c-4360-9586-cc3b947bc6c9",
     "title": "Construction equipment and rooftops",
     "stream_url": "http://90.149.31.96:50000/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
@@ -43295,36 +41407,6 @@
     "modified_at": "2026-11-27T09:48:36.914091Z"
   },
   {
-    "id": "e0ab0fdc-ed61-4996-bae4-d8be512e6848",
-    "title": "Resorts Casino Hotel Beach, Atlantic City",
-    "stream_url": "https://www.youtube-nocookie.com/embed/vVyBOU9Huvo?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/vVyBOU9Huvo/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New Jersey",
-      "city": "Atlantic City",
-      "coordinate": {
-        "latitude": 39.36428,
-        "longitude": -74.42293
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 2560,
-      "height": 1440
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "hotels",
-      "city views"
-    ],
-    "created_at": "2026-08-28T03:28:43.937Z",
-    "modified_at": "2026-08-28T03:28:43.937Z"
-  },
-  {
     "id": "2327fd52-0565-4f60-848f-046c669475ff",
     "title": "Advertising display",
     "stream_url": "http://162.191.205.206:81/record/current.jpg",
@@ -43379,37 +41461,6 @@
     "modified_at": "2026-08-28T00:58:43.937Z"
   },
   {
-    "id": "9088c735-1653-4c3f-87c8-4fee3576c25b",
-    "title": "Turquoise Place Beach",
-    "stream_url": "https://www.youtube-nocookie.com/embed/pJqrjIuvGFE?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/pJqrjIuvGFE/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Alabama",
-      "city": "Orange Beach",
-      "coordinate": {
-        "latitude": 31.971263,
-        "longitude": -87.861397
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "hotels",
-      "sea views"
-    ],
-    "created_at": "2026-08-28T00:28:43.937Z",
-    "modified_at": "2026-09-23T11:12:09.210Z"
-  },
-  {
     "id": "c90adfc4-84be-4299-9d55-e981a88b929c",
     "title": "Two-Lane Road and Marked Crossing",
     "stream_url": "http://63.40.149.166/mjpg/video.mjpg",
@@ -43437,36 +41488,6 @@
     ],
     "created_at": "2026-08-27T23:58:43.937Z",
     "modified_at": "2026-10-19T21:25:34.483Z"
-  },
-  {
-    "id": "2e5d96e3-3acc-4b6a-a52a-db37c5fed4d1",
-    "title": "Eel Pond, Falmouth",
-    "stream_url": "https://www.youtube-nocookie.com/embed/moLxu7LGuKk?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/moLxu7LGuKk/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Massachusetts",
-      "city": "Falmouth",
-      "coordinate": {
-        "latitude": 43.72953,
-        "longitude": -70.24199
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "boats",
-      "bays"
-    ],
-    "created_at": "2026-08-27T22:28:43.937Z",
-    "modified_at": "2026-09-20T07:16:58.468Z"
   },
   {
     "id": "2387f86b-791e-41f7-8aa6-70eef2f89557",
@@ -43607,36 +41628,6 @@
     "categories": [],
     "created_at": "2026-08-27T17:58:43.937Z",
     "modified_at": "2026-08-27T17:58:43.937Z"
-  },
-  {
-    "id": "4e76a6bc-9787-4d1c-a89b-8a158452ed59",
-    "title": "Cove, Leland",
-    "stream_url": "https://www.youtube-nocookie.com/embed/s7sY1waeOf4?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/s7sY1waeOf4/hqdefault.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Michigan",
-      "city": "Leland",
-      "coordinate": {
-        "latitude": 34.25628,
-        "longitude": -78.04471
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "bars & restaurants"
-    ],
-    "created_at": "2026-08-27T16:28:43.937Z",
-    "modified_at": "2026-09-23T07:12:09.210Z"
   },
   {
     "id": "31ea18c1-3a31-493f-8376-d7ae1592169f",
@@ -45557,39 +43548,6 @@
     "modified_at": "2026-08-25T02:58:43.937Z"
   },
   {
-    "id": "5259ec6b-be7d-4aff-bba0-9b6043fe125c",
-    "title": "Ginzan Onsen Riverside Inns",
-    "stream_url": "http://202.17.139.7/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://202.17.139.7/jpg/image.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Fukushima",
-      "city": "Fukushima",
-      "coordinate": {
-        "latitude": 37.767,
-        "longitude": 140.467
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "architecture",
-      "rivers",
-      "hotels",
-      "night views",
-      "waterfront"
-    ],
-    "created_at": "2026-08-24T22:58:43.937Z",
-    "modified_at": "2026-11-29T09:18:42Z"
-  },
-  {
     "id": "f18d4f44-d605-4e06-ac29-e648566b4432",
     "title": "Tromso Port City",
     "stream_url": "https://www.youtube-nocookie.com/embed/zKpPfH8u3GI?autoplay=0&amp;state=1",
@@ -45677,35 +43635,6 @@
     "modified_at": "2026-08-24T18:28:43.937Z"
   },
   {
-    "id": "6dd05619-3f1a-41c7-8862-3fbc27252f95",
-    "title": "Parking Lot and Roadside Buildings",
-    "stream_url": "http://67.43.220.114/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://67.43.220.114/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Wyoming",
-      "city": "Torrington",
-      "coordinate": {
-        "latitude": 42.06246,
-        "longitude": -104.18439
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "parking"
-    ],
-    "created_at": "2026-08-24T17:58:43.937Z",
-    "modified_at": "2026-11-29T09:18:42Z"
-  },
-  {
     "id": "96f104c4-1c60-4d3a-9fd8-66919dbe89b6",
     "title": "Waterfront Town and Mountain Wind Turbines",
     "stream_url": "http://79.160.121.82/mjpg/video.mjpg",
@@ -45736,36 +43665,6 @@
     ],
     "created_at": "2026-08-24T16:58:43.937Z",
     "modified_at": "2026-11-29T09:18:42Z"
-  },
-  {
-    "id": "1f871233-cfa7-48bd-bbec-6c8659dcf0a1",
-    "title": "Crystal Bay Beach",
-    "stream_url": "https://www.youtube-nocookie.com/embed/Fw9hgttWzIg?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/Fw9hgttWzIg/hqdefault.jpg",
-    "location": {
-      "country": "Thailand",
-      "country_code": "TH",
-      "region": "Surat Thani",
-      "city": "Ko Samui",
-      "coordinate": {
-        "latitude": 42.86806,
-        "longitude": -79.07194
-      },
-      "timezone": "+07:00"
-    },
-    "resolution": {
-      "width": 3840,
-      "height": 2160
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views"
-    ],
-    "created_at": "2026-08-24T16:28:43.937Z",
-    "modified_at": "2026-08-24T16:28:43.937Z"
   },
   {
     "id": "8afe7b3a-2cc1-4c3c-a9e7-3569c97c1bcd",
@@ -45824,35 +43723,6 @@
     "categories": [],
     "created_at": "2026-08-24T13:58:43.937Z",
     "modified_at": "2026-08-24T13:58:43.937Z"
-  },
-  {
-    "id": "7f8b43a7-23ef-492a-88de-d3c67f3313cf",
-    "title": "Embry-Riddle Flight Line in Daytona Beach",
-    "stream_url": "http://155.31.14.41:80/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://155.31.14.41/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Florida",
-      "city": "Daytona Beach",
-      "coordinate": {
-        "latitude": 29.199661,
-        "longitude": -81.043724
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "airports"
-    ],
-    "created_at": "2026-08-24T13:28:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "ad50ccca-962e-4476-80a1-f22e78867d15",
@@ -46488,35 +44358,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "e2c91508-44cf-47a4-8ba3-c9f3c07f0a3e",
-    "title": "Water-level gauge at a river",
-    "stream_url": "http://49.229.157.41:82/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://49.229.157.41:82/jpg/image.jpg",
-    "location": {
-      "country": "Thailand",
-      "country_code": "TH",
-      "region": "Krung Thep Maha Nakhon",
-      "city": "Bangkok",
-      "coordinate": {
-        "latitude": 13.75,
-        "longitude": 100.51667
-      },
-      "timezone": "+07:00"
-    },
-    "resolution": {
-      "width": 768,
-      "height": 576
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "rivers"
-    ],
-    "created_at": "2026-08-23T13:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "21e3dffb-522c-4a4d-83fd-d481fe5ae069",
     "title": "Laundrette Washing Machines and Payment Panels",
     "stream_url": "http://211.208.152.208:8000/webcapture.jpg?command=snap&channel=1?0",
@@ -47138,36 +44979,6 @@
     "categories": [],
     "created_at": "2026-08-22T16:58:43.937Z",
     "modified_at": "2026-08-22T16:58:43.937Z"
-  },
-  {
-    "id": "3c5f69ca-eac6-4504-9ba0-596884e1168f",
-    "title": "Storks nest, Sokolka",
-    "stream_url": "https://www.youtube-nocookie.com/embed/lhhSt9QfrVk?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/lhhSt9QfrVk/hqdefault.jpg",
-    "location": {
-      "country": "Poland",
-      "country_code": "PL",
-      "region": "Podlaskie",
-      "city": "Sokółka",
-      "coordinate": {
-        "latitude": 53.40715,
-        "longitude": 23.50228
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "birds",
-      "animals"
-    ],
-    "created_at": "2026-08-22T15:28:43.937Z",
-    "modified_at": "2026-08-22T15:28:43.937Z"
   },
   {
     "id": "61dac45f-ea9a-4f85-aca1-5f428ec1919b",
@@ -47910,35 +45721,6 @@
     "modified_at": "2026-08-21T13:58:43.937Z"
   },
   {
-    "id": "abe39e00-b054-47e8-afe2-2036a2bc22cf",
-    "title": "Waterfront Promenade and Open Water",
-    "stream_url": "http://64.19.73.203:8083/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
-    "preview_url": "http://64.19.73.203:8083/cgi-bin/viewer/video.jpg?r=0",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New York",
-      "city": "Watertown",
-      "coordinate": {
-        "latitude": 43.98444,
-        "longitude": -75.90054
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "waterfront"
-    ],
-    "created_at": "2026-08-21T10:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "fb44733d-4503-4907-ba10-47484acd56f5",
     "title": "Outdoor Yard Seen through a Wide-Angle Lens",
     "stream_url": "http://174.90.162.206/cgi-bin/faststream.jpg?stream=half&fps=15",
@@ -47993,35 +45775,6 @@
     ],
     "created_at": "2026-08-21T08:28:43.937Z",
     "modified_at": "2026-09-20T03:12:09.210Z"
-  },
-  {
-    "id": "712c210f-23d9-46fd-bc24-50f85f28da2f",
-    "title": "Stone Garden Steps and Terraced Planting",
-    "stream_url": "http://23.123.91.202:50000/cgi-bin/faststream.jpg?stream=half&fps=15",
-    "stream_type": "mjpeg",
-    "preview_url": "http://23.123.91.202:50000/record/current.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Illinois",
-      "city": "Chicago",
-      "coordinate": {
-        "latitude": 41.85003,
-        "longitude": -87.65005
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature"
-    ],
-    "created_at": "2026-08-21T07:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "7ccfe606-512a-4b8a-a113-0ba93de7e062",
@@ -48933,36 +46686,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "1243131d-d496-4627-96ea-9f912e21a449",
-    "title": "Storks nest, Nowy Kamień",
-    "stream_url": "https://www.youtube-nocookie.com/embed/edyyxfirLZU?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/edyyxfirLZU/hqdefault.jpg",
-    "location": {
-      "country": "Poland",
-      "country_code": "PL",
-      "region": "Subcarpathia",
-      "city": "Kamień",
-      "coordinate": {
-        "latitude": 50.32963,
-        "longitude": 22.15697
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "birds",
-      "animals"
-    ],
-    "created_at": "2026-08-20T03:28:43.937Z",
-    "modified_at": "2026-09-19T12:42:09.210Z"
-  },
-  {
     "id": "ee60a3ac-7595-477f-a225-c7a12930ab77",
     "title": "Elevator Cabin and Control Panel",
     "stream_url": "http://220.135.56.68:88/webcapture.jpg?command=snap&channel=1?0",
@@ -49189,37 +46912,6 @@
     ],
     "created_at": "2026-08-19T19:28:43.937Z",
     "modified_at": "2026-11-27T11:57:39.576233Z"
-  },
-  {
-    "id": "4be1fd58-4091-48d9-8a67-64cc56cd2bd5",
-    "title": "Coastal harbour and breakwater",
-    "stream_url": "http://216.183.150.40:8081/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://216.183.150.40:8081/jpg/image.jpg",
-    "location": {
-      "country": "Canada",
-      "country_code": "CA",
-      "region": "Ontario",
-      "city": "Collingwood",
-      "coordinate": {
-        "latitude": 44.4834,
-        "longitude": -80.21638
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "harbours",
-      "sea views",
-      "waterfront"
-    ],
-    "created_at": "2026-08-19T18:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "8fc2d009-c5e7-4379-a9eb-a82d481a282e",
@@ -49515,36 +47207,6 @@
       "bars & restaurants"
     ],
     "created_at": "2026-08-19T06:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "c53d638a-2695-4361-932f-bafbb5a39251",
-    "title": "White-Sand Beach and Seafront",
-    "stream_url": "http://205.215.255.11:80/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://205.215.255.11/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Maryland",
-      "city": "Baltimore",
-      "coordinate": {
-        "latitude": 39.297096,
-        "longitude": -76.607961
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views"
-    ],
-    "created_at": "2026-08-19T06:28:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
@@ -50180,35 +47842,6 @@
     "modified_at": "2026-08-18T08:58:43.937Z"
   },
   {
-    "id": "6358ec89-7f01-45e1-b349-b718b8779e68",
-    "title": "Paso del Norte North View",
-    "stream_url": "https://www.youtube-nocookie.com/embed/0Pg3S6s76IE?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/0Pg3S6s76IE/hqdefault.jpg",
-    "location": {
-      "country": "Mexico",
-      "country_code": "MX",
-      "region": "Chihuahua",
-      "city": "Ciudad Juárez",
-      "coordinate": {
-        "latitude": 23,
-        "longitude": -102
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic"
-    ],
-    "created_at": "2026-08-18T07:28:43.937Z",
-    "modified_at": "2026-08-18T07:28:43.937Z"
-  },
-  {
     "id": "38c56cf0-c85f-4ea4-ba65-fef71d45682b",
     "title": "Close view of a wall",
     "stream_url": "http://213.200.230.69/mjpg/video.mjpg",
@@ -50234,35 +47867,6 @@
     "categories": [],
     "created_at": "2026-08-18T06:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "aef216ac-4df8-498c-8e41-4a16266f2ff1",
-    "title": "Villa del Palmar Loreto, MX",
-    "stream_url": "https://www.youtube-nocookie.com/embed/0GwE1vu460k?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/0GwE1vu460k/hqdefault.jpg",
-    "location": {
-      "country": "Mexico",
-      "country_code": "MX",
-      "region": "Baja California Sur",
-      "city": "Loreto",
-      "coordinate": {
-        "latitude": 22.27248,
-        "longitude": -101.98898
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 2560,
-      "height": 1440
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "hotels"
-    ],
-    "created_at": "2026-08-18T05:28:43.937Z",
-    "modified_at": "2026-09-29T11:09:35.950Z"
   },
   {
     "id": "8a61eca6-e692-49db-a58e-aada1d76878e",
@@ -50413,36 +48017,6 @@
     "modified_at": "2026-08-18T00:58:43.937Z"
   },
   {
-    "id": "b1cab82b-c465-435e-9eac-be4d35bd32b9",
-    "title": "Airfield runway and mountains",
-    "stream_url": "http://205.220.208.46/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://205.220.208.46/-wvhttp-01-/GetOneShot?image_size=640x480",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Idaho",
-      "city": "Coeur D'Alene",
-      "coordinate": {
-        "latitude": 47.684791,
-        "longitude": -116.779229
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "airports",
-      "mountains"
-    ],
-    "created_at": "2026-08-17T23:58:43.937Z",
-    "modified_at": "2026-08-17T23:58:43.937Z"
-  },
-  {
     "id": "c5d5a5ed-dcd4-4f95-8173-90ba31465a5a",
     "title": "Irish center, Playa del Inglés",
     "stream_url": "https://www.youtube-nocookie.com/embed/o09siXxJw9A?autoplay=0&amp;state=1",
@@ -50582,37 +48156,6 @@
     "categories": [],
     "created_at": "2026-08-17T17:58:43.937Z",
     "modified_at": "2026-08-17T17:58:43.937Z"
-  },
-  {
-    "id": "b4809f11-c9e6-4d66-be7e-790ac7fb1f62",
-    "title": "City road junction and roadside buildings",
-    "stream_url": "http://166.144.40.20/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://166.144.40.20/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Texas",
-      "city": "Houston",
-      "coordinate": {
-        "latitude": 29.76328,
-        "longitude": -95.36327
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 0,
-      "height": 0
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "roads",
-      "traffic",
-      "city views"
-    ],
-    "created_at": "2026-08-17T16:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "e690f429-082d-4a4c-9ddc-b0520dcd2cf4",
@@ -50986,36 +48529,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "5bc0dd8f-d1aa-4bc9-a069-ea414486952b",
-    "title": "Cabana Bâlea Lac",
-    "stream_url": "https://www.youtube-nocookie.com/embed/87D-GzRNOq4?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/87D-GzRNOq4/hqdefault.jpg",
-    "location": {
-      "country": "Romania",
-      "country_code": "RO",
-      "region": "Sibiu County",
-      "city": "Cârţişoara",
-      "coordinate": {
-        "latitude": 13.5,
-        "longitude": 14.5
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "nature"
-    ],
-    "created_at": "2026-08-17T00:28:43.937Z",
-    "modified_at": "2026-08-17T00:28:43.937Z"
-  },
-  {
     "id": "990e6dd0-989a-4411-8fa6-b9d536a0a55e",
     "title": "No video signal",
     "stream_url": "http://173.167.192.157:8080/cgi-bin/mjpeg?resolution=640&framerate=5",
@@ -51275,66 +48788,6 @@
     "modified_at": "2026-08-16T15:58:43.937Z"
   },
   {
-    "id": "663ab000-9baf-4b93-b0df-8e7c847b94f2",
-    "title": "Lake and Tree-Lined Shore",
-    "stream_url": "rtsp://66.188.133.122/live.sdp",
-    "stream_type": "rtsp",
-    "preview_url": "http://66.188.133.122/cgi-bin/viewer/video.jpg?r=0",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Wisconsin",
-      "city": "Janesville",
-      "coordinate": {
-        "latitude": 42.68279,
-        "longitude": -89.01872
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 800
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "nature"
-    ],
-    "created_at": "2026-08-16T14:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "55a26648-c6d8-41db-9384-aa513717b716",
-    "title": "Promenada Codlea",
-    "stream_url": "https://www.youtube-nocookie.com/embed/UoqI-CdDGIs?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/UoqI-CdDGIs/hqdefault.jpg",
-    "location": {
-      "country": "Romania",
-      "country_code": "RO",
-      "region": "Brașov County",
-      "city": "Codlea",
-      "coordinate": {
-        "latitude": 45.7,
-        "longitude": 25.45
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "city views"
-    ],
-    "created_at": "2026-08-16T14:28:43.937Z",
-    "modified_at": "2026-09-17T17:42:09.210Z"
-  },
-  {
     "id": "0d93261f-a1b7-41c4-9d9e-da4e50c5f7b1",
     "title": "No video signal",
     "stream_url": "http://128.116.134.121:5000/mjpg/video.mjpg",
@@ -51389,37 +48842,6 @@
     ],
     "created_at": "2026-08-16T12:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "56d2514f-a38e-495d-bdc3-d327ffac5863",
-    "title": "Sorobon Beach Resort",
-    "stream_url": "https://www.youtube-nocookie.com/embed/EcumU_n6fTY?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/EcumU_n6fTY/hqdefault.jpg",
-    "location": {
-      "country": "Bonaire, Saint Eustatius and Saba ",
-      "country_code": "BQ",
-      "region": "Bonaire",
-      "city": "Kralendijk",
-      "coordinate": {
-        "latitude": 12.2,
-        "longitude": -68.25
-      },
-      "timezone": "-04:00"
-    },
-    "resolution": {
-      "width": 2560,
-      "height": 1280
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views",
-      "islands"
-    ],
-    "created_at": "2026-08-16T11:28:43.937Z",
-    "modified_at": "2026-08-16T11:28:43.937Z"
   },
   {
     "id": "88a65fb6-613f-4ba7-ba22-acdc4765fe2d",
@@ -52258,36 +49680,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "a62952a0-2c10-4d4b-9d0f-86cd3c6819a6",
-    "title": "Road and Rural Landscape",
-    "stream_url": "http://125.17.248.94:8080/cgi-bin/viewer/video.jpg?r=0",
-    "stream_type": "snapshot",
-    "preview_url": "http://125.17.248.94:8080/cgi-bin/viewer/video.jpg?r=0",
-    "location": {
-      "country": "India",
-      "country_code": "IN",
-      "region": "Maharashtra",
-      "city": "Mumbai",
-      "coordinate": {
-        "latitude": 19.01441,
-        "longitude": 72.84794
-      },
-      "timezone": "+05:30"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "roads"
-    ],
-    "created_at": "2026-08-15T02:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "de24e608-2932-4ede-9e9a-e114873c016a",
     "title": "Road and Rural Landscape",
     "stream_url": "http://125.17.248.94/cgi-bin/viewer/video.jpg?r=0",
@@ -52664,36 +50056,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "f76fc5f7-bb2f-40b0-ab0f-826b538c20a4",
-    "title": "Canopy Lodge",
-    "stream_url": "https://www.youtube-nocookie.com/embed/WtoxxHADnGk?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/WtoxxHADnGk/hqdefault.jpg",
-    "location": {
-      "country": "Panama",
-      "country_code": "PA",
-      "region": "Coclé",
-      "city": "Alto de La Estancia",
-      "coordinate": {
-        "latitude": 33.06794,
-        "longitude": -80.95371
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "animals",
-      "birds"
-    ],
-    "created_at": "2026-08-14T07:28:43.937Z",
-    "modified_at": "2026-08-14T07:28:43.937Z"
-  },
-  {
     "id": "6ce030fd-25ee-486b-a311-da471d363bb6",
     "title": "Advertising display",
     "stream_url": "http://166.169.175.193:81/record/current.jpg",
@@ -52924,37 +50286,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "72ae3ba8-bf2f-44d1-9faf-fd4ecee62f0f",
-    "title": "Lakeside road",
-    "stream_url": "http://137.26.218.174/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://137.26.218.174/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Colorado",
-      "city": "Greenwood Village",
-      "coordinate": {
-        "latitude": 39.613087,
-        "longitude": -104.883925
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "roads",
-      "waterfront"
-    ],
-    "created_at": "2026-08-13T21:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "a01c1da7-152c-42d9-8e76-cb08b47abb69",
     "title": "Water Channel beside a Grassy Field",
     "stream_url": "http://213.3.20.173:50001/cgi-bin/faststream.jpg?stream=half&fps=15",
@@ -53182,35 +50513,6 @@
     "categories": [],
     "created_at": "2026-08-13T11:58:43.937Z",
     "modified_at": "2026-08-13T11:58:43.937Z"
-  },
-  {
-    "id": "a1a9a156-e710-4c65-9223-8b9d254ed431",
-    "title": "Seal Rehabilitation and Research Centre",
-    "stream_url": "https://www.youtube-nocookie.com/embed/aXAsMcmtJTc?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/aXAsMcmtJTc/hqdefault.jpg",
-    "location": {
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "region": "Groningen",
-      "city": "Eenrum",
-      "coordinate": {
-        "latitude": 4.75,
-        "longitude": 11.83333
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "animals"
-    ],
-    "created_at": "2026-08-13T11:28:43.937Z",
-    "modified_at": "2026-08-13T11:28:43.937Z"
   },
   {
     "id": "641217bd-0e45-4975-bf03-a8b0b51b71a4",
@@ -53557,37 +50859,6 @@
     ],
     "created_at": "2026-08-12T22:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "910cd3c1-dac3-42b0-8fe5-e380cd3936bd",
-    "title": "Mount Buller Ski Resort",
-    "stream_url": "https://www.youtube-nocookie.com/embed/WMx2m-O6eug?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/WMx2m-O6eug/hqdefault.jpg",
-    "location": {
-      "country": "Australia",
-      "country_code": "AU",
-      "region": "Victoria",
-      "city": "Mount Buller",
-      "coordinate": {
-        "latitude": -37.14595,
-        "longitude": 146.43694
-      },
-      "timezone": "+10:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "mountains",
-      "nature",
-      "ski resorts"
-    ],
-    "created_at": "2026-08-12T22:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
   },
   {
     "id": "cc5740f7-47f8-427b-9942-5c6fd8d978b7",
@@ -54354,37 +51625,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "3d49ac42-a913-4792-8ed1-819f75a0e521",
-    "title": "Coastal road and railway",
-    "stream_url": "http://50.199.215.189/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://50.199.215.189/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Massachusetts",
-      "city": "Barnstable",
-      "coordinate": {
-        "latitude": 41.70011,
-        "longitude": -70.29947
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "sea views",
-      "roads",
-      "trains"
-    ],
-    "created_at": "2026-08-11T18:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "ba89d4bf-ddd1-4966-aacb-42b9ae5036c1",
     "title": "Advertising display",
     "stream_url": "http://166.168.156.187:81/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
@@ -54724,37 +51964,6 @@
     "modified_at": "2026-08-11T03:58:43.937Z"
   },
   {
-    "id": "b673ccdc-ff59-4a37-9e3f-29e26dc7804a",
-    "title": "Kabukicho Street in Shinjuku",
-    "stream_url": "https://www.youtube-nocookie.com/embed/DjdUEyjx8GM?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/DjdUEyjx8GM/hqdefault.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Tokyo",
-      "city": "Tokyo",
-      "coordinate": {
-        "latitude": 35.6941628,
-        "longitude": 139.7002903
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "streets",
-      "city views",
-      "pedestrian areas"
-    ],
-    "created_at": "2026-08-11T02:28:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
     "id": "78f34b7e-51f7-47c1-b203-b63c84e9f972",
     "title": "Work yard with parked vans",
     "stream_url": "http://87.250.212.72:80/webcapture.jpg?command=snap&channel=1?1786370832",
@@ -54836,36 +52045,6 @@
     "categories": [],
     "created_at": "2026-08-10T23:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "6299b2b9-3a48-48b0-8c84-1349fa00a26d",
-    "title": "City Intersection and Pedestrian Crossings",
-    "stream_url": "http://89.104.109.62:8081/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://89.104.109.62:8081/jpg/image.jpg",
-    "location": {
-      "country": "Russian Federation",
-      "country_code": "RU",
-      "region": "Sankt-Peterburg",
-      "city": "Saint Petersburg",
-      "coordinate": {
-        "latitude": 59.89444,
-        "longitude": 30.26417
-      },
-      "timezone": "+03:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "streets",
-      "traffic"
-    ],
-    "created_at": "2026-08-10T21:58:43.937Z",
-    "modified_at": "2026-11-29T08:50:52Z"
   },
   {
     "id": "86604713-ceaa-4c32-9295-ed37610600f8",
@@ -55066,37 +52245,6 @@
     ],
     "created_at": "2026-08-10T15:28:43.937Z",
     "modified_at": "2026-09-25T16:09:35.950Z"
-  },
-  {
-    "id": "14c0eda7-b77c-437f-bcd2-b0305e258f56",
-    "title": "Lawn and trees beside a lake",
-    "stream_url": "http://64.19.81.38:82/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://64.19.81.38:82/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New York",
-      "city": "Watertown",
-      "coordinate": {
-        "latitude": 43.97478,
-        "longitude": -75.91076
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "nature",
-      "landscape"
-    ],
-    "created_at": "2026-08-10T14:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "9a3c641d-2428-4c7c-983d-d7c7053a9084",
@@ -55899,36 +53047,6 @@
     ],
     "created_at": "2026-08-09T13:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "9a7002d9-26ac-47f9-8cd4-7ca834c8559a",
-    "title": "Mount Fuji Volcano",
-    "stream_url": "https://www.youtube-nocookie.com/embed/Sv9hcJ3k5h4?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/Sv9hcJ3k5h4/hqdefault.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Shizuoka",
-      "city": "Fuji",
-      "coordinate": {
-        "latitude": 19.44276,
-        "longitude": -155.23398
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 3840,
-      "height": 2160
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "volcanoes",
-      "mountains"
-    ],
-    "created_at": "2026-08-09T13:28:43.937Z",
-    "modified_at": "2026-08-09T13:28:43.937Z"
   },
   {
     "id": "0d5387c3-6cc7-42d0-ae64-f88fe5808882",
@@ -57166,36 +54284,6 @@
     "modified_at": "2026-08-07T20:58:43.937Z"
   },
   {
-    "id": "d02787e6-90da-4828-b20a-16ee571ac10a",
-    "title": "Tomahawk Resort Waterfront",
-    "stream_url": "http://69.157.197.139:80/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://69.157.197.139:80/jpg/image.jpg",
-    "location": {
-      "country": "Canada",
-      "country_code": "CA",
-      "region": "Ontario",
-      "city": "Mississauga",
-      "coordinate": {
-        "latitude": 43.60208,
-        "longitude": -79.750097
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "waterfront"
-    ],
-    "created_at": "2026-08-07T20:28:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
     "id": "ccbc9eb3-3799-4755-90cd-c62e4ef31fe6",
     "title": "Outdoor wooden steps",
     "stream_url": "http://89.24.79.199:8081/cgi-bin/viewer/video.jpg?r=0",
@@ -57661,36 +54749,6 @@
     "modified_at": "2026-08-07T02:28:43.937Z"
   },
   {
-    "id": "513e2c46-6fe9-4ee9-9652-15a0adf937bf",
-    "title": "Golden Eagles Nest",
-    "stream_url": "https://www.youtube-nocookie.com/embed/sYBI8iRZbQU?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/sYBI8iRZbQU/hqdefault.jpg",
-    "location": {
-      "country": "Latvia",
-      "country_code": "LV",
-      "region": "Ogre",
-      "city": "Ogre",
-      "coordinate": {
-        "latitude": 57,
-        "longitude": 25
-      },
-      "timezone": "+03:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "birds",
-      "animals"
-    ],
-    "created_at": "2026-08-06T23:28:43.937Z",
-    "modified_at": "2026-09-23T19:39:35.950Z"
-  },
-  {
     "id": "e48496ee-f317-4e5c-a0e8-6d69c5dc0bce",
     "title": "Multiple views of a water channel",
     "stream_url": "http://85.206.177.87:8083/cgi-bin/faststream.jpg?stream=half&fps=15",
@@ -58070,36 +55128,6 @@
     "modified_at": "2026-08-06T10:58:43.937Z"
   },
   {
-    "id": "91b6dfe3-0010-4f0f-8623-18087c182019",
-    "title": "Niseko Hanazono Resort",
-    "stream_url": "https://www.youtube-nocookie.com/embed/1ksmiy6EsDo?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/1ksmiy6EsDo/hqdefault.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Hokkaido",
-      "city": "Kutchan",
-      "coordinate": {
-        "latitude": 35.68536,
-        "longitude": 139.75309
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 3840,
-      "height": 2160
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "ski resorts"
-    ],
-    "created_at": "2026-08-06T10:28:43.937Z",
-    "modified_at": "2026-08-06T10:28:43.937Z"
-  },
-  {
     "id": "7be9132e-17fd-4969-8cd7-2ab8b06288c3",
     "title": "Unverified camera",
     "stream_url": "http://70.34.142.35:8080/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
@@ -58181,37 +55209,6 @@
     ],
     "created_at": "2026-08-06T06:58:43.937Z",
     "modified_at": "2026-11-10T16:20:27.964Z"
-  },
-  {
-    "id": "92f8ea45-3c07-47ac-adee-b222b28a0a43",
-    "title": "Sydney Panorama",
-    "stream_url": "https://www.youtube-nocookie.com/embed/qbhAcCBepMw?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/qbhAcCBepMw/hqdefault.jpg",
-    "location": {
-      "country": "Australia",
-      "country_code": "AU",
-      "region": "New South Wales",
-      "city": "Sydney",
-      "coordinate": {
-        "latitude": -33.7958914,
-        "longitude": 151.1784733
-      },
-      "timezone": "+10:00"
-    },
-    "resolution": {
-      "width": 3840,
-      "height": 2160
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "city views",
-      "rivers",
-      "bridges"
-    ],
-    "created_at": "2026-08-06T05:28:43.937Z",
-    "modified_at": "2026-08-06T05:28:43.937Z"
   },
   {
     "id": "7021b8ba-d351-4ef4-afaa-a4ffa55a7114",
@@ -58325,37 +55322,6 @@
     "modified_at": "2026-09-23T09:39:35.950Z"
   },
   {
-    "id": "701020b8-1413-4397-b814-458703087430",
-    "title": "Urban road junction and surrounding buildings",
-    "stream_url": "http://173.14.144.26/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://173.14.144.26/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Kentucky",
-      "city": "Louisville",
-      "coordinate": {
-        "latitude": 38.25424,
-        "longitude": -85.75941
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "roads",
-      "traffic",
-      "city views"
-    ],
-    "created_at": "2026-08-06T01:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "2422d0ef-54ea-42c9-b274-3d84bfb707c4",
     "title": "Close-up of a brick wall and metal beams",
     "stream_url": "http://166.144.167.20/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
@@ -58381,36 +55347,6 @@
     "categories": [],
     "created_at": "2026-08-06T00:58:43.937Z",
     "modified_at": "2026-11-10T16:20:27.964Z"
-  },
-  {
-    "id": "d94dc3f3-2451-4a65-a921-d845128d8df5",
-    "title": "Hamamatsu Flower Park",
-    "stream_url": "https://www.youtube-nocookie.com/embed/CSJ-pbEj69o?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/CSJ-pbEj69o/hqdefault.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Shizuoka",
-      "city": "Hamamatsu",
-      "coordinate": {
-        "latitude": 35.68536,
-        "longitude": 139.75309
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "nature"
-    ],
-    "created_at": "2026-08-06T00:28:43.937Z",
-    "modified_at": "2026-09-23T08:09:35.950Z"
   },
   {
     "id": "efe7caf2-d8dd-4e2b-807e-356d62a8f12b",
@@ -58672,36 +55608,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "81b51e58-315c-4cc6-a22b-1bd042f273f0",
-    "title": "Canadian Inspection Lanes",
-    "stream_url": "https://www.youtube-nocookie.com/embed/WPMgP2C3_co?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/WPMgP2C3_co/hqdefault.jpg",
-    "location": {
-      "country": "Canada",
-      "country_code": "CA",
-      "region": "Ontario",
-      "city": "Fort Erie",
-      "coordinate": {
-        "latitude": 43.94363,
-        "longitude": -81.61039
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "bridges"
-    ],
-    "created_at": "2026-08-05T13:28:43.937Z",
-    "modified_at": "2026-09-23T02:39:35.950Z"
-  },
-  {
     "id": "fd545457-d2b8-41be-9567-a8d1de7e8582",
     "title": "Vegetation close-up",
     "stream_url": "http://185.64.122.250:8081/mjpg/video.mjpg",
@@ -58756,37 +55662,6 @@
     "categories": [],
     "created_at": "2026-08-05T11:58:43.937Z",
     "modified_at": "2026-08-05T11:58:43.937Z"
-  },
-  {
-    "id": "f5e5274e-bb2d-443f-9f30-7dc39b5ef7c4",
-    "title": "Royal Sands Phase 2, Cancun",
-    "stream_url": "https://www.youtube-nocookie.com/embed/fv0Qlo_IofY?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/fv0Qlo_IofY/hqdefault.jpg",
-    "location": {
-      "country": "Mexico",
-      "country_code": "MX",
-      "region": "Quintana Roo",
-      "city": "Cancún",
-      "coordinate": {
-        "latitude": 21.17429,
-        "longitude": -86.84656
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "hotels",
-      "swimming pools"
-    ],
-    "created_at": "2026-08-05T11:28:43.937Z",
-    "modified_at": "2026-08-05T11:28:43.937Z"
   },
   {
     "id": "b180bec2-ad9d-47b5-bf42-086f2f36002c",
@@ -58906,36 +55781,6 @@
     "modified_at": "2026-08-05T06:58:43.937Z"
   },
   {
-    "id": "e63dfb16-2553-4746-9527-67be871028ae",
-    "title": "Storks nest",
-    "stream_url": "https://www.youtube-nocookie.com/embed/JhajwzEv1Fo?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/JhajwzEv1Fo/hqdefault.jpg",
-    "location": {
-      "country": "Germany",
-      "country_code": "DE",
-      "region": "Hesse",
-      "city": "Altenstadt",
-      "coordinate": {
-        "latitude": 53.05309,
-        "longitude": 9.05617
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "birds",
-      "nature"
-    ],
-    "created_at": "2026-08-05T06:28:43.937Z",
-    "modified_at": "2026-11-27T09:48:36.914091Z"
-  },
-  {
     "id": "5ab9295d-01c7-4e88-8b05-c2e413ca1a17",
     "title": "Unverified camera",
     "stream_url": "http://123.193.228.231:86/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
@@ -59044,37 +55889,6 @@
     "categories": [],
     "created_at": "2026-08-05T01:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "f001da70-028b-4c7f-a793-0221e9694bf9",
-    "title": "Blue Mountain Resort",
-    "stream_url": "https://www.youtube-nocookie.com/embed/52ar9bJWTIA?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/52ar9bJWTIA/hqdefault.jpg",
-    "location": {
-      "country": "Canada",
-      "country_code": "CA",
-      "region": "Ontario",
-      "city": "The Blue Mountains",
-      "coordinate": {
-        "latitude": 44.5058033,
-        "longitude": -80.3072645
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature",
-      "hotels",
-      "ski resorts"
-    ],
-    "created_at": "2026-08-05T01:28:43.937Z",
-    "modified_at": "2026-08-05T01:28:43.937Z"
   },
   {
     "id": "c8fe9b7b-177a-4b81-820c-44c74ed853dd",
@@ -59228,68 +56042,6 @@
     "modified_at": "2026-10-19T21:25:34.483Z"
   },
   {
-    "id": "1fe5c8c0-fd3a-4156-9984-648ed0b03de1",
-    "title": "Playa Poniente Beach",
-    "stream_url": "https://www.youtube-nocookie.com/embed/RJcf7hmZClA?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/RJcf7hmZClA/hqdefault.jpg",
-    "location": {
-      "country": "Mexico",
-      "country_code": "MX",
-      "region": "Guerrero",
-      "city": "Ixtapa",
-      "coordinate": {
-        "latitude": 17.66667,
-        "longitude": -100
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "hotels",
-      "sea views"
-    ],
-    "created_at": "2026-08-04T19:28:43.937Z",
-    "modified_at": "2026-10-30T18:53:01.223Z"
-  },
-  {
-    "id": "ea9c3ab0-08e2-4f94-8a8e-2c3a9570b3ae",
-    "title": "Tybee Island Lighthouse and Coastal Houses",
-    "stream_url": "http://50.252.186.195/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://50.252.186.195/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Georgia",
-      "city": "Savannah",
-      "coordinate": {
-        "latitude": 32.08354,
-        "longitude": -81.09983
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landmarks",
-      "towers",
-      "sea views"
-    ],
-    "created_at": "2026-08-04T18:58:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
     "id": "cc5066d1-fd76-4c26-8533-8e3893a0a6a4",
     "title": "Unverified camera",
     "stream_url": "http://166.168.78.188:81/cgi-bin/camera?resolution=640&amp;quality=1&amp;Language=0&amp;0",
@@ -59315,36 +56067,6 @@
     "categories": [],
     "created_at": "2026-08-04T17:58:43.937Z",
     "modified_at": "2026-08-04T17:58:43.937Z"
-  },
-  {
-    "id": "10b1df3a-f85e-4e4e-94fd-9de42f2946da",
-    "title": "Puente Zaragoza",
-    "stream_url": "https://www.youtube-nocookie.com/embed/GC5RY3zipa4?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/GC5RY3zipa4/hqdefault.jpg",
-    "location": {
-      "country": "Mexico",
-      "country_code": "MX",
-      "region": "Chihuahua",
-      "city": "Ciudad Juárez",
-      "coordinate": {
-        "latitude": 19.46222,
-        "longitude": -96.99361
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "bridges"
-    ],
-    "created_at": "2026-08-04T17:28:43.937Z",
-    "modified_at": "2026-08-04T17:28:43.937Z"
   },
   {
     "id": "07db4d71-8c0e-40b0-90b2-1a982ae29039",
@@ -59518,36 +56240,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "66d90074-784b-4dec-b37d-be6be554ea8a",
-    "title": "Playa Norte, Isla Mujeres",
-    "stream_url": "https://www.youtube-nocookie.com/embed/TSNC669OaPo?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/TSNC669OaPo/hqdefault.jpg",
-    "location": {
-      "country": "Mexico",
-      "country_code": "MX",
-      "region": "Yucatán",
-      "city": "Quintana Roo",
-      "coordinate": {
-        "latitude": 21.23114,
-        "longitude": -86.73105
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "beaches",
-      "sea views"
-    ],
-    "created_at": "2026-08-04T12:28:43.937Z",
-    "modified_at": "2026-08-04T12:28:43.937Z"
-  },
-  {
     "id": "451a2069-6a64-465c-bb9e-6f2afae81e2f",
     "title": "Outdoor recycling collection area",
     "stream_url": "http://114.69.31.170:8080/?action=stream",
@@ -59573,66 +56265,6 @@
     "categories": [],
     "created_at": "2026-08-04T11:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "2236e519-5893-4e76-96f4-869648d6d725",
-    "title": "Coastal car park and palm trees",
-    "stream_url": "http://60.248.31.214/GetData.cgi?CH=1",
-    "stream_type": "mjpeg",
-    "preview_url": "http://60.248.31.214/GetImage.cgi?CH=1",
-    "location": {
-      "country": "Taiwan, Province Of ",
-      "country_code": "TW",
-      "region": "T'Ai-Wan",
-      "city": "Taipei",
-      "coordinate": {
-        "latitude": 25.04776,
-        "longitude": 121.53185
-      },
-      "timezone": "+08:00"
-    },
-    "resolution": {
-      "width": 720,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "parking",
-      "sea views"
-    ],
-    "created_at": "2026-08-04T08:58:43.937Z",
-    "modified_at": "2026-08-04T08:58:43.937Z"
-  },
-  {
-    "id": "7af27ec0-02f2-4ef3-9e65-226ddd0fad5b",
-    "title": "Town and railway through haze",
-    "stream_url": "http://210.153.76.199/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://210.153.76.199/-wvhttp-01-/GetOneShot?image_size=640x480",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Tokyo",
-      "city": "Tokyo",
-      "coordinate": {
-        "latitude": 35.689506,
-        "longitude": 139.6917
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "city views",
-      "trains"
-    ],
-    "created_at": "2026-08-04T07:58:43.937Z",
-    "modified_at": "2026-08-04T07:58:43.937Z"
   },
   {
     "id": "4a9862fe-13c8-4165-86e2-ca2fa1a2f161",
@@ -59779,36 +56411,6 @@
     "categories": [],
     "created_at": "2026-08-04T04:28:43.937Z",
     "modified_at": "2026-08-04T04:28:43.937Z"
-  },
-  {
-    "id": "43279881-5a43-4734-ad4c-c4feca1c18e4",
-    "title": "Vehicle access booths and parking",
-    "stream_url": "http://110.4.179.61/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://110.4.179.61/-wvhttp-01-/GetOneShot?image_size=640x480",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Saitama",
-      "city": "Higashimatsuyama",
-      "coordinate": {
-        "latitude": 36.05,
-        "longitude": 139.4
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 360
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "parking",
-      "roads"
-    ],
-    "created_at": "2026-08-04T03:58:43.937Z",
-    "modified_at": "2026-08-04T03:58:43.937Z"
   },
   {
     "id": "02834ce9-d21f-4480-a448-54d645b087b5",
@@ -60223,35 +56825,6 @@
     "categories": [],
     "created_at": "2026-08-03T13:58:43.937Z",
     "modified_at": "2026-08-03T13:58:43.937Z"
-  },
-  {
-    "id": "713cf823-c6cb-47c5-bc7e-a492c8b3042c",
-    "title": "Common Kestrel, Even Yehuda",
-    "stream_url": "https://www.youtube-nocookie.com/embed/zXzxcGi9KY4?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/zXzxcGi9KY4/hqdefault.jpg",
-    "location": {
-      "country": "Israel",
-      "country_code": "IL",
-      "region": "Central District",
-      "city": "Even Yehuda",
-      "coordinate": {
-        "latitude": 32.26959,
-        "longitude": 34.88759
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "birds"
-    ],
-    "created_at": "2026-08-03T12:28:43.937Z",
-    "modified_at": "2026-08-03T12:28:43.937Z"
   },
   {
     "id": "329a75aa-fa11-4527-b46b-ee2a9479ed1a",
@@ -60954,37 +57527,6 @@
     "modified_at": "2026-08-02T14:58:43.937Z"
   },
   {
-    "id": "746c4e80-0c5e-4703-91b9-3c9c0e1237d3",
-    "title": "Marina and boats",
-    "stream_url": "http://173.162.226.105/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://173.162.226.105/-wvhttp-01-/GetOneShot?image_size=640x480",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Massachusetts",
-      "city": "Lynn",
-      "coordinate": {
-        "latitude": 42.46676,
-        "longitude": -70.94949
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "marinas",
-      "boats",
-      "waterfront"
-    ],
-    "created_at": "2026-08-02T13:58:43.937Z",
-    "modified_at": "2026-08-02T13:58:43.937Z"
-  },
-  {
     "id": "6e6b2778-ead2-41e4-b19f-600a00afd082",
     "title": "Temple Bar Pub, Dublin",
     "stream_url": "https://www.youtube-nocookie.com/embed/u4UZ4UvZXrg?autoplay=0&amp;state=1",
@@ -61101,66 +57643,6 @@
     "modified_at": "2026-08-02T08:58:43.937Z"
   },
   {
-    "id": "5d394796-5621-43c5-9ca1-90075cd7af75",
-    "title": "ISKCON Vrindavan Guest House",
-    "stream_url": "https://www.youtube-nocookie.com/embed/UrsWBaqLiTM?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/UrsWBaqLiTM/hqdefault.jpg",
-    "location": {
-      "country": "India",
-      "country_code": "IN",
-      "region": "Uttar Pradesh",
-      "city": "Vrindāvan",
-      "coordinate": {
-        "latitude": 27.57823,
-        "longitude": 77.69806
-      },
-      "timezone": "+05:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "churches"
-    ],
-    "created_at": "2026-08-02T08:28:43.937Z",
-    "modified_at": "2026-09-21T12:39:35.950Z"
-  },
-  {
-    "id": "f48ffaab-b295-448e-bde5-1c77415fb7bf",
-    "title": "Seafront building rooftops and open sea",
-    "stream_url": "http://50.78.59.229/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://50.78.59.229/-wvhttp-01-/GetOneShot?image_size=640x480",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New Jersey",
-      "city": "Verona",
-      "coordinate": {
-        "latitude": 40.82982,
-        "longitude": -74.24015
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "architecture",
-      "sea views",
-      "waterfront"
-    ],
-    "created_at": "2026-08-02T07:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
-  },
-  {
     "id": "9d0b59fc-ef9e-4be6-9f53-4f8c3ed219a0",
     "title": "Paved Service Yard",
     "stream_url": "http://210.166.46.176/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
@@ -61186,36 +57668,6 @@
     "categories": [],
     "created_at": "2026-08-02T06:58:43.937Z",
     "modified_at": "2026-08-02T06:58:43.937Z"
-  },
-  {
-    "id": "251bbe37-ce55-464b-982e-5c8e0a65368d",
-    "title": "Whistler Olympic Plaza",
-    "stream_url": "https://www.youtube-nocookie.com/embed/IEhDUXECe_k?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/IEhDUXECe_k/hqdefault.jpg",
-    "location": {
-      "country": "Canada",
-      "country_code": "CA",
-      "region": "British Columbia",
-      "city": "Whistler",
-      "coordinate": {
-        "latitude": 49.39556,
-        "longitude": -123.20336
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature",
-      "sport"
-    ],
-    "created_at": "2026-08-02T05:28:43.937Z",
-    "modified_at": "2026-09-10T13:12:09.210Z"
   },
   {
     "id": "6ce46723-a4c5-41f1-9518-87c437828845",
@@ -61246,37 +57698,6 @@
     ],
     "created_at": "2026-08-02T04:58:43.937Z",
     "modified_at": "2026-08-02T04:58:43.937Z"
-  },
-  {
-    "id": "2fee7c87-0af7-427a-a0b1-d6abe9757a7b",
-    "title": "Lighthouse beside a rocky shore",
-    "stream_url": "http://64.251.74.45/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=0",
-    "stream_type": "mjpeg",
-    "preview_url": "http://64.251.74.45/-wvhttp-01-/GetOneShot?image_size=640x480",
-    "location": {
-      "country": "Canada",
-      "country_code": "CA",
-      "region": "British Columbia",
-      "city": "Victoria",
-      "coordinate": {
-        "latitude": 48.43294,
-        "longitude": -123.3693
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "towers",
-      "sea views",
-      "waterfront"
-    ],
-    "created_at": "2026-08-02T03:58:43.937Z",
-    "modified_at": "2026-11-10T16:20:27.964Z"
   },
   {
     "id": "afd4df1b-3f6c-441f-871f-a88baa01d630",
@@ -61506,35 +57927,6 @@
     ],
     "created_at": "2026-08-01T19:58:43.937Z",
     "modified_at": "2026-08-01T19:58:43.937Z"
-  },
-  {
-    "id": "1d0a2748-fc14-4095-9943-9a496146705e",
-    "title": "Car Park and Delivery Loading Area",
-    "stream_url": "http://94.72.19.56:80/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://94.72.19.56/jpg/image.jpg",
-    "location": {
-      "country": "Russia",
-      "country_code": "RU",
-      "region": "St. Petersburg",
-      "city": "Shushary",
-      "coordinate": {
-        "latitude": 59.80917,
-        "longitude": 30.38167
-      },
-      "timezone": "+03:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 576
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "parking"
-    ],
-    "created_at": "2026-08-01T19:28:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "c885ac0a-df40-40cd-95e6-ae824a4ef754",
@@ -62012,35 +58404,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "572664c5-6d63-425d-8f8b-60d2617b79e4",
-    "title": "Torikai Shinkansen Depot",
-    "stream_url": "https://www.youtube-nocookie.com/embed/2L-K93zxj4w?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/2L-K93zxj4w/hqdefault.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Osaka",
-      "city": "Osaka",
-      "coordinate": {
-        "latitude": 34.69374,
-        "longitude": 135.50218
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 2560,
-      "height": 1440
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "trains"
-    ],
-    "created_at": "2026-07-31T22:28:43.937Z",
-    "modified_at": "2026-07-31T22:28:43.937Z"
-  },
-  {
     "id": "f579bfbb-8741-49b8-9c19-5cc45bc8df0d",
     "title": "Water channel grating",
     "stream_url": "http://80.147.119.158:81/cgi-bin/faststream.jpg?stream=half&fps=15",
@@ -62233,38 +58596,6 @@
     "categories": [],
     "created_at": "2026-07-31T13:58:43.937Z",
     "modified_at": "2026-07-31T13:58:43.937Z"
-  },
-  {
-    "id": "5a8e46d0-8ac0-4cf0-898e-d9e7916c5eb7",
-    "title": "Sakurajima Volcano",
-    "stream_url": "https://www.youtube-nocookie.com/embed/Mfq8V8uE0SU?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/Mfq8V8uE0SU/hqdefault.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Kagoshima",
-      "city": "Kagoshima",
-      "coordinate": {
-        "latitude": 35.68536,
-        "longitude": 139.75309
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "landscape",
-      "boats",
-      "sea views",
-      "volcanoes"
-    ],
-    "created_at": "2026-07-31T12:28:43.937Z",
-    "modified_at": "2026-09-09T17:12:09.210Z"
   },
   {
     "id": "49ef87d6-156d-42ac-93dd-7284a7f510b6",
@@ -62488,35 +58819,6 @@
     "categories": [],
     "created_at": "2026-07-30T23:58:43.937Z",
     "modified_at": "2026-07-30T23:58:43.937Z"
-  },
-  {
-    "id": "d7a91e18-8ba3-4818-85a0-4a0899c16376",
-    "title": "Tree-Lined City Neighbourhood from Above",
-    "stream_url": "http://71.41.73.146:80/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://71.41.73.146/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Florida",
-      "city": "Orlando",
-      "coordinate": {
-        "latitude": 28.53834,
-        "longitude": -81.37924
-      },
-      "timezone": "-04:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "city views"
-    ],
-    "created_at": "2026-07-30T23:28:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "2bb3c2ac-8843-4654-b340-06f3a03d2ba3",
@@ -62748,35 +59050,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "2d6e9e9e-897a-4403-92bb-a0e7654bf4b0",
-    "title": "Kenrokuen Garden",
-    "stream_url": "https://www.youtube-nocookie.com/embed/ZpzNv_hNxPE?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/ZpzNv_hNxPE/hqdefault.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Ishikawa",
-      "city": "Kanazawa",
-      "coordinate": {
-        "latitude": 35.68536,
-        "longitude": 139.75309
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "nature"
-    ],
-    "created_at": "2026-07-30T15:28:43.937Z",
-    "modified_at": "2026-07-30T15:28:43.937Z"
-  },
-  {
     "id": "231446ab-adc4-47db-9950-e5ab499b2427",
     "title": "Metal entrance gate",
     "stream_url": "http://185.152.148.132:8081/cgi-bin/faststream.jpg?stream=half&fps=15&rand=COUNTER",
@@ -62915,36 +59188,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "147ee747-4e87-43cc-8dce-c41ecbec317f",
-    "title": "Saitama Train",
-    "stream_url": "https://www.youtube-nocookie.com/embed/VY7WL2ZXo1M?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/VY7WL2ZXo1M/hqdefault.jpg",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Saitama",
-      "city": "Saitama",
-      "coordinate": {
-        "latitude": 35.68536,
-        "longitude": 139.75309
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 2560,
-      "height": 1440
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "trains",
-      "train stations"
-    ],
-    "created_at": "2026-07-30T07:28:43.937Z",
-    "modified_at": "2026-07-30T07:28:43.937Z"
-  },
-  {
     "id": "5ff6c5ac-37f4-4e30-b357-8b81f6fc1c64",
     "title": "Small Airfield and Parked Aircraft",
     "stream_url": "http://90.152.151.154:8001/mjpg/video.mjpg",
@@ -63057,68 +59300,6 @@
     "categories": [],
     "created_at": "2026-07-30T02:58:43.937Z",
     "modified_at": "2026-07-30T02:58:43.937Z"
-  },
-  {
-    "id": "a9e53139-ba9b-4c6f-b6ac-9f88dee241fd",
-    "title": "Yacht Marina with a Bridge in the Background",
-    "stream_url": "http://70.63.123.20:80/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://70.63.123.20/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "North Carolina",
-      "city": "Charlotte",
-      "coordinate": {
-        "latitude": 35.22709,
-        "longitude": -80.84313
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 2560,
-      "height": 1440
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "marinas",
-      "boats",
-      "bridges",
-      "waterfront"
-    ],
-    "created_at": "2026-07-30T02:28:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "3f19c265-8b0e-48df-bcb9-4355739a9a4c",
-    "title": "Rocky Seafront and Coastal Walkway",
-    "stream_url": "http://67.53.203.146:8082/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://67.53.203.146:8082/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Hawaii",
-      "city": "Wailua Homesteads",
-      "coordinate": {
-        "latitude": 22.06693,
-        "longitude": -159.37802
-      },
-      "timezone": "-10:00"
-    },
-    "resolution": {
-      "width": 1280,
-      "height": 720
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "sea views",
-      "waterfront"
-    ],
-    "created_at": "2026-07-30T01:58:43.937Z",
-    "modified_at": "2026-11-28T22:43:06Z"
   },
   {
     "id": "2e667c57-248f-4e99-a3d4-1301d4268efb",
@@ -63460,67 +59641,6 @@
     ],
     "created_at": "2026-07-29T15:58:43.937Z",
     "modified_at": "2026-11-28T22:43:06Z"
-  },
-  {
-    "id": "e14d862c-9431-4e79-af8b-a20ab2825017",
-    "title": "Harbour Heliport and Cargo Cranes",
-    "stream_url": "http://207.194.15.97/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://207.194.15.97/jpg/image.jpg",
-    "location": {
-      "country": "Canada",
-      "country_code": "CA",
-      "region": "British Columbia",
-      "city": "Abbotsford",
-      "coordinate": {
-        "latitude": 49.04968,
-        "longitude": -122.28587
-      },
-      "timezone": "-08:00"
-    },
-    "resolution": {
-      "width": 1024,
-      "height": 768
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "airports",
-      "ports",
-      "waterfront"
-    ],
-    "created_at": "2026-07-29T13:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "9c1ad114-6ee8-41cb-a72b-56b229f4ca18",
-    "title": "Paso del Norte South View",
-    "stream_url": "https://www.youtube-nocookie.com/embed/IcvugJWPXz8?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/IcvugJWPXz8/hqdefault.jpg",
-    "location": {
-      "country": "Mexico",
-      "country_code": "MX",
-      "region": "Chihuahua",
-      "city": "Ciudad Juárez",
-      "coordinate": {
-        "latitude": 23,
-        "longitude": -102
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "traffic",
-      "city views"
-    ],
-    "created_at": "2026-07-29T13:28:43.937Z",
-    "modified_at": "2026-07-29T13:28:43.937Z"
   },
   {
     "id": "2591f582-dded-446f-a831-8aebd5cf07a0",
@@ -63889,64 +60009,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "2694ed29-1b25-4642-a2f7-100274e9c787",
-    "title": "Barn Owl/Pigeon",
-    "stream_url": "https://www.youtube-nocookie.com/embed/u_4FJ4M7gGE?autoplay=0&amp;state=1",
-    "stream_type": "youtube",
-    "preview_url": "https://i.ytimg.com/vi/u_4FJ4M7gGE/hqdefault.jpg",
-    "location": {
-      "country": "Israel",
-      "country_code": "IL",
-      "region": "Northern District",
-      "city": "Yizre‘el",
-      "coordinate": {
-        "latitude": 32.81874,
-        "longitude": -85.17939
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "birds"
-    ],
-    "created_at": "2026-07-29T00:28:43.937Z",
-    "modified_at": "2026-07-29T00:28:43.937Z"
-  },
-  {
-    "id": "1e523a99-37e0-4a5c-943e-67114ced9710",
-    "title": "Ski lift construction site",
-    "stream_url": "http://82.79.74.61:8080/cgi-bin/faststream.jpg?stream=half&fps=15",
-    "stream_type": "mjpeg",
-    "preview_url": "http://82.79.74.61:8080/record/current.jpg",
-    "location": {
-      "country": "Romania",
-      "country_code": "RO",
-      "region": "Bihor",
-      "city": "Oradea",
-      "coordinate": {
-        "latitude": 47.06667,
-        "longitude": 21.93333
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 1024,
-      "height": 768
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "ski resorts"
-    ],
-    "created_at": "2026-07-28T22:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "c70086c3-570b-4fa0-b549-a44e0f8003a9",
     "title": "Port-de-Lanne Marina",
     "stream_url": "https://www.youtube-nocookie.com/embed/sxTE5DhQ-6Q?autoplay=0&amp;state=1",
@@ -64061,36 +60123,6 @@
     ],
     "created_at": "2026-07-28T18:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "1e563e6a-2652-4251-9f6d-2d25b3afde7a",
-    "title": "Sea and pier",
-    "stream_url": "http://97.68.104.34/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://97.68.104.34/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Florida",
-      "city": "Orlando",
-      "coordinate": {
-        "latitude": 28.53834,
-        "longitude": -81.37924
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "sea views",
-      "waterfront"
-    ],
-    "created_at": "2026-07-28T17:58:43.937Z",
-    "modified_at": "2026-07-28T17:58:43.937Z"
   },
   {
     "id": "d90bb895-9f8a-46a0-bf34-821a8fa281ea",
@@ -64235,33 +60267,6 @@
     "categories": [],
     "created_at": "2026-07-28T13:58:43.937Z",
     "modified_at": "2026-07-28T13:58:43.937Z"
-  },
-  {
-    "id": "b095f568-9daa-4e71-b31d-1db0d80c59e2",
-    "title": "Unverified camera",
-    "stream_url": "http://201.159.107.246:8080/video2.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://www.insecam.org/static/thumb/557656.jpg",
-    "location": {
-      "country": "Mexico",
-      "country_code": "MX",
-      "region": "Nuevo Leon",
-      "city": "San Nicolas De Los G",
-      "coordinate": {
-        "latitude": 25.75,
-        "longitude": -100.3
-      },
-      "timezone": "-06:00"
-    },
-    "resolution": {
-      "width": 7680,
-      "height": 2560
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [],
-    "created_at": "2026-07-28T12:58:43.937Z",
-    "modified_at": "2026-07-28T12:58:43.937Z"
   },
   {
     "id": "6df5c3a1-415c-4b3d-94ee-8af250749cf3",
@@ -64460,36 +60465,6 @@
       "parking"
     ],
     "created_at": "2026-07-28T05:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "ce822e52-1fcf-4ea6-8f87-2c3ba0b1deb4",
-    "title": "Truck Access Road and Marked Lanes",
-    "stream_url": "http://142.59.220.119/record/current.jpg",
-    "stream_type": "snapshot",
-    "preview_url": "http://142.59.220.119/record/current.jpg",
-    "location": {
-      "country": "Canada",
-      "country_code": "CA",
-      "region": "Alberta",
-      "city": "Sherwood Park",
-      "coordinate": {
-        "latitude": 53.51684,
-        "longitude": -113.3187
-      },
-      "timezone": "-07:00"
-    },
-    "resolution": {
-      "width": 800,
-      "height": 600
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "roads",
-      "traffic"
-    ],
-    "created_at": "2026-07-28T03:58:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
@@ -64958,35 +60933,6 @@
       "parking"
     ],
     "created_at": "2026-07-27T15:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "7cf98173-1a69-4a00-a1c9-f565adf4e5a7",
-    "title": "Light Aircraft on the Daytona Beach Apron",
-    "stream_url": "http://155.31.14.42:80/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://155.31.14.42/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Florida",
-      "city": "Daytona Beach",
-      "coordinate": {
-        "latitude": 29.199661,
-        "longitude": -81.043724
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "airports"
-    ],
-    "created_at": "2026-07-27T15:28:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
@@ -67464,35 +63410,6 @@
     "modified_at": "2026-07-23T11:58:43.937Z"
   },
   {
-    "id": "d505f8ef-3a69-4d10-b683-a0668c6567ae",
-    "title": "Large parking area",
-    "stream_url": "http://109.236.111.203/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://109.236.111.203/jpg/image.jpg",
-    "location": {
-      "country": "Russian Federation",
-      "country_code": "RU",
-      "region": "Saint Petersburg Cit",
-      "city": "Saint Petersburg",
-      "coordinate": {
-        "latitude": 59.89444,
-        "longitude": 30.26417
-      },
-      "timezone": "+03:00"
-    },
-    "resolution": {
-      "width": 800,
-      "height": 450
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "parking"
-    ],
-    "created_at": "2026-07-23T10:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "f33ad88c-5b70-4c0b-8162-166a839343d0",
     "title": "Sottomarina",
     "stream_url": "https://www.youtube-nocookie.com/embed/KnlnB2Poxr0?autoplay=0&amp;state=1",
@@ -69637,35 +65554,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "90ce677d-ca5e-44ed-a230-cbc3df929e73",
-    "title": "Large parking area",
-    "stream_url": "http://94.72.19.56/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://94.72.19.56/jpg/image.jpg",
-    "location": {
-      "country": "Russian Federation",
-      "country_code": "RU",
-      "region": "Saint Petersburg Cit",
-      "city": "Shushary",
-      "coordinate": {
-        "latitude": 59.80917,
-        "longitude": 30.38167
-      },
-      "timezone": "+03:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 576
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "parking"
-    ],
-    "created_at": "2026-07-19T15:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "8c181ddf-3aee-4757-bb16-5a5112f0e1f9",
     "title": "Indistinct Camera View",
     "stream_url": "http://202.142.12.38/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
@@ -70205,36 +66093,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "5faf5e6e-e6e8-480b-8596-85f415d8d01d",
-    "title": "Urban plaza",
-    "stream_url": "http://194.124.138.130/cgi-bin/mjpeg?resolution=640&framerate=5",
-    "stream_type": "mjpeg",
-    "preview_url": "http://194.124.138.130/cgi-bin/camera?resolution=640&quality=1&Language=0&0",
-    "location": {
-      "country": "Switzerland",
-      "country_code": "CH",
-      "region": "Bern",
-      "city": "Bern",
-      "coordinate": {
-        "latitude": 46.94809,
-        "longitude": 7.44744
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 360
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "squares",
-      "city views"
-    ],
-    "created_at": "2026-07-18T13:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "d47caee0-98e7-4e81-9a51-e9f9260bad27",
     "title": "Castelluccio di Norcia",
     "stream_url": "https://www.youtube-nocookie.com/embed/V8bAmLhlHQ4?autoplay=0&amp;state=1",
@@ -70292,37 +66150,6 @@
       "architecture"
     ],
     "created_at": "2026-07-18T12:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
-    "id": "eac06580-58b5-49ec-8263-3836dbcef9c5",
-    "title": "Noto Cathedral and Staircase",
-    "stream_url": "http://88.53.197.250:80/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://88.53.197.250/jpg/image.jpg",
-    "location": {
-      "country": "Italy",
-      "country_code": "IT",
-      "region": "Lazio",
-      "city": "Roma",
-      "coordinate": {
-        "latitude": 41.89474,
-        "longitude": 12.4839
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "churches",
-      "architecture",
-      "landmarks"
-    ],
-    "created_at": "2026-07-18T10:28:43.937Z",
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
@@ -71056,36 +66883,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "b863e2ea-c9bd-4f08-8527-89087c406fad",
-    "title": "Road and Parked Vehicles through a Fence",
-    "stream_url": "http://108.34.179.41/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://108.34.179.41/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "Rhode Island",
-      "city": "Providence",
-      "coordinate": {
-        "latitude": 41.82399,
-        "longitude": -71.41283
-      },
-      "timezone": "-04:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "roads",
-      "parking"
-    ],
-    "created_at": "2026-07-17T05:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "2aa95a1a-78a0-4d71-b63d-68573356708e",
     "title": "Church interior",
     "stream_url": "http://74.142.49.38:8001/mjpg/video.mjpg",
@@ -71201,35 +66998,6 @@
     "categories": [],
     "created_at": "2026-07-17T00:58:43.937Z",
     "modified_at": "2026-07-17T00:58:43.937Z"
-  },
-  {
-    "id": "bc3ad6a6-fda9-4e70-b80e-0924ec1f15a5",
-    "title": "City buildings behind trees",
-    "stream_url": "http://91.187.63.35:88/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://91.187.63.35:88/jpg/image.jpg",
-    "location": {
-      "country": "Czech Republic",
-      "country_code": "CZ",
-      "region": "Moravskoslezsky Kraj",
-      "city": "Baska",
-      "coordinate": {
-        "latitude": 49.64584,
-        "longitude": 18.37233
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 800,
-      "height": 450
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "city views"
-    ],
-    "created_at": "2026-07-16T22:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "cffeaefc-3870-4684-9a4e-4179fc023c67",
@@ -72147,37 +67915,6 @@
     "modified_at": "2026-07-14T18:58:43.937Z"
   },
   {
-    "id": "df48c33b-b6d1-4e19-8974-6f7f9ac25ca4",
-    "title": "Mountain road and village",
-    "stream_url": "http://88.84.54.2/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://88.84.54.2/jpg/image.jpg",
-    "location": {
-      "country": "Norway",
-      "country_code": "NO",
-      "region": "Oslo",
-      "city": "Oslo",
-      "coordinate": {
-        "latitude": 59.91273,
-        "longitude": 10.74609
-      },
-      "timezone": "+02:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 576
-    },
-    "is_enabled": false,
-    "is_popular": true,
-    "categories": [
-      "mountains",
-      "roads",
-      "landscape"
-    ],
-    "created_at": "2026-07-14T17:58:43.937Z",
-    "modified_at": "2026-07-14T17:58:43.937Z"
-  },
-  {
     "id": "c3b515d1-7388-4bea-8e21-b76827a54dae",
     "title": "Entrance lobby",
     "stream_url": "http://75.144.124.21:1024/mjpg/video.mjpg",
@@ -72261,37 +67998,6 @@
     "modified_at": "2026-11-29T07:30:22Z"
   },
   {
-    "id": "67b61357-368c-4649-a7e1-37ab255e0ca2",
-    "title": "Albion Ski Resort View",
-    "stream_url": "http://72.43.65.7:80/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://72.43.65.7/jpg/image.jpg",
-    "location": {
-      "country": "United States",
-      "country_code": "US",
-      "region": "New York",
-      "city": "Albion",
-      "coordinate": {
-        "latitude": 43.24645,
-        "longitude": -78.19363
-      },
-      "timezone": "-05:00"
-    },
-    "resolution": {
-      "width": 1920,
-      "height": 1080
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "ski resorts",
-      "mountains",
-      "nature"
-    ],
-    "created_at": "2026-07-14T11:28:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
-  },
-  {
     "id": "84dcd6fb-a649-4f1c-a299-c16dcc616128",
     "title": "Woodland clearing",
     "stream_url": "http://173.219.2.65/mjpg/video.mjpg",
@@ -72349,37 +68055,6 @@
     ],
     "created_at": "2026-07-14T06:58:43.937Z",
     "modified_at": "2026-07-14T06:58:43.937Z"
-  },
-  {
-    "id": "5902f9c7-ca30-47be-ba63-b04010ddaa4c",
-    "title": "Camera image with tampering message",
-    "stream_url": "http://14.54.243.66:8082/mjpg/video.mjpg",
-    "stream_type": "mjpeg",
-    "preview_url": "http://14.54.243.66:8082/jpg/image.jpg",
-    "location": {
-      "country": "Korea, Republic Of",
-      "country_code": "KR",
-      "region": "Seoul-T'Ukpyolsi",
-      "city": "Seoul",
-      "coordinate": {
-        "latitude": 37.56826,
-        "longitude": 126.97783
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 704,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "trains",
-      "train stations",
-      "public transport"
-    ],
-    "created_at": "2026-07-14T05:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   },
   {
     "id": "14fb1be7-4775-4b08-8681-b61248a81f99",
@@ -75764,35 +71439,5 @@
     ],
     "created_at": "2026-07-07T21:58:43.937Z",
     "modified_at": "2026-07-07T21:58:43.937Z"
-  },
-  {
-    "id": "40f5ed46-daa3-4a94-9046-13f2a77485f9",
-    "title": "Lake and city buildings",
-    "stream_url": "http://219.112.192.74/nphMotionJpeg?Resolution=640x480&Quality=Clarity",
-    "stream_type": "mjpeg",
-    "preview_url": "http://219.112.192.74/SnapshotJPEG?Resolution=640x480&Quality=Clarity&0",
-    "location": {
-      "country": "Japan",
-      "country_code": "JP",
-      "region": "Tokyo",
-      "city": "Tokyo",
-      "coordinate": {
-        "latitude": 35.689506,
-        "longitude": 139.6917
-      },
-      "timezone": "+09:00"
-    },
-    "resolution": {
-      "width": 640,
-      "height": 480
-    },
-    "is_enabled": false,
-    "is_popular": false,
-    "categories": [
-      "lakes",
-      "city views"
-    ],
-    "created_at": "2026-07-07T20:58:43.937Z",
-    "modified_at": "2026-11-29T07:30:22Z"
   }
 ]
